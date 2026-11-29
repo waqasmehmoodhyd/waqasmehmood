@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Meta Ads Strategy & Acquisition Blueprint - ALV Global Properties</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+  @page {
+    size: A4;
+    margin: 14mm 12mm 14mm 12mm;
+    @bottom-right {
+      content: counter(page);
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #1e293b;
+    background-color: #ffffff;
+    font-size: 11pt;
+    line-height: 1.55;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .page {
+    page-break-after: always;
+    position: relative;
+    padding-bottom: 10px;
+  }
+
+  .page:last-child {
+    page-break-after: avoid;
+  }
+
+  /* Colors */
+  :root {
+    --primary: #0b192c;
+    --primary-light: #1e3e62;
+    --accent-gold: #c59b27;
+    --accent-gold-light: #fef9e7;
+    --accent-gold-border: #dfba53;
+    --slate-bg: #f8fafc;
+    --border-color: #e2e8f0;
+    --text-dark: #0f172a;
+    --text-muted: #64748b;
+    --success: #059669;
+  }
+
+  /* Header / Footer */
+  .doc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--accent-gold);
+    padding-bottom: 10px;
+    margin-bottom: 22px;
+  }
+
+  .doc-header .brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 16pt;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: 0.5px;
+  }
+
+  .doc-header .doc-type {
+    font-size: 9pt;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--accent-gold);
+    letter-spacing: 1.5px;
+  }
+
+  .doc-footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    font-size: 8.5pt;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border-color);
+    padding-top: 8px;
+  }
+
+  /* Cover Page */
+  .cover-container {
+    height: 100%;
+    min-height: 250mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px 20px 20px 20px;
+    background: linear-gradient(145deg, #0b192c 0%, #132a48 60%, #1e3e62 100%);
+    color: #ffffff;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cover-container::after {
+    content: '';
+    position: absolute;
+    top: -80px;
+    right: -80px;
+    width: 320px;
+    height: 320px;
+    background: radial-gradient(circle, rgba(197, 155, 39, 0.25) 0%, rgba(197, 155, 39, 0) 70%);
+    border-radius: 50%;
+  }
+
+  .cover-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    background: rgba(197, 155, 39, 0.2);
+    border: 1px solid var(--accent-gold);
+    color: #f6d365;
+    font-size: 9pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-radius: 4px;
+    margin-bottom: 25px;
+  }
+
+  .cover-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 30pt;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 15px;
+  }
+
+  .cover-title span {
+    color: #f6d365;
+  }
+
+  .cover-subtitle {
+    font-size: 13pt;
+    font-weight: 400;
+    color: #cbd5e1;
+    max-width: 520px;
+    line-height: 1.5;
+    margin-bottom: 35px;
+  }
+
+  .cover-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 40px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .cover-meta-item .label {
+    font-size: 8pt;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #94a3b8;
+    margin-bottom: 4px;
+  }
+
+  .cover-meta-item .value {
+    font-size: 10.5pt;
+    font-weight: 600;
+    color: #ffffff;
+  }
+
+  /* Headings */
+  h1, h2, h3, h4 {
+    color: var(--primary);
+    font-weight: 700;
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18pt;
+    margin-bottom: 12px;
+    border-left: 4px solid var(--accent-gold);
+    padding-left: 12px;
+  }
+
+  h2 {
+    font-size: 13pt;
+    margin-top: 18px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  h3 {
+    font-size: 11pt;
+    margin-top: 12px;
+    margin-bottom: 6px;
+    color: var(--primary-light);
+  }
+
+  p {
+    margin-bottom: 10px;
+    color: #334155;
+    font-size: 10pt;
+  }
+
+  /* Cards & Grids */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .card {
+    background: var(--slate-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 12px 14px;
+  }
+
+  .card.highlight {
+    background: var(--accent-gold-light);
+    border: 1px solid var(--accent-gold-border);
+  }
+
+  .card-title {
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 6px;
+  }
+
+  /* Metric Pill */
+  .badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 8pt;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  .badge-gold {
+    background: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fde68a;
+  }
+  .badge-blue {
+    background: #e0f2fe;
+    color: #0369a1;
+    border: 1px solid #bae6fd;
+  }
+  .badge-green {
+    background: #dcfce7;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+  }
+
+  /* Tables */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 16px 0;
+    font-size: 9.5pt;
+  }
+
+  th {
+    background-color: var(--primary);
+    color: #ffffff;
+    text-align: left;
+    padding: 8px 10px;
+    font-weight: 600;
+    font-size: 9pt;
+    letter-spacing: 0.3px;
+  }
+
+  td {
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--border-color);
+    color: #334155;
+  }
+
+  tr:nth-child(even) td {
+    background-color: #f8fafc;
+  }
+
+  /* Funnel / Step Diagram */
+  .process-flow {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 15px 0 20px 0;
+  }
+
+  .process-step {
+    flex: 1;
+    background: #ffffff;
+    border: 1px solid var(--border-color);
+    border-top: 3px solid var(--accent-gold);
+    border-radius: 6px;
+    padding: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  }
+
+  .step-num {
+    font-size: 8pt;
+    font-weight: 800;
+    color: var(--accent-gold);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+  }
+
+  .step-title {
+    font-size: 9.5pt;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 4px;
+  }
+
+  .step-desc {
+    font-size: 8pt;
+    color: var(--text-muted);
+    line-height: 1.4;
+  }
+
+  /* Callout box */
+  .callout {
+    background: #f0fdf4;
+    border-left: 4px solid var(--success);
+    padding: 10px 14px;
+    border-radius: 0 6px 6px 0;
+    margin: 12px 0;
+    font-size: 9.5pt;
+  }
+
+  .callout-title {
+    font-weight: 700;
+    color: #14532d;
+    margin-bottom: 3px;
+  }
+
+  ul, ol {
+    margin-left: 18px;
+    margin-bottom: 10px;
+    font-size: 9.5pt;
+    color: #334155;
+  }
+
+  li {
+    margin-bottom: 4px;
+  }
+
+  .highlight-val {
+    font-weight: 700;
+    color: var(--primary);
+  }
+</style>
+</head>
+<body>
+
+  <!-- PAGE 1: COVER PAGE -->
+  <div class="page">
+    <div class="cover-container">
+      <div>
+        <div class="cover-badge">Strategic Client Proposal</div>
+        <h1 class="cover-title">Meta Ads High-Yield Lead Acquisition Blueprint</h1>
+        <p class="cover-subtitle">Data-driven performance marketing strategy tailored for ALV Global Properties to capture high-net-worth property buyers and investors across the UAE & International markets.</p>
+      </div>
+
+      <div class="cover-meta-grid">
+        <div class="cover-meta-item">
+          <div class="label">Client Organization</div>
+          <div class="value">ALV Global Properties (ORN: 59362)</div>
+        </div>
+        <div class="cover-meta-item">
+          <div class="label">Target Market</div>
+          <div class="value">Dubai, UAE & International HNWI Investors</div>
+        </div>
+        <div class="cover-meta-item">
+          <div class="label">Prepared By</div>
+          <div class="value">Performance Marketing & Growth Specialist</div>
+        </div>
+        <div class="cover-meta-item">
+          <div class="label">Date & Framework</div>
+          <div class="value">November 2026 | Full-Funnel Acquisition</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 2: EXECUTIVE SUMMARY & COMPETITOR BENCHMARK -->
+  <div class="page">
+    <div class="doc-header">
+      <div class="brand">ALV GLOBAL PROPERTIES</div>
+      <div class="doc-type">Market Research & Competitor Landscape</div>
+    </div>
+
+    <h1>1. Market Context & Competitor Intelligence</h1>
+    <p>Dubai's real estate market in 2026 continues to experience robust transactional velocity across off-plan allocations and luxury secondary acquisitions. However, Meta's auction environment in the UAE is fiercely contested by institutional brokers and mega-developers.</p>
+
+    <h2>1.1 Direct Agency Competitor Intelligence</h2>
+    <p>Based on our monitored active ads and competitor ad library benchmark, top brokerage agencies employ continuous creative testing with an aggressive volume of video walk-throughs and instant lead magnets:</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Broker / Agency</th>
+          <th>Monitored Active Ads</th>
+          <th>Running Ads Volume</th>
+          <th>Core Ad Formats & Hook Focus</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>fäm Properties</strong></td>
+          <td>65</td>
+          <td>190 Ads Running</td>
+          <td>Data-driven ROI reports, CEO authority videos, Area yield comparisons</td>
+        </tr>
+        <tr>
+          <td><strong>Metropolitan Premium</strong></td>
+          <td>63</td>
+          <td>95 Ads Running</td>
+          <td>Ultra-luxury penthouses, Russian/CIS multi-lingual targeting</td>
+        </tr>
+        <tr>
+          <td><strong>Driven Properties</strong></td>
+          <td>26</td>
+          <td>59 Ads Running</td>
+          <td>Bespoke luxury waterfronts, Palm Jumeirah & Jumeira Bay assets</td>
+        </tr>
+        <tr>
+          <td><strong>AX CAPITAL UAE</strong></td>
+          <td>39</td>
+          <td>9 Ads Running</td>
+          <td>High-aesthetic cinematic video tours, Golden Visa entry points</td>
+        </tr>
+        <tr>
+          <td><strong>haus & haus</strong></td>
+          <td>83</td>
+          <td>Selective / Seasonal</td>
+          <td>Expat community focus, British expat community & family villas</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>1.2 Key Portal & Developer Activity</h2>
+    <p>Portals and developers saturate broad terms with heavy budgets (Property Finder: 590 running ads, Bayut: 880 running ads, DAMAC: 740 running ads). <strong>Strategic Takeaway for ALV Global Properties:</strong> We must avoid generic broad real estate bidding and instead position ALV as an exclusive off-plan advisory offering direct developer pricing, guaranteed post-handover payment plans, and fast-track Golden Visa facilitation.</p>
+
+    <div class="callout">
+      <div class="callout-title">ALV Global Properties Unique Advantage</div>
+      With partnerships across Tier-1 developers (Emaar, Sobha, DAMAC, Danube, Binghatti) and physical presence at Gulf Towers, Oud Metha, ALV can out-convert large portals by running project-specific hyper-targeted funnels that offer personalized VIP brochures and instant 1-on-1 WhatsApp consultations with senior brokers.
+    </div>
+
+    <div class="doc-footer">
+      <span>ALV Global Properties - Meta Ads Acquisition Strategy</span>
+      <span>Confidential & Proprietary</span>
+    </div>
+  </div>
+
+  <!-- PAGE 3: STEP-BY-STEP IMPLEMENTATION ROADMAP -->
+  <div class="page">
+    <div class="doc-header">
+      <div class="brand">ALV GLOBAL PROPERTIES</div>
+      <div class="doc-type">Implementation Blueprint</div>
+    </div>
+
+    <h1>2. Execution Blueprint: Kahan Sy Krn & Kaisy Krun</h1>
+    <p>A systematic, 5-phase operational roadmap to launch, qualify leads, and prevent wasted ad spend.</p>
+
+    <div class="process-flow">
+      <div class="process-step">
+        <div class="step-num">Phase 1</div>
+        <div class="step-title">Tech & Tracking</div>
+        <div class="step-desc">Meta Pixel, Conversions API (CAPI), WhatsApp Business API & CRM Webhook.</div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">Phase 2</div>
+        <div class="step-title">Offer & Creative</div>
+        <div class="step-desc">1% Monthly Plan, Golden Visa AED 2M+, High ROI Yields & Video tours.</div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">Phase 3</div>
+        <div class="step-title">Campaign Launch</div>
+        <div class="step-desc">Split-test On-Facebook Instant Forms vs Click-to-WhatsApp.</div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">Phase 4</div>
+        <div class="step-title">Lead Filtering</div>
+        <div class="step-desc">Multi-step qualification to eliminate bogus phone numbers & low budgets.</div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">Phase 5</div>
+        <div class="step-title">Fast SLA Closing</div>
+        <div class="step-desc">Under-5-minute lead response via automated WhatsApp + Broker phone call.</div>
+      </div>
+    </div>
+
+    <h2>Phase-by-Phase Technical Checklist</h2>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">1. Technical Foundation Setup</div>
+        <ul>
+          <li><strong>Meta Business Portfolio:</strong> Verify business domain <code>alvglobalproperties.com</code> and assign partner permissions.</li>
+          <li><strong>Conversions API (CAPI):</strong> Deploy server-side tracking alongside browser pixel to capture high-intent website actions.</li>
+          <li><strong>WhatsApp Business API:</strong> Connect official WhatsApp Business number to the Meta Ad Account for 1-click chat routing.</li>
+          <li><strong>Instant Notification Bridge:</strong> Connect Zapier/Make webhook to instantly ping agents via WhatsApp/Telegram when a lead registers.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-title">2. Creative Production & Positioning</div>
+        <ul>
+          <li><strong>Hero Hook Creatives:</strong> 3 angles: (A) Off-Plan Capital Appreciation, (B) UAE 10-Yr Golden Visa, (C) 8-10% Rental Yield vs Bank Deposits.</li>
+          <li><strong>Format Ratio:</strong> 9:16 vertical reels (Reels/Stories) + 1:1 square carousels showing floor plans, developer specs, and payment schedules.</li>
+          <li><strong>Social Proof Assets:</strong> Agent walkthroughs on-site with developer badges (Emaar/Sobha/Danube).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title">3. Lead Quality Gatekeeper (Anti-Junk System)</div>
+        <ul>
+          <li><strong>Higher Intent Form:</strong> Require manual review step before submission (eliminates accidental autofill clicks).</li>
+          <li><strong>Mandatory Custom Qualifying Questions:</strong>
+            <ol>
+              <li><em>"What is your investment budget?"</em> (&lt;AED 1M [Auto-disqualify], AED 1M-2M, AED 2M-5M, AED 5M+).</li>
+              <li><em>"Purchase Timeline?"</em> (Immediate / 1-3 Months / 6+ Months).</li>
+              <li><em>"Primary Objective?"</em> (High Rental Yield / Holiday Home / Golden Visa / Personal Residence).</li>
+            </ol>
+          </li>
+          <li><strong>Phone Country Code Validation:</strong> UAE (+971), GCC (+966, +974, +965), UK (+44), etc.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-title">4. Agent Follow-Up SLA (Speed to Lead)</div>
+        <ul>
+          <li><strong>0–5 Minutes SLA:</strong> Immediate automated WhatsApp message sending the official Project Brochure PDF + floor plans.</li>
+          <li><strong>15 Minutes Call:</strong> Assigned broker calls the prospect while the lead is hot and active.</li>
+          <li><strong>Nurturing Drip:</strong> Automated 7-day WhatsApp follow-up sequence with video updates for leads who don't answer the initial call.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="doc-footer">
+      <span>ALV Global Properties - Meta Ads Acquisition Strategy</span>
+      <span>Confidential & Proprietary</span>
+    </div>
+  </div>
+
+  <!-- PAGE 4: DEMOGRAPHIC & AUDIENCE TARGETING MATRIX -->
+  <div class="page">
+    <div class="doc-header">
+      <div class="brand">ALV GLOBAL PROPERTIES</div>
+      <div class="doc-type">Audience Targeting Matrix</div>
+    </div>
+
+    <h1>3. Demographic & Geographic Audience Architecture</h1>
+    <p>To maximize return on ad spend (ROAS), targeting must be segmented into three distinct buyer profiles rather than blended into a single campaign.</p>
+
+    <h2>3.1 Core Target Segments</h2>
+
+    <div class="grid-3">
+      <div class="card highlight">
+        <div class="card-title">Segment A: UAE Expats & Residents</div>
+        <div class="badge badge-gold">Local Rent vs Buy</div>
+        <p style="font-size: 8.5pt; margin-top: 6px;"><strong>Location:</strong> Dubai, Abu Dhabi, Sharjah (Selected areas)</p>
+        <p style="font-size: 8.5pt;"><strong>Demographics:</strong> Age 28–58, Top 25% household income, Senior Executives, Business Owners.</p>
+        <p style="font-size: 8.5pt;"><strong>Interests:</strong> Real estate investment, Luxury lifestyle, Dubai Marina, Downtown, Off-plan property.</p>
+        <p style="font-size: 8.5pt;"><strong>Core Hook:</strong> "Stop Paying Your Landlord's Mortgage. Own a Luxury Apartment with 1% Monthly Installments."</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Segment B: GCC Investors</div>
+        <div class="badge badge-blue">Regional Wealth</div>
+        <p style="font-size: 8.5pt; margin-top: 6px;"><strong>Location:</strong> Saudi Arabia (Riyadh, Jeddah, Dammam), Qatar (Doha), Kuwait.</p>
+        <p style="font-size: 8.5pt;"><strong>Demographics:</strong> Age 35–65, Arabic & English speakers, High net worth individuals.</p>
+        <p style="font-size: 8.5pt;"><strong>Behaviors:</strong> Frequent international business travelers, Luxury real estate, Investment management.</p>
+        <p style="font-size: 8.5pt;"><strong>Core Hook:</strong> "Secure High-Yield 8–10% Tax-Free Rental Income in Dubai's Top Waterfront Developments."</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Segment C: International HNWI</div>
+        <div class="badge badge-green">Golden Visa Seekers</div>
+        <p style="font-size: 8.5pt; margin-top: 6px;"><strong>Location:</strong> UK (London, Manchester), Germany, France, Switzerland, CIS.</p>
+        <p style="font-size: 8.5pt;"><strong>Demographics:</strong> Age 35–65, Entrepreneurs, Crypto investors, Wealth preservation seekers.</p>
+        <p style="font-size: 8.5pt;"><strong>Interests:</strong> Dubai Golden Visa, 0% Tax Haven, Foreign property purchase, Luxury yachts.</p>
+        <p style="font-size: 8.5pt;"><strong>Core Hook:</strong> "Invest AED 2M+ and Secure Your 10-Year UAE Golden Visa for You and Your Family."</p>
+      </div>
+    </div>
+
+    <h2>3.2 Meta Detailed Targeting Specs (Exact Settings)</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Targeting Parameter</th>
+          <th>Recommended Setup in Ads Manager</th>
+          <th>Strategic Rationale</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Ad Placements</strong></td>
+          <td>Advantage+ Placements with manual exclusion of Audience Network</td>
+          <td>Focus spend on Instagram Feed, IG Stories, IG Reels, Facebook Feed where luxury video performs best.</td>
+        </tr>
+        <tr>
+          <td><strong>Age & Gender</strong></td>
+          <td>Men & Women, Age 30 – 62</td>
+          <td>Filters out younger browsers who cannot afford AED 1M+ down payments.</td>
+        </tr>
+        <tr>
+          <td><strong>Behaviors / Device</strong></td>
+          <td>iPhone 14/15/16 Pro Max, Frequent International Travelers</td>
+          <td>High correlation with high disposable income and active cross-border spending.</td>
+        </tr>
+        <tr>
+          <td><strong>Languages</strong></td>
+          <td>Campaign Split: English (Universal) / Arabic (GCC) / Russian (CIS)</td>
+          <td>Native language copy increases conversion rates by 35%+ in the UAE market.</td>
+        </tr>
+        <tr>
+          <td><strong>Negative / Exclusions</strong></td>
+          <td>Exclude: Real Estate Agents, Real Estate Brokers, Job Seekers</td>
+          <td>Stops competitors and job seekers from consuming impressions and submitting fake test forms.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="doc-footer">
+      <span>ALV Global Properties - Meta Ads Acquisition Strategy</span>
+      <span>Confidential & Proprietary</span>
+    </div>
+  </div>
+
+  <!-- PAGE 5: BUDGET MODELS & SCENARIO FORECASTING -->
+  <div class="page">
+    <div class="doc-header">
+      <div class="brand">ALV GLOBAL PROPERTIES</div>
+      <div class="doc-type">Budget Scenarios & ROI Projections</div>
+    </div>
+
+    <h1>4. Budget Allocation Models & Projections</h1>
+    <p>We present three performance-calibrated budget tiers designed to fit ALV Global Properties' current stage, from initial market validation to aggressive investor acquisition.</p>
+
+    <h2>4.1 Three Budget Possibility Tiers</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Budget Scenario</th>
+          <th>Monthly Spend</th>
+          <th>Daily Budget</th>
+          <th>Est. Cost Per Lead (CPL)</th>
+          <th>Expected Monthly Leads</th>
+          <th>Target Focus</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Tier 1: Starter / Validation</strong><br><em>(Sheet Baseline)</em></td>
+          <td><span class="highlight-val">AED 4,500</span></td>
+          <td>AED 150/day</td>
+          <td>AED 60 – 85</td>
+          <td><span class="highlight-val">50 – 75 Qualified Leads</span></td>
+          <td>1 Hero Off-Plan Project (e.g. JVC / Business Bay affordable luxury)</td>
+        </tr>
+        <tr>
+          <td><strong>Tier 2: Growth & Scaling</strong><br><em>(Recommended)</em></td>
+          <td><span class="highlight-val">AED 12,000</span></td>
+          <td>AED 400/day</td>
+          <td>AED 50 – 70</td>
+          <td><span class="highlight-val">170 – 240 Qualified Leads</span></td>
+          <td>2 Projects (Off-plan yield + AED 2M+ Golden Visa luxury villas)</td>
+        </tr>
+        <tr>
+          <td><strong>Tier 3: Aggressive Market Leader</strong></td>
+          <td><span class="highlight-val">AED 25,000</span></td>
+          <td>AED 830/day</td>
+          <td>AED 45 – 65</td>
+          <td><span class="highlight-val">380 – 550 Qualified Leads</span></td>
+          <td>Multi-Geo (UAE + Saudi Arabia + UK/Europe International campaigns)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>4.2 Recommended Campaign Allocation Breakdown (70 / 20 / 10 Framework)</h2>
+
+    <div class="grid-3">
+      <div class="card">
+        <div class="card-title">Campaign 1: Lead Gen</div>
+        <div class="badge badge-gold">70% Allocation</div>
+        <p style="font-size: 8.5pt; margin-top: 6px;"><strong>Starter:</strong> AED 3,150 / mo</p>
+        <p style="font-size: 8.5pt;"><strong>Growth:</strong> AED 8,400 / mo</p>
+        <p style="font-size: 8.5pt;"><strong>Objective:</strong> Leads (Instant Form & WhatsApp)</p>
+        <p style="font-size: 8.5pt;"><strong>Role:</strong> Captures high-intent prospects requesting project brochures, pricing sheets, and unit availability.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Campaign 2: Video Awareness</div>
+        <div class="badge badge-blue">20% Allocation</div>
+        <p style="font-size: 8.5pt; margin-top: 6px;"><strong>Starter:</strong> AED 900 / mo</p>
+        <p style="font-size: 8.5pt;"><strong>Growth:</strong> AED 2,400 / mo</p>
+        <p style="font-size: 8.5pt;"><strong>Objective:</strong> Video Views / Engagement</p>
+        <p style="font-size: 8.5pt;"><strong>Role:</strong> Showcases high-production walkthroughs, luxury finishes, and developer trust to build custom audiences.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Campaign 3: Retargeting</div>
+        <div class="badge badge-green">10% Allocation</div>
+        <p style="font-size: 8.5pt; margin-top: 6px;"><strong>Starter:</strong> AED 450 / mo</p>
+        <p style="font-size: 8.5pt;"><strong>Growth:</strong> AED 1,200 / mo</p>
+        <p style="font-size: 8.5pt;"><strong>Objective:</strong> Conversion / Direct WhatsApp</p>
+        <p style="font-size: 8.5pt;"><strong>Role:</strong> Re-engages website visitors, video 50%+ viewers, and IG profile engagers with exclusive inventory offers.</p>
+      </div>
+    </div>
+
+    <div class="callout">
+      <div class="callout-title">Return on Investment (ROI) Potential</div>
+      In Dubai real estate, a single closed off-plan transaction (e.g. an AED 1.8M apartment at standard 5% developer commission) generates approximately <strong>AED 90,000 in agency gross revenue</strong>. A monthly ad spend of AED 4,500 – 12,000 that closes just 1 to 2 transactions yields an extraordinary <strong>700% to 1,800% ROAS</strong>.
+    </div>
+
+    <div class="doc-footer">
+      <span>ALV Global Properties - Meta Ads Acquisition Strategy</span>
+      <span>Confidential & Proprietary</span>
+    </div>
+  </div>
+
+  <!-- PAGE 6: HIGH-CONVERTING CREATIVE & COPY FRAMEWORK -->
+  <div class="page">
+    <div class="doc-header">
+      <div class="brand">ALV GLOBAL PROPERTIES</div>
+      <div class="doc-type">Creative Strategy & Ad Copy</div>
+    </div>
+
+    <h1>5. Ad Creative Framework & Copywriting Formulas</h1>
+    <p>High performance in Dubai real estate requires moving away from generic static images to high-energy video hooks, lifestyle storytelling, and clear financial incentives.</p>
+
+    <h2>5.1 Winning Ad Copy Templates</h2>
+
+    <div class="card" style="margin-bottom: 14px;">
+      <div class="card-title">Angle A: Off-Plan 1% Payment Plan (Local Expats & Investors)</div>
+      <p style="font-size: 9pt; color: #1e293b; background: #ffffff; padding: 8px; border-radius: 4px; border: 1px dashed #cbd5e1;">
+        <strong>Primary Text:</strong> Still paying AED 110,000+ a year in Dubai rent? Stop funding someone else's mortgage. 🏢✨<br><br>
+        Own a brand-new luxury apartment in Dubai's high-demand corridor with just a <strong>10% down payment</strong> and flexible <strong>1% monthly installments</strong> directly from the developer.<br><br>
+        ✅ 8–10% Projected Annual Rental Yield<br>
+        ✅ Prime connectivity to Downtown & Marina<br>
+        ✅ 0% Property Tax & Zero Agency Commission<br>
+        ✅ Exclusive Pre-Launch Unit Allotment<br><br>
+        Units are allocated on a first-come, first-served basis. Tap below to download the official brochure, price list, and available floor plans. 📥<br><br>
+        <strong>Headline:</strong> Luxury Dubai Apartments From AED 850K | 1% Monthly Plan<br>
+        <strong>CTA Button:</strong> Get Brochure / Learn More
+      </p>
+    </div>
+
+    <div class="card" style="margin-bottom: 14px;">
+      <div class="card-title">Angle B: UAE 10-Year Golden Visa (International & GCC Investors)</div>
+      <p style="font-size: 9pt; color: #1e293b; background: #ffffff; padding: 8px; border-radius: 4px; border: 1px dashed #cbd5e1;">
+        <strong>Primary Text:</strong> Secure your 10-Year UAE Golden Visa for you and your family with premier Dubai property investment. 🇦🇪<br><br>
+        Invest AED 2,000,000+ in verified prime developments (Emaar, Sobha, DAMAC) and unlock complete family residency, 100% foreign business ownership, and 0% personal tax.<br><br>
+        🌟 Handpicked waterfront villas and luxury penthouses<br>
+        🌟 Post-handover payment plans available<br>
+        🌟 Full Golden Visa legal processing facilitated by ALV Global Properties<br><br>
+        <strong>Headline:</strong> UAE 10-Year Golden Visa Eligible Homes | Direct Developer Rates<br>
+        <strong>CTA Button:</strong> Request Consultation / WhatsApp Now
+      </p>
+    </div>
+
+    <h2>5.2 Recommended Visual Formats</h2>
+    <ul>
+      <li><strong>Reels / Vertical Video (9:16):</strong> Agent-led walking tour starting with a 3-second hook: <em>"Look at what AED 1.2M gets you in Dubai in 2026..."</em></li>
+      <li><strong>Floor Plan Carousel (1:1):</strong> Slide 1: Tower exterior render; Slide 2: Master bedroom view; Slide 3: Infinity pool amenities; Slide 4: Detailed payment milestone schedule.</li>
+    </ul>
+
+    <div class="doc-footer">
+      <span>ALV Global Properties - Meta Ads Acquisition Strategy</span>
+      <span>Confidential & Proprietary</span>
+    </div>
+  </div>
+
+  <!-- PAGE 7: 30-DAY EXECUTION PLAN & KPI DASHBOARD -->
+  <div class="page">
+    <div class="doc-header">
+      <div class="brand">ALV GLOBAL PROPERTIES</div>
+      <div class="doc-type">30-Day Launch Roadmap</div>
+    </div>
+
+    <h1>6. 30-Day Execution Timeline & Performance KPIs</h1>
+    <p>A structured timeline ensuring rapid campaign deployment, rigorous split-testing, and data-backed scaling.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Timeline</th>
+          <th>Core Operational Milestones</th>
+          <th>Expected Deliverables</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Days 1–3</strong><br><em>Foundation</em></td>
+          <td>
+            • Meta Business Portfolio verification & Pixel / CAPI setup.<br>
+            • WhatsApp Business API integration & CRM webhook.<br>
+            • Ad copy drafting & graphic/video asset compilation.
+          </td>
+          <td>Fully verified infrastructure ready for launch.</td>
+        </tr>
+        <tr>
+          <td><strong>Days 4–10</strong><br><em>Launch & Testing</em></td>
+          <td>
+            • Launch Campaign 1 (Lead Gen) & Campaign 2 (Video Views).<br>
+            • A/B test 3 creative hooks (1% Plan vs Golden Visa vs High Yield).<br>
+            • Monitor initial CPL and form completion rates.
+          </td>
+          <td>Initial 15–25 leads generated; baseline CPL established.</td>
+        </tr>
+        <tr>
+          <td><strong>Days 11–15</strong><br><em>Lead Quality Audit</em></td>
+          <td>
+            • Review lead feedback with ALV sales brokers.<br>
+            • Adjust form qualifying questions if junk numbers appear.<br>
+            • Kill underperforming ad sets with CPL &gt; AED 85.
+          </td>
+          <td>Clean lead pipeline with verified phone numbers.</td>
+        </tr>
+        <tr>
+          <td><strong>Days 16–22</strong><br><em>Retargeting Activation</em></td>
+          <td>
+            • Launch Campaign 3 (Retargeting) for custom audiences.<br>
+            • Deploy direct WhatsApp Click-to-Chat ads for hot prospects.<br>
+            • Introduce urgency creative (e.g. "Only 8 Units Left").
+          </td>
+          <td>Lower CPL conversions from warmed-up audience.</td>
+        </tr>
+        <tr>
+          <td><strong>Days 23–30</strong><br><em>Scaling & Reporting</em></td>
+          <td>
+            • Allocate 80%+ budget to the top 2 winning creative assets.<br>
+            • Expand budget to Tier 2 if sales pipeline is converting.<br>
+            • Complete 30-Day Executive Performance Report for leadership.
+          </td>
+          <td>Scalable acquisition engine delivering steady buyer inquiries.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Target KPI Scorecard</h2>
+
+    <div class="grid-3">
+      <div class="card">
+        <div class="card-title">Cost Per Lead (CPL)</div>
+        <p style="font-size: 14pt; font-weight: 800; color: var(--primary);">AED 45 – 70</p>
+        <p style="font-size: 8pt; color: var(--text-muted);">Target benchmark for verified off-plan inquiries in UAE.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Lead Qualification Rate</div>
+        <p style="font-size: 14pt; font-weight: 800; color: var(--success);">&gt; 70%</p>
+        <p style="font-size: 8pt; color: var(--text-muted);">Inquiries meeting minimum budget requirement (AED 1M+).</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Speed-to-Lead SLA</div>
+        <p style="font-size: 14pt; font-weight: 800; color: var(--accent-gold);">&lt; 5 Minutes</p>
+        <p style="font-size: 8pt; color: var(--text-muted);">Automated WhatsApp brochure delivery time.</p>
+      </div>
+    </div>
+
+    <div class="callout">
+      <div class="callout-title">Client Action Step</div>
+      To initiate Days 1–3, ALV Global Properties needs to grant Partner Access to the Meta Business Portfolio, provide the verified WhatsApp Business contact, and supply high-resolution photos/render videos of current priority developer inventory.
+    </div>
+
+    <div class="doc-footer">
+      <span>ALV Global Properties - Meta Ads Acquisition Strategy</span>
+      <span>Confidential & Proprietary</span>
+    </div>
+  </div>
+
+</body>
+</html>

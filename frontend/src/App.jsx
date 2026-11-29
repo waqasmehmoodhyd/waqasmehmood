@@ -21,6 +21,7 @@ import BlogPostView from './components/BlogPostView.jsx';
 import AeoGeoAnalyzer from './components/AeoGeoAnalyzer.jsx';
 import BlogAdminStudio from './components/BlogAdminStudio.jsx';
 import PrivacyView from './components/PrivacyView.jsx';
+import GmbAiToolsSuite from './components/GmbAiToolsSuite.jsx';
 import { BLOG_POSTS, getMergedBlogPosts } from './data/blogData.js';
 
 const API_BASE = (typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'))
@@ -95,11 +96,14 @@ export const PILLARS_DATA = {
   ai: {
     id: 'ai',
     title: 'AI TOOLS',
-    tagline: 'Multimodal Vision OCR & Intelligent Automated Web Crawlers',
+    tagline: 'Multimodal Vision OCR, Automated Crawlers & Google Business Profile AI Suite',
     color: 'from-amber-500 to-rose-600',
     badgeColor: 'bg-amber-500/10 text-amber-400 border-amber-500/30',
     tools: [
       { slug: 'ai-aeo-geo-analyzer', title: 'Waqas Mehmood - AI, AEO & GEO Search Engine Analyzer', desc: '13-category deep audit for Google AI Overviews, Perplexity & Answer Engine Optimization' },
+      { slug: 'gmb-review-response-generator', title: 'AI GMB Review Response Generator', desc: 'Generate empathetic, high-converting Google review replies with sentiment analysis' },
+      { slug: 'gmb-post-generator', title: 'AI GMB Post & Update Creator', desc: 'Create engaging Google Business Profile updates, special offers & events' },
+      { slug: 'gmb-description-generator', title: 'AI GMB 750-Char Description Generator', desc: 'Craft SEO-optimized Google Business Profile descriptions with entity hooks' },
       { slug: 'ai-math-solver', title: 'Free AI Math Solver', desc: 'Scan math photos or type equations for instant step-by-step AI answers' },
       { slug: 'website-crawler', title: 'Free AI Website Crawler & Auditor', desc: 'Real-time multi-page crawler, 404 broken links, title & H1 audit' }
     ]
@@ -977,11 +981,11 @@ export default function App() {
       setActiveTab('location');
       const city = CITIES_DATA[slug];
       updateSeoMetadata(city.metaTitle, city.metaDesc, `/locations/${city.slug}`);
-    } else if (cleanPath === '/seo-expert-in-hyderabad' || cleanPath === '/seo-expert-in-hyderabad-sindh') {
+    } else if (cleanPath === '/seo-expert-in-hyderabad' || cleanPath === '/seo-services-hyderabad' || cleanPath === '/seo-expert-in-hyderabad-sindh') {
       setSelectedCity('hyderabad');
       setActiveTab('location');
       const city = CITIES_DATA['hyderabad'];
-      updateSeoMetadata(city.metaTitle, city.metaDesc, '/locations/hyderabad');
+      updateSeoMetadata(city.metaTitle, city.metaDesc, cleanPath);
     } else if (cleanPath === '/about') {
       setActiveTab('about');
       updateSeoMetadata(
@@ -5588,6 +5592,22 @@ export default function App() {
 
             <SiteAuditCrawler onHireClick={(service) => { setHireService(service || 'Technical SEO Remediation'); setHireModalOpen(true); }} />
           </section>
+        ) : (activeTool?.slug === 'gmb-review-response-generator' || activeTool?.slug === 'gmb-post-generator' || activeTool?.slug === 'gmb-description-generator') ? (
+          <section className="py-12 px-6 max-w-6xl mx-auto space-y-8">
+            <div className="flex items-center gap-2 text-xs text-slate-400 font-mono flex-wrap">
+              <button onClick={() => goToTab('home')} className="hover:text-cyan-400 cursor-pointer">waqasmehmood.com</button>
+              <span>/</span>
+              <button onClick={() => goToTab('all-tools')} className="hover:text-cyan-400 cursor-pointer">all-tools</button>
+              <span>/</span>
+              <button onClick={() => navigate(pillarSlugMap[selectedPillar] || '/ai-tools')} className="hover:text-cyan-400 cursor-pointer uppercase">
+                {pillarsData[selectedPillar]?.title || 'AI TOOLS'}
+              </button>
+              <span>/</span>
+              <span className="text-cyan-400 font-bold">{activeTool?.title}</span>
+            </div>
+
+            <GmbAiToolsSuite initialTool={activeTool.slug} onHireClick={(service) => { setHireService(service || 'Local SEO & Google Business Profile Optimization'); setHireModalOpen(true); }} />
+          </section>
         ) : (activeTool?.slug === 'roas-calculator' || activeTool?.slug === 'seo-roi-calculator') ? (
           <section className="py-12 px-6 max-w-6xl mx-auto space-y-8">
             <div className="flex items-center gap-2 text-xs text-slate-400 font-mono flex-wrap">
@@ -7497,14 +7517,20 @@ export default function App() {
               </ul>
             </div>
 
-            {/* Column 3: Local SEO Locations */}
+            {/* Column 3: Local SEO Catchment & Nationwide Locations */}
             <div className="space-y-3">
-              <h4 className="font-bold text-white text-xs uppercase tracking-wider font-mono text-teal-600">Locations (Local SEO)</h4>
-              <ul className="space-y-2">
-                <li><Link to="/seo-expert-in-hyderabad" onClick={() => handleSwitchCity('hyderabad')} className="hover:text-white transition-colors flex items-center gap-1.5"><MapPin className="w-3 h-3 text-teal-600" /> SEO Expert in Hyderabad, Sindh</Link></li>
-                <li><Link to="/locations/karachi" onClick={() => handleSwitchCity('karachi')} className="hover:text-white transition-colors flex items-center gap-1.5"><MapPin className="w-3 h-3 text-teal-600" /> SEO Expert in Karachi</Link></li>
-                <li><Link to="/locations/lahore" onClick={() => handleSwitchCity('lahore')} className="hover:text-white transition-colors flex items-center gap-1.5"><MapPin className="w-3 h-3 text-teal-600" /> SEO Specialist in Lahore</Link></li>
-                <li><Link to="/locations/islamabad" onClick={() => handleSwitchCity('islamabad')} className="hover:text-white transition-colors flex items-center gap-1.5"><MapPin className="w-3 h-3 text-teal-600" /> SEO Consultant in Islamabad</Link></li>
+              <h4 className="font-bold text-white text-xs uppercase tracking-wider font-mono text-teal-400">Local Catchment (Hyderabad)</h4>
+              <ul className="space-y-1.5 text-xs text-slate-300">
+                <li><Link to="/seo-expert-in-hyderabad" onClick={() => handleSwitchCity('hyderabad')} className="hover:text-white transition-colors flex items-center gap-1.5"><MapPin className="w-3 h-3 text-teal-400 shrink-0" /> Internet Marketing in Latifabad</Link></li>
+                <li><Link to="/seo-expert-in-hyderabad" onClick={() => handleSwitchCity('hyderabad')} className="hover:text-white transition-colors flex items-center gap-1.5"><MapPin className="w-3 h-3 text-teal-400 shrink-0" /> SEO Services in Qasimabad</Link></li>
+                <li><Link to="/seo-expert-in-hyderabad" onClick={() => handleSwitchCity('hyderabad')} className="hover:text-white transition-colors flex items-center gap-1.5"><MapPin className="w-3 h-3 text-teal-400 shrink-0" /> Digital Agency in Saddar & Auto Bahn</Link></li>
+                <li><Link to="/seo-expert-in-hyderabad" onClick={() => handleSwitchCity('hyderabad')} className="hover:text-white transition-colors flex items-center gap-1.5"><MapPin className="w-3 h-3 text-teal-400 shrink-0" /> Local SEO in Kotri & Jamshoro</Link></li>
+              </ul>
+              <h4 className="font-bold text-white text-xs uppercase tracking-wider font-mono text-teal-400 pt-2">Nationwide Client Services</h4>
+              <ul className="space-y-1.5 text-xs text-slate-300">
+                <li><Link to="/locations/karachi" onClick={() => handleSwitchCity('karachi')} className="hover:text-white transition-colors flex items-center gap-1.5"><Globe className="w-3 h-3 text-cyan-400 shrink-0" /> SEO Consultant in Karachi</Link></li>
+                <li><Link to="/locations/lahore" onClick={() => handleSwitchCity('lahore')} className="hover:text-white transition-colors flex items-center gap-1.5"><Globe className="w-3 h-3 text-cyan-400 shrink-0" /> SEO Specialist in Lahore</Link></li>
+                <li><Link to="/locations/islamabad" onClick={() => handleSwitchCity('islamabad')} className="hover:text-white transition-colors flex items-center gap-1.5"><Globe className="w-3 h-3 text-cyan-400 shrink-0" /> SEO Consultant in Islamabad</Link></li>
               </ul>
             </div>
 

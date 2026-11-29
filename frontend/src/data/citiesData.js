@@ -9,7 +9,7 @@ export const CITIES_DATA = {
     geo: { lat: 25.3509, lng: 68.3445 },
     primaryKeyword: 'SEO Expert in Hyderabad',
     secondaryKeyword: 'SEO Expert in Hyderabad Sindh',
-    localAreas: ['Latifabad', 'Qasimabad', 'Jamshoro', 'Saddar', 'Kotri', 'Hussainabad', 'Autobhan', 'Heerabad', 'Bismillah City Unit 10'],
+    localAreas: ['Latifabad', 'Qasimabad', 'Saddar Hyderabad', 'Auto Bahn', 'Hyderabad', 'Kotri', 'Jamshoro', 'Bismillah City Unit 10'],
     heroBadge: 'Local Search & Google Business Profile Management in Hyderabad',
     headline: 'Dominating Local Search Across Hyderabad Commercial Districts',
     metaTitle: 'Local SEO Services in Hyderabad Sindh (2026) | Waqas Mehmood',

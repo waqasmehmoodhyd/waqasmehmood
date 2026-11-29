@@ -1699,4 +1699,170 @@ export const TOOLS_SEO_DATA = {
       }
     ]
   },
+
+  // =========================================================================
+  // PILLAR 5: GOOGLE BUSINESS PROFILE (GBP) AI TOOLS (3 NEW TOOLS)
+  // =========================================================================
+
+  'gmb-review-response-generator': {
+    focusKeyword: 'ai gmb review response generator free',
+    secondaryKeywords: [
+      'google review reply generator',
+      'ai review responder local seo',
+      'negative review response template',
+      'google business profile review reply',
+      'sentiment analyzer google reviews'
+    ],
+    h2Title: 'AI Google Business Profile Review Response Generator & Sentiment Guide',
+    metaTitle: 'AI GMB Review Response Generator - Free Local SEO Tool | Waqas Mehmood',
+    metaDesc: 'Generate professional, empathetic, and local SEO-optimized responses to 1-5 star Google reviews instantly. Turn feedback into local 3-pack ranking signals!',
+    intro: 'Responding to customer reviews on Google Business Profile is a proven local SEO ranking factor. This AI tool analyzes customer sentiment, incorporates localized entity keywords, and creates personalized, multi-tone review responses in seconds.',
+    googleFactor: 'Google explicitly states that responding to reviews builds consumer trust and improves local search visibility. Profiles with active owner responses earn 35% higher customer engagement and stronger Local 3-Pack placement.',
+    benchmarks: [
+      { metric: 'Recommended Response Time', ideal: '< 24 Hours', note: 'Fast response velocity signals active business management to Google algorithms.' },
+      { metric: 'Response Rate Target', ideal: '100% of All Reviews', note: 'Both positive and negative reviews must be acknowledged.' },
+      { metric: 'Local Entity Inclusion', ideal: 'Business Name & City Area', note: 'Reinforces geo-signals naturally without spamming.' },
+      { metric: 'Negative Dispute Protocol', ideal: 'Offline Resolution Channel', note: 'Always provide phone or email for 1-2 star complaints.' }
+    ],
+    actionChecklist: [
+      'Paste the reviewer name, star rating (1 to 5), and review text into the generator.',
+      'Select your desired brand tone: Warm, Professional, Grateful, or Apologetic.',
+      'Review the real-time sentiment analysis breakdown.',
+      'Pick from 3 AI variations tailored for customer delight and local SEO entities.',
+      'Click Copy Response and publish directly to your Google Business Profile dashboard.'
+    ],
+    authoritySources: {
+      name: 'Google Business Profile Help - Manage & Respond to Reviews',
+      url: 'https://support.google.com/business/answer/3474050',
+      citation: 'Official guidelines on review management, customer engagement, and responding to negative feedback.'
+    },
+    partnerResource: PARTNER_RESOURCES.seoTools,
+    relatedSlugs: ['google-business-profile-checker', 'gmb-post-generator', 'gmb-description-generator'],
+    faqs: [
+      {
+        q: 'Why is responding to Google reviews important for Local SEO?',
+        a: 'Google algorithms consider review response velocity and frequency as an active prominence signal. Businesses that reply to reviews regularly rank higher in the Local 3-Pack and Google Maps.'
+      },
+      {
+        q: 'How should I respond to a 1-star negative review?',
+        a: 'Never argue publicly. Acknowledge the customer frustration empathetically, apologize for falling short of standards, and immediately direct the conversation to an offline phone number or email to resolve the issue privately.'
+      },
+      {
+        q: 'Can I include keywords in my review replies?',
+        a: 'Yes, naturally mentioning your city, neighborhood, and primary service reinforces semantic topical relevance for Google Maps without triggering keyword stuffing penalties.'
+      },
+      {
+        q: 'Is this AI review response generator free?',
+        a: 'Yes, 100% free with unlimited generation, sentiment classification, and 3 distinct reply options for every review.'
+      }
+    ]
+  },
+
+  'gmb-post-generator': {
+    focusKeyword: 'ai gmb post generator free google business profile',
+    secondaryKeywords: [
+      'google business profile post creator',
+      'gmb updates and offers generator',
+      'local seo post generator',
+      'google maps post templates',
+      'gmb event post creator'
+    ],
+    h2Title: 'AI Google Business Profile Post & Update Creator for Local 3-Pack Growth',
+    metaTitle: 'AI GMB Post Generator - Free Google Business Profile Updates | Waqas Mehmood',
+    metaDesc: 'Create high-engagement Google Business Profile posts, limited-time offers, and events with emojis, call-to-actions, and local hashtags in 1 click.',
+    intro: 'Keep your Google listing fresh and active with high-converting Google Posts. This tool generates ready-to-publish updates, special promos, and announcements calibrated for maximum click-through rates and local search relevance.',
+    googleFactor: 'Active Google Posts show up directly in Google Search knowledge panels and Google Maps listings. Consistent posting signals high operational vitality, increasing customer calls and website clicks.',
+    benchmarks: [
+      { metric: 'Posting Frequency', ideal: '1 to 2 Posts / Week', note: 'Keeps your listing continuously ranked in Google Maps local feed.' },
+      { metric: 'Character Length', ideal: '150 - 300 Characters (Max 1500)', note: 'Concise, high-impact copy converts best on mobile devices.' },
+      { metric: 'Call to Action (CTA)', ideal: 'Book, Call, or Learn More', note: 'Always attach an actionable button to drive direct conversions.' },
+      { metric: 'Image Format', ideal: '1200x900px (4:3 Ratio)', note: 'Ensures crisp rendering on mobile knowledge panels.' }
+    ],
+    actionChecklist: [
+      'Select your post type: Special Offer, Standard Update, Event, or Product Showcase.',
+      'Enter your headline, core discount/offer, and target urgency.',
+      'Input local SEO keywords to generate custom local hashtags.',
+      'Select your primary CTA button (Book Now, Call Now, Get Offer).',
+      'Click Generate and copy the ready-to-publish post directly to your GBP manager.'
+    ],
+    authoritySources: {
+      name: 'Google Business Profile Help - About Google Posts',
+      url: 'https://support.google.com/business/answer/7342169',
+      citation: 'Official documentation on creating engaging posts, announcements, and offers on Google Business Profile.'
+    },
+    partnerResource: PARTNER_RESOURCES.seoTools,
+    relatedSlugs: ['gmb-review-response-generator', 'gmb-description-generator', 'local-rank-checker'],
+    faqs: [
+      {
+        q: 'Do Google Business Profile posts improve search rankings?',
+        a: 'Yes. While posts themselves do not pass PageRank, they provide fresh entity signals, increase click-through rates, and keep local listings competitive in Google Maps search results.'
+      },
+      {
+        q: 'How long do Google Posts stay active on my profile?',
+        a: 'Standard updates remain visible in your profile feed, while special offers and events display prominent countdown badges until their designated expiration date.'
+      },
+      {
+        q: 'What is the maximum character limit for a Google Post?',
+        a: 'Google allows up to 1,500 characters, but optimal mobile conversion happens within the first 150 to 300 characters.'
+      },
+      {
+        q: 'Is this GMB post generator completely free?',
+        a: 'Yes, 100% free with unlimited generation for offers, announcements, and events.'
+      }
+    ]
+  },
+
+  'gmb-description-generator': {
+    focusKeyword: 'ai gmb description generator 750 characters',
+    secondaryKeywords: [
+      'google business profile description generator',
+      '750 char gmb bio creator',
+      'local seo business description writer',
+      'gmb about us text generator',
+      'google maps listing bio optimizer'
+    ],
+    h2Title: 'AI 750-Character Google Business Profile Description Generator & Entity Guide',
+    metaTitle: 'AI GMB 750-Char Description Generator - Free Local SEO Tool | Waqas Mehmood',
+    metaDesc: 'Generate 100% compliant, 750-character Google Business Profile descriptions with front-loaded keywords for maximum mobile visibility and Local 3-Pack rank.',
+    intro: 'Your Google Business Profile description is limited to exactly 750 characters, with mobile devices truncating text at the 250-character mark. This AI tool crafts high-authority, keyword-rich business descriptions that maximize trust, services, and local prominence.',
+    googleFactor: 'Google algorithms scan your business description for primary service entities, service areas, and trust credentials. Placing core services and location keywords in the first 250 characters maximizes mobile user engagement.',
+    benchmarks: [
+      { metric: 'Strict Character Limit', ideal: 'Max 750 Characters', note: 'Google rejects descriptions exceeding 750 characters.' },
+      { metric: 'Mobile Fold Cutoff', ideal: 'First 200 - 250 Characters', note: 'Crucial keywords and location must be front-loaded before "...More".' },
+      { metric: 'HTML & Links Policy', ideal: 'Plain Text Only (No URLs/HTML)', note: 'Google strictly prohibits links and sales promotions in descriptions.' },
+      { metric: 'Core Entity Inclusions', ideal: 'Experience, Services, Location, USP', note: 'Provides comprehensive context for both users and search bots.' }
+    ],
+    actionChecklist: [
+      'Enter your business name, primary category, and operational location.',
+      'Input your years of experience, core services list, and unique selling points.',
+      'Click Generate to produce 3 distinct 750-character description formulas.',
+      'Verify character count and compliance with Google Business Profile policies.',
+      'Copy your favorite description and paste it into your Google Business Profile dashboard.'
+    ],
+    authoritySources: {
+      name: 'Google Business Profile Help - Business Description Guidelines',
+      url: 'https://support.google.com/business/answer/3038177',
+      citation: 'Official Google policies governing description content, prohibited URLs, and compliance requirements.'
+    },
+    partnerResource: PARTNER_RESOURCES.seoTools,
+    relatedSlugs: ['gmb-review-response-generator', 'gmb-post-generator', 'local-seo-audit-tool'],
+    faqs: [
+      {
+        q: 'What is the character limit for a Google Business Profile description?',
+        a: 'Google allows a maximum of 750 characters. Our generator ensures every variation stays within this strict limit while maximizing valuable content.'
+      },
+      {
+        q: 'Can I include links or phone numbers in my GMB description?',
+        a: 'No. Google guidelines strictly forbid URLs, hyperlinks, pricing information, and promotional sales pitch slogans in the description section.'
+      },
+      {
+        q: 'Why should I front-load keywords in the first 250 characters?',
+        a: 'On smartphones, Google truncates the description after 250 characters with a "...More" expandable link. Putting your main services and city in the first 200 characters ensures every searcher sees them instantly.'
+      },
+      {
+        q: 'Is this GMB description generator free?',
+        a: 'Yes, 100% free with unlimited generation and instant character verification.'
+      }
+    ]
+  }
 };

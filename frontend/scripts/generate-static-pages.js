@@ -116,12 +116,19 @@ const renderFooter = () => `
       </ul>
     </div>
     <div>
-      <h3 class="text-slate-900 font-semibold text-sm mb-3">Local SEO Locations</h3>
-      <ul class="space-y-2">
-        <li><a href="/seo-expert-in-hyderabad" class="hover:text-teal-600">SEO Expert in Hyderabad</a></li>
-        <li><a href="/locations/karachi" class="hover:text-teal-600">SEO Expert in Karachi</a></li>
-        <li><a href="/locations/lahore" class="hover:text-teal-600">SEO Specialist Lahore</a></li>
-        <li><a href="/locations/islamabad" class="hover:text-teal-600">SEO Consultant Islamabad</a></li>
+      <h3 class="text-slate-900 font-semibold text-sm mb-2.5">Local Catchment (Hyderabad & Surrounding)</h3>
+      <ul class="space-y-1.5 text-xs mb-4">
+        <li><a href="/seo-expert-in-hyderabad#latifabad" class="hover:text-teal-600 flex items-center gap-1.5"><span class="text-teal-600">📍</span> Internet Marketing in Latifabad</a></li>
+        <li><a href="/seo-expert-in-hyderabad#qasimabad" class="hover:text-teal-600 flex items-center gap-1.5"><span class="text-teal-600">📍</span> SEO Services in Qasimabad</a></li>
+        <li><a href="/seo-expert-in-hyderabad#autobahn-saddar" class="hover:text-teal-600 flex items-center gap-1.5"><span class="text-teal-600">📍</span> Digital Agency in Saddar & Auto Bahn</a></li>
+        <li><a href="/seo-expert-in-hyderabad#kotri-jamshoro" class="hover:text-teal-600 flex items-center gap-1.5"><span class="text-teal-600">📍</span> Local SEO in Kotri & Jamshoro</a></li>
+        <li><a href="/seo-expert-in-hyderabad" class="text-teal-700 font-bold hover:underline flex items-center gap-1.5"><span class="text-teal-600">⭐</span> SEO Expert in Hyderabad (HQ)</a></li>
+      </ul>
+      <h3 class="text-slate-900 font-semibold text-sm mb-2">Nationwide Client Services (Organic)</h3>
+      <ul class="space-y-1 text-xs">
+        <li><a href="/locations/karachi" class="hover:text-teal-600 flex items-center gap-1.5"><span>🌐</span> SEO Consultant in Karachi</a></li>
+        <li><a href="/locations/lahore" class="hover:text-teal-600 flex items-center gap-1.5"><span>🌐</span> SEO Specialist in Lahore</a></li>
+        <li><a href="/locations/islamabad" class="hover:text-teal-600 flex items-center gap-1.5"><span>🌐</span> SEO Consultant in Islamabad</a></li>
         <li><a href="/contact" class="hover:text-teal-600 font-semibold text-teal-700">Request Custom SEO Audit &rarr;</a></li>
       </ul>
     </div>
@@ -1104,11 +1111,14 @@ const PILLARS_CONFIG = [
   },
   {
     path: '/ai-tools',
-    title: 'Free AI Tools & Multimodal Solvers (2026) | Waqas Mehmood',
-    description: 'Explore free AI web tools by Waqas Mehmood: AI AEO & GEO Analyzer, Free AI Math Solver, Free AI Website Crawler, and PPC Calculators. Try free AI tools now!',
-    h1: 'Free AI Tools & Multimodal Problem Solvers',
+    title: 'Free AI Tools & Google Business Profile Suite (2026) | Waqas Mehmood',
+    description: 'Explore free AI web tools by Waqas Mehmood: AI AEO & GEO Analyzer, Google Business Profile AI Review Responder, GMB Post Generator, 750-Char Description Creator, Free AI Math Solver, and Website Crawler.',
+    h1: 'Free AI Tools & Google Business Profile Suite',
     tools: [
       { slug: 'ai-aeo-geo-analyzer', name: 'AI, AEO & GEO Search Engine Analyzer' },
+      { slug: 'gmb-review-response-generator', name: 'AI GMB Review Response Generator' },
+      { slug: 'gmb-post-generator', name: 'AI GMB Post & Update Creator' },
+      { slug: 'gmb-description-generator', name: 'AI GMB 750-Char Description Generator' },
       { slug: 'ai-math-solver', name: 'Free AI Math Solver' },
       { slug: 'website-crawler', name: 'Free AI Website Crawler & Auditor' },
       { slug: 'roas-calculator', name: 'Google Ads ROAS & Breakeven Calculator' },
@@ -1594,6 +1604,59 @@ for (const [slug, city] of Object.entries(CITIES_DATA)) {
     </div>
   </section>
 
+  <!-- Local Catchment Sub-Area Hubs (Grid Dominance) -->
+  <section class="p-8 rounded-3xl bg-slate-900/80 border border-slate-800 space-y-6">
+    <div class="flex items-center justify-between flex-wrap gap-2">
+      <div>
+        <span class="text-xs font-mono font-bold text-teal-400 uppercase tracking-wider block mb-1">Local Catchment Zones</span>
+        <h2 class="text-2xl font-bold text-white">Serving High-Intent Businesses Across Hyderabad Districts</h2>
+      </div>
+      <span class="px-3 py-1 rounded-full bg-teal-500/10 text-teal-300 border border-teal-500/30 text-xs font-bold">15km Extended Radius</span>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+      <div id="latifabad" class="p-5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2 hover:border-teal-500/50 transition-all">
+        <div class="flex items-center gap-2 text-teal-400 font-bold text-sm">
+          <span>📍</span>
+          <span>Latifabad (Units 7, 8, 10, 11) - Physical HQ</span>
+        </div>
+        <p class="text-slate-300 leading-relaxed">
+          Operating directly from Bismillah City Unit 10. Providing dedicated SEO, local citation cleanup, Google Maps 3-Pack optimization, and high-ROAS PPC advertising for retail clinics, salons, pharmacies, and commercial offices across all Latifabad units.
+        </p>
+      </div>
+
+      <div id="qasimabad" class="p-5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2 hover:border-teal-500/50 transition-all">
+        <div class="flex items-center gap-2 text-cyan-400 font-bold text-sm">
+          <span>📍</span>
+          <span>Qasimabad &amp; Citizen Colony</span>
+        </div>
+        <p class="text-slate-300 leading-relaxed">
+          Targeting the affluent commercial hubs of Naseem Nagar, Citizen Colony, and Wadhu Wah Road. We help restaurants, real estate consultants, diagnostic labs, and professional service firms capture Page 1 rankings.
+        </p>
+      </div>
+
+      <div id="autobahn-saddar" class="p-5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2 hover:border-teal-500/50 transition-all">
+        <div class="flex items-center gap-2 text-amber-400 font-bold text-sm">
+          <span>📍</span>
+          <span>Auto Bahn Road &amp; Saddar Cantonment</span>
+        </div>
+        <p class="text-slate-300 leading-relaxed">
+          Dominating commercial intent along Auto Bahn's retail corridor and Saddar's wholesale market. Delivering local competitor gap analysis, transactional keyword siloing, and verified Google Business Profile review acquisition.
+        </p>
+      </div>
+
+      <div id="kotri-jamshoro" class="p-5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2 hover:border-teal-500/50 transition-all">
+        <div class="flex items-center gap-2 text-purple-400 font-bold text-sm">
+          <span>📍</span>
+          <span>Kotri Industrial Area &amp; Jamshoro</span>
+        </div>
+        <p class="text-slate-300 leading-relaxed">
+          Providing specialized B2B SEO, lead generation, and technical web engineering for industrial manufacturing units, export businesses, engineering suppliers, and educational institutions in Kotri and Jamshoro.
+        </p>
+      </div>
+    </div>
+  </section>
+
   <!-- Interactive Map & NAP Card -->
   <section class="p-8 rounded-3xl bg-slate-900/60 border border-slate-800 space-y-6">
     <h2 class="text-2xl font-bold text-white">Visit Our Office or Connect in Latifabad</h2>
@@ -1664,6 +1727,16 @@ for (const [slug, city] of Object.entries(CITIES_DATA)) {
       contentHtml: hyderabadExpertHtml
     }));
     generatedRoutes.push('/seo-expert-in-hyderabad');
+
+    writeRouteFile('/seo-services-hyderabad', generatePageHtml({
+      path: '/seo-services-hyderabad',
+      title: 'Best SEO & Digital Marketing Services in Hyderabad, Sindh | Waqas Mehmood',
+      description: 'Top-rated SEO and digital marketing services across Latifabad, Qasimabad, Auto Bahn Road, and Kotri. Dominate Google Maps 3-Pack with Waqas Mehmood.',
+      canonicalPath: '/seo-services-hyderabad',
+      schemaJson: citySchema,
+      contentHtml: hyderabadExpertHtml
+    }));
+    generatedRoutes.push('/seo-services-hyderabad');
   }
 }
 

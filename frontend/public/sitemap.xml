@@ -229,6 +229,26 @@
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
+  <url>
+    <loc>https://waqasmehmood.com/tools/gmb-review-response-generator</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://waqasmehmood.com/tools/gmb-post-generator</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://waqasmehmood.com/tools/gmb-description-generator</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://waqasmehmood.com/seo-services-hyderabad</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
 
   <!-- Blog Hub & Guides -->
   <url>
