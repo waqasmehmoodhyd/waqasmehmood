@@ -2192,11 +2192,17 @@ export default function App() {
             onClick={() => { goToTab('home'); setAuditResult(null); setMobileMenuOpen(false); }} 
             className="flex items-center gap-2 sm:gap-2.5 group text-left cursor-pointer shrink-0"
           >
-            <img 
-              src="/logo-mark.png" 
-              alt="Waqas Mehmood Logo" 
-              className="w-8 h-8 sm:w-9 sm:h-9 object-contain shrink-0 group-hover:scale-105 transition-all"
-            />
+            <picture>
+              <source srcSet="/logo-mark.webp" type="image/webp" />
+              <img 
+                src="/logo-mark.png" 
+                alt="Waqas Mehmood Logo" 
+                width="36"
+                height="36"
+                decoding="async"
+                className="w-8 h-8 sm:w-9 sm:h-9 object-contain shrink-0 group-hover:scale-105 transition-all"
+              />
+            </picture>
             <div>
               <span className="font-extrabold text-sm sm:text-[15px] tracking-tight text-slate-900 block group-hover:text-teal-600 transition-colors whitespace-nowrap">
                 WAQAS MEHMOOD
@@ -2709,12 +2715,18 @@ export default function App() {
                 <div className="lg:col-span-5 relative flex items-center justify-center mt-6 lg:mt-0">
                   <div className="absolute w-56 h-56 xs:w-72 xs:h-72 sm:w-88 sm:h-88 rounded-full bg-gradient-to-tr from-teal-400/25 via-emerald-300/20 to-teal-500/10 blur-2xl pointer-events-none"></div>
                   <div className="relative z-10 portrait-hero-frame">
-                    <img 
-                      src="/waqas-portrait.png" 
-                      alt="Waqas Mehmood - Best SEO Expert & Senior SEO Specialist" 
-                      className="w-52 h-52 xs:w-64 xs:h-64 sm:w-80 sm:h-80 lg:w-92 lg:h-92 rounded-full object-cover shadow-sm"
-                      loading="eager"
-                    />
+                    <picture>
+                      <source srcSet="/waqas-portrait.webp" type="image/webp" />
+                      <img 
+                        src="/waqas-portrait.png" 
+                        alt="Waqas Mehmood - Best SEO Expert & Senior SEO Specialist" 
+                        width="368"
+                        height="368"
+                        className="w-52 h-52 xs:w-64 xs:h-64 sm:w-80 sm:h-80 lg:w-92 lg:h-92 rounded-full object-cover shadow-sm"
+                        loading="eager"
+                        decoding="async"
+                      />
+                    </picture>
                   </div>
                 </div>
 
@@ -2799,7 +2811,10 @@ export default function App() {
                     <div className="flex items-center justify-between">
                       <div className="flex items-center gap-3">
                         <div className="w-10 h-10 rounded-full border border-teal-300 overflow-hidden shrink-0 shadow-xs">
-                          <img src="/waqas-portrait.png" alt="Waqas Mehmood" className="w-full h-full object-cover" />
+                          <picture>
+                            <source srcSet="/waqas-portrait.webp" type="image/webp" />
+                            <img src="/waqas-portrait.png" alt="Waqas Mehmood" width="40" height="40" loading="lazy" decoding="async" className="w-full h-full object-cover" />
+                          </picture>
                         </div>
                         <div>
                           <div className="text-sm font-bold text-slate-900 leading-tight">Waqas Mehmood</div>
@@ -3519,7 +3534,7 @@ export default function App() {
               {/* Card 1: What SEO Services */}
               <div className="p-8 rounded-3xl bg-slate-900/70 border border-slate-800 space-y-4" id="what-seo-services">
                 <span className="text-xs font-mono font-bold uppercase tracking-wider text-cyan-400 block">Direct Answer • AEO & Search Intent</span>
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-white">What SEO Services Does Waqas Mehmood Provide?</h2>
+                <h2 id="seo-services" className="text-2xl sm:text-3xl font-extrabold text-white scroll-mt-20">What SEO Services Does Waqas Mehmood Provide?</h2>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
                   Waqas Mehmood provides end-to-end SEO services covering comprehensive technical SEO audits, Core Web Vitals optimization, on-page topical keyword siloing, high-intent Local SEO Google Maps 3-Pack rankings, and dedicated monthly SEO management. Every retainer is paired with 32 free proprietary in-house diagnostic tools built natively for deep DOM analysis.
                 </p>
@@ -3546,7 +3561,7 @@ export default function App() {
               {/* Card 2: Technical SEO Definition */}
               <div className="p-8 rounded-3xl bg-slate-900/70 border border-slate-800 space-y-4" id="technical-seo-audit">
                 <span className="text-xs font-mono font-bold uppercase tracking-wider text-cyan-400 block">Definition & Diagnostic Standards</span>
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-white">What Is a Technical SEO Audit?</h2>
+                <h2 id="technical-seo-audit-heading" className="text-2xl sm:text-3xl font-extrabold text-white scroll-mt-20">What Is a Technical SEO Audit?</h2>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
                   A technical SEO audit is a review of website infrastructure factors that affect how search engine bots crawl, render, index, and rank web pages. It evaluates indexability status codes, robots.txt directives, XML sitemaps, canonical tags, redirect chains, JSON-LD structured data, and mobile Core Web Vitals (LCP, INP, CLS) to eliminate architectural bottlenecks.
                 </p>
@@ -3561,7 +3576,7 @@ export default function App() {
               {/* Card 3: Local SEO 3-Step Strategy */}
               <div className="p-8 rounded-3xl bg-slate-900/70 border border-slate-800 space-y-4" id="local-seo-ranking">
                 <span className="text-xs font-mono font-bold uppercase tracking-wider text-cyan-400 block">Actionable Local Strategy</span>
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-white">How Can Local SEO Help a Business?</h2>
+                <h2 id="local-seo-benefits" className="text-2xl sm:text-3xl font-extrabold text-white scroll-mt-20">How Can Local SEO Help a Business?</h2>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
                   Local SEO helps physical and service-area businesses capture high-converting customers searching in their immediate geographic market. Waqas Mehmood executes a proven 3-stage local search roadmap:
                 </p>
@@ -3581,16 +3596,17 @@ export default function App() {
               {/* Card 4: SEO vs Google Ads Comparison Table */}
               <div className="p-8 rounded-3xl bg-slate-900/70 border border-slate-800 space-y-4 overflow-x-auto" id="seo-vs-google-ads">
                 <span className="text-xs font-mono font-bold uppercase tracking-wider text-cyan-400 block">Strategic Comparison Table</span>
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-white">SEO vs. Google Ads: What Is the Difference?</h2>
+                <h2 id="seo-vs-google-ads-heading" className="text-2xl sm:text-3xl font-extrabold text-white scroll-mt-20">SEO vs. Google Ads: What Is the Difference?</h2>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
                   Understanding when to deploy organic search optimization versus paid search advertising maximizes total marketing blended return on investment (ROAS):
                 </p>
-                <table className="w-full text-left text-xs text-slate-300 border-collapse min-w-[550px]">
+                <table className="w-full text-left text-xs text-slate-300 border-collapse min-w-[550px]" id="comparison-table-seo-vs-ads" aria-label="SEO vs Google Ads Comparison Table">
+                  <caption className="sr-only">Strategic Comparison between Organic Search (SEO) and Google Ads (PPC)</caption>
                   <thead>
-                    <tr class="border-b border-slate-800 text-white font-mono text-xs uppercase bg-slate-950/60">
-                      <th className="p-3 font-semibold text-cyan-400">Evaluation Metric</th>
-                      <th className="p-3 font-semibold text-white">Organic Search (SEO)</th>
-                      <th className="p-3 font-semibold text-indigo-400">Google Ads (PPC)</th>
+                    <tr className="border-b border-slate-800 text-white font-mono text-xs uppercase bg-slate-950/60">
+                      <th scope="col" className="p-3 font-semibold text-cyan-400">Evaluation Metric</th>
+                      <th scope="col" className="p-3 font-semibold text-white">Organic Search (SEO)</th>
+                      <th scope="col" className="p-3 font-semibold text-indigo-400">Google Ads (PPC)</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-800/60">
@@ -7411,11 +7427,18 @@ export default function App() {
             {/* Column 1: Brand & Bio */}
             <div className="space-y-3">
               <div className="flex items-center gap-3">
-                <img 
-                  src="/logo-mark.png" 
-                  alt="Waqas Mehmood Logo" 
-                  className="w-9 h-9 sm:w-10 sm:h-10 object-contain shrink-0" 
-                />
+                <picture>
+                  <source srcSet="/logo-mark.webp" type="image/webp" />
+                  <img 
+                    src="/logo-mark.png" 
+                    alt="Waqas Mehmood Logo" 
+                    width="40"
+                    height="40"
+                    loading="lazy"
+                    decoding="async"
+                    className="w-9 h-9 sm:w-10 sm:h-10 object-contain shrink-0" 
+                  />
+                </picture>
                 <div>
                   <span className="font-extrabold text-white text-sm block">Waqas Mehmood</span>
                   <span className="text-[10px] text-teal-400 font-mono tracking-wider uppercase block font-bold">Best SEO Expert & Senior Specialist</span>
