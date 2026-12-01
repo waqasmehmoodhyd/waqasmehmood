@@ -131,13 +131,13 @@ export default function BlogPostView({ postSlug, onBackToHub, onSelectPost, onOp
         </div>
 
         {/* Cover Image */}
-        <div className="relative rounded-3xl overflow-hidden h-72 sm:h-96 w-full shadow-2xl border border-slate-800">
+        <div className="relative rounded-3xl overflow-hidden aspect-[16/9] w-full shadow-2xl border border-slate-800 bg-slate-50">
           <img 
             src={post.coverImage} 
-            alt={post.title}
+            alt={`${post.title} - ${post.focusKeyword || post.categoryLabel} Guide`}
             width="1200"
-            height="630"
-            loading="lazy"
+            height="675"
+            loading="eager"
             decoding="async"
             className="w-full h-full object-cover"
           />
@@ -168,7 +168,7 @@ export default function BlogPostView({ postSlug, onBackToHub, onSelectPost, onOp
       {/* Article Body Content */}
       <div className="space-y-12 text-slate-200 leading-relaxed text-sm sm:text-base">
         {post.sections.map((sec) => (
-          <section key={sec.id} id={sec.id} className="space-y-4 pt-4 scroll-mt-24">
+          <section key={sec.id} aria-labelledby={sec.id} className="space-y-4 pt-4 scroll-mt-24">
             <h2 id={sec.id} className="text-xl sm:text-2xl font-bold text-white tracking-tight border-b border-slate-800/80 pb-2">
               {sec.title}
             </h2>

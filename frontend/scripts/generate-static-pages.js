@@ -1951,11 +1951,32 @@ for (const post of BLOG_POSTS) {
       <span>•</span>
       <span>${post.readTime}</span>
     </div>
+    ${post.coverImage ? `
+      <div class="relative rounded-3xl overflow-hidden aspect-[16/9] w-full shadow-2xl border border-slate-800 bg-slate-50 mt-4">
+        <img src="${post.coverImage}" alt="${post.title} - ${post.focusKeyword || post.categoryLabel} Guide" width="1200" height="675" loading="eager" decoding="async" class="w-full h-full object-cover" />
+      </div>
+    ` : ''}
   </header>
+
+  ${post.sections && post.sections.length > 0 ? `
+    <nav aria-label="Table of Contents" class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800 space-y-3">
+      <h3 class="text-xs font-mono font-bold text-cyan-400 uppercase tracking-wider">Table of Contents: ${post.focusKeyword || post.categoryLabel}</h3>
+      <ol class="space-y-1.5 text-xs">
+        ${post.sections.map((sec, idx) => `
+          <li>
+            <a href="#${sec.id}" class="block text-slate-300 hover:text-cyan-400 transition-colors py-0.5">
+              <span class="text-slate-500 font-mono mr-2">${idx + 1}.</span>
+              <span>${sec.title}</span>
+            </a>
+          </li>
+        `).join('')}
+      </ol>
+    </nav>
+  ` : ''}
 
   <div class="space-y-10 text-sm text-slate-300 leading-relaxed">
     ${post.sections.map(section => `
-      <section id="${section.id}" class="space-y-4 pt-4">
+      <section aria-labelledby="${section.id}" class="space-y-4 pt-4">
         <h2 id="${section.id}" class="text-2xl font-bold text-white tracking-tight border-b border-slate-800/80 pb-2">${section.title}</h2>
         
         ${section.directAnswer ? `
@@ -2065,11 +2086,16 @@ for (const post of BLOG_POSTS) {
 </article>
   `;
 
+  const ogCoverImage = post.coverImage
+    ? (post.coverImage.startsWith('http') ? post.coverImage : `https://waqasmehmood.com${post.coverImage}`)
+    : 'https://waqasmehmood.com/og-image.png';
+
   writeRouteFile(postRoute, generatePageHtml({
     path: postRoute,
     title: postTitle,
     description: postDesc,
     canonicalPath: postRoute,
+    image: ogCoverImage,
     schemaJson: postSchema,
     contentHtml: postHtml
   }));
