@@ -1282,7 +1282,7 @@ export const BLOG_POSTS = [
     "readTime": "9 min read",
     "publishedAt": "2026-11-14",
     "updatedAt": "2026-11-16",
-    "coverImage": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1200&q=80",
+    "coverImage": "/blog-thumbs/ai-aeo-geo-search-engine-optimization-guide.webp",
     "excerpt": "Master ai search optimization with this practical guide. How enterprise brands and modern websites optimize for Google AI Overviews, Perplexity, and ChatGPT Search using entity-based AEO and Generative Engine Optimization (GEO).",
     "featured": true,
     "toolCta": {
@@ -1422,7 +1422,7 @@ export const BLOG_POSTS = [
     "readTime": "8 min read",
     "publishedAt": "2026-11-14",
     "updatedAt": "2026-11-16",
-    "coverImage": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=1200&q=80",
+    "coverImage": "/blog-thumbs/website-crawler-technical-seo-audit-guide.webp",
     "excerpt": "Master website crawler audit with this practical guide. How to crawl your website like search engines do, discover orphan pages, diagnose crawl depth bottlenecks, and resolve internal link equity leaks.",
     "featured": false,
     "toolCta": {
@@ -1556,7 +1556,7 @@ export const BLOG_POSTS = [
     "readTime": "9 min read",
     "publishedAt": "2026-11-15",
     "updatedAt": "2026-11-16",
-    "coverImage": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
+    "coverImage": "/blog-thumbs/advanced-schema-markup-generator-guide.webp",
     "excerpt": "How to construct interconnected JSON-LD schema graphs that establish unmistakable brand entity authority, win rich snippets, and feed generative AI knowledge bases.",
     "featured": false,
     "toolCta": {
@@ -1696,7 +1696,7 @@ export const BLOG_POSTS = [
     "readTime": "8 min read",
     "publishedAt": "2026-11-15",
     "updatedAt": "2026-11-16",
-    "coverImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
+    "coverImage": "/blog-thumbs/google-ads-roas-vs-seo-roi-calculator-guide.webp",
     "excerpt": "Master google ads roas vs seo roi with this practical guide. How executive leadership and digital marketers model Return on Ad Spend (ROAS) against long-term SEO Return on Investment (ROI) to maximize search channel profitability.",
     "featured": false,
     "toolCta": {
@@ -1835,7 +1835,7 @@ export const BLOG_POSTS = [
     "readTime": "8 min read",
     "publishedAt": "2026-11-16",
     "updatedAt": "2026-11-16",
-    "coverImage": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=80",
+    "coverImage": "/blog-thumbs/google-business-profile-optimization-guide.webp",
     "excerpt": "How local businesses, clinics, and professional service firms rank in Google Maps 3-Pack by optimizing primary categories, review sentiment, and NAP citation consistency.",
     "featured": false,
     "toolCta": {
@@ -1975,7 +1975,7 @@ export const BLOG_POSTS = [
     "readTime": "6 min read",
     "publishedAt": "2026-11-16",
     "updatedAt": "2026-11-17",
-    "coverImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
+    "coverImage": "/blog-thumbs/detailed-seo-ai-engine-5min-powerup.webp",
     "excerpt": "How the official Detailed SEO & AI Engine Chrome extension enables marketing architects, developers, and agency owners to audit live DOM signals in under 5 minutes.",
     "featured": true,
     "toolCta": {
@@ -2120,7 +2120,7 @@ export const BLOG_POSTS = [
     "readTime": "7 min read",
     "publishedAt": "2026-11-16",
     "updatedAt": "2026-11-17",
-    "coverImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
+    "coverImage": "/blog-thumbs/step-by-step-full-page-audit.webp",
     "excerpt": "Master full-page seo audit with this practical guide. A complete practical walkthrough on installing the extension, inspecting DOM hierarchy, validating structured data, and generating client-ready audit reports.",
     "featured": false,
     "toolCta": {
@@ -2231,7 +2231,7 @@ export const BLOG_POSTS = [
     "readTime": "6 min read",
     "publishedAt": "2026-11-16",
     "updatedAt": "2026-11-17",
-    "coverImage": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&fit=crop&w=1200&q=80",
+    "coverImage": "/blog-thumbs/why-beats-traditional-toolkits.webp",
     "excerpt": "Why marketing teams are replacing fragmented, expensive SaaS subscriptions with lightweight, privacy-first in-browser diagnostic engines.",
     "featured": false,
     "toolCta": {
@@ -2364,7 +2364,7 @@ export const BLOG_POSTS = [
     "readTime": "6 min read",
     "publishedAt": "2026-11-16",
     "updatedAt": "2026-11-17",
-    "coverImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+    "coverImage": "/blog-thumbs/common-pitfalls-solutions.webp",
     "excerpt": "Master detailed seo with this practical guide. How to interpret yellow warning lines, optimize title characters for Google SERP pixel limits, and resolve Chrome installation notices.",
     "featured": false,
     "toolCta": {
@@ -2453,7 +2453,7 @@ export const BLOG_POSTS = [
     "readTime": "5 min read",
     "publishedAt": "2026-11-16",
     "updatedAt": "2026-11-17",
-    "coverImage": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "coverImage": "/blog-thumbs/future-roadmap.webp",
     "excerpt": "A forward-looking preview of next-generation features planned for Detailed SEO & AI Engine, including Firefox and Edge ports, and AI code fixes.",
     "featured": false,
     "toolCta": {
