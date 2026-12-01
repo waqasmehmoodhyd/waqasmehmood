@@ -1782,20 +1782,24 @@ const blogHubHtml = `
 
   <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
     ${BLOG_POSTS.map(post => `
-      <article class="p-6 rounded-2xl bg-slate-900/80 border border-slate-800 hover:border-cyan-500/40 transition-all flex flex-col justify-between space-y-4">
-        <div class="space-y-3">
-          <div class="flex items-center justify-between text-[11px] font-mono text-slate-400">
-            <span class="px-2.5 py-0.5 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 font-bold uppercase">${post.categoryLabel}</span>
-            <span>${post.readTime}</span>
+      <article class="group rounded-2xl bg-white border border-slate-200/90 hover:border-teal-500/40 shadow-sm hover:shadow-xl overflow-hidden transition-all flex flex-col justify-between">
+        <div>
+          <a href="/blog/${post.slug}" class="block aspect-[16/9] w-full overflow-hidden bg-slate-50 border-b border-slate-100">
+            <img src="${post.coverImage}" alt="${post.title}" width="1200" height="675" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" />
+          </a>
+          <div class="p-5 sm:p-6 space-y-2.5">
+            <div class="text-[11px] font-extrabold tracking-widest uppercase text-rose-600">${post.categoryLabel}</div>
+            <h2 class="text-base sm:text-lg font-black text-slate-900 hover:text-teal-700 transition-colors leading-snug">
+              <a href="/blog/${post.slug}">${post.title}</a>
+            </h2>
+            <p class="text-xs text-slate-600 leading-relaxed line-clamp-2">${post.excerpt}</p>
           </div>
-          <h2 class="text-lg font-bold text-white hover:text-cyan-300 transition-colors">
-            <a href="/blog/${post.slug}">${post.title}</a>
-          </h2>
-          <p class="text-xs text-slate-400 leading-relaxed">${post.excerpt}</p>
         </div>
-        <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between">
-          <span class="text-[11px] text-slate-500">Updated: ${post.updatedAt}</span>
-          <a href="/blog/${post.slug}" class="text-xs font-bold text-cyan-400 hover:text-cyan-300 flex items-center gap-1">Read Guide &rarr;</a>
+        <div class="px-5 sm:px-6 pb-5 pt-0">
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+            <a href="/blog/${post.slug}" class="text-xs font-semibold text-teal-700 hover:underline flex items-center gap-1">Read Article &rarr;</a>
+            <span class="text-[11px] font-mono text-slate-400">${post.readTime}</span>
+          </div>
         </div>
       </article>
     `).join('')}

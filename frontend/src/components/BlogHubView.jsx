@@ -99,47 +99,44 @@ export default function BlogHubView({ onSelectPost, onOpenHire, onOpenTool, onOp
       {selectedCategory === 'all' && !searchQuery && featuredPost && (
         <div 
           onClick={() => onSelectPost(featuredPost.slug)}
-          className="group rounded-3xl bg-slate-900/90 border border-slate-800 hover:border-cyan-500/50 shadow-2xl overflow-hidden cursor-pointer transition-all hover:-translate-y-1 grid md:grid-cols-12 gap-0"
+          className="group rounded-2xl bg-white border border-slate-200/90 hover:border-teal-500/50 shadow-sm hover:shadow-xl overflow-hidden cursor-pointer transition-all hover:-translate-y-1 grid md:grid-cols-12 gap-0"
         >
-          <div className="md:col-span-6 relative h-64 md:h-auto overflow-hidden bg-slate-950">
+          <div className="md:col-span-6 relative aspect-[16/9] md:aspect-auto overflow-hidden bg-slate-50">
             <img 
               src={featuredPost.coverImage} 
               alt={featuredPost.title}
               width="1200"
-              height="630"
-              loading="lazy"
+              height="675"
+              loading="eager"
               decoding="async"
-              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500"
             />
-            <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-cyan-500 text-slate-950 text-xs font-bold font-mono">
-              ★ Featured Playbook
-            </div>
           </div>
 
           <div className="md:col-span-6 p-6 sm:p-8 flex flex-col justify-between space-y-4">
             <div className="space-y-3">
-              <div className="flex items-center gap-3 text-xs text-slate-400 font-mono">
-                <span className="text-cyan-400 font-semibold">{featuredPost.categoryLabel}</span>
-                <span>•</span>
-                <span className="flex items-center gap-1"><Clock className="w-3.5 h-3.5" />{featuredPost.readTime}</span>
-                <span>•</span>
-                <span className="flex items-center gap-1"><Calendar className="w-3.5 h-3.5" />{featuredPost.publishedAt}</span>
+              <div className="flex items-center gap-2.5 text-[11px] font-extrabold tracking-widest uppercase">
+                <span className="text-rose-600">{featuredPost.categoryLabel}</span>
+                <span className="text-slate-300">•</span>
+                <span className="text-teal-700">Featured Playbook</span>
               </div>
 
-              <h2 className="text-xl sm:text-2xl font-black text-white group-hover:text-cyan-400 transition-colors leading-tight">
+              <h2 className="text-xl sm:text-2xl font-black text-slate-900 group-hover:text-teal-700 transition-colors leading-snug">
                 {featuredPost.title}
               </h2>
 
-              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed line-clamp-3">
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed line-clamp-3">
                 {featuredPost.excerpt}
               </p>
             </div>
 
-            <div className="pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-bold text-cyan-400">
+            <div className="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-teal-700">
               <span className="flex items-center gap-1.5 group-hover:underline">
                 Read Complete Technical Guide <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </span>
-              <span className="text-[11px] font-mono text-slate-500 font-normal">By Waqas Mehmood</span>
+              <span className="text-[11px] font-mono text-slate-500 font-normal flex items-center gap-2">
+                <Clock className="w-3.5 h-3.5" />{featuredPost.readTime}
+              </span>
             </div>
           </div>
         </div>
@@ -147,18 +144,18 @@ export default function BlogHubView({ onSelectPost, onOpenHire, onOpenTool, onOp
 
       {/* Grid of Articles */}
       <div className="space-y-6">
-        <div className="flex items-center justify-between pb-2 border-b border-slate-800">
-          <h3 className="text-sm font-mono uppercase font-bold text-slate-400 tracking-wider">
-            All Guides & Playbooks ({filteredPosts.length})
+        <div className="flex items-center justify-between pb-2 border-b border-slate-200/80">
+          <h3 className="text-xs font-mono uppercase font-bold text-slate-500 tracking-wider">
+            All Guides &amp; Playbooks ({filteredPosts.length})
           </h3>
         </div>
 
         {filteredPosts.length === 0 ? (
           <div className="text-center py-16 space-y-3">
-            <p className="text-slate-400 text-sm">No articles matched your search query.</p>
+            <p className="text-slate-500 text-sm">No articles matched your search query.</p>
             <button 
               onClick={() => { setSearchQuery(''); setSelectedCategory('all'); }}
-              className="text-xs text-cyan-400 underline font-semibold cursor-pointer"
+              className="text-xs text-teal-600 underline font-semibold cursor-pointer"
             >
               Reset Filters
             </button>
@@ -166,51 +163,46 @@ export default function BlogHubView({ onSelectPost, onOpenHire, onOpenTool, onOp
         ) : (
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {filteredPosts.map((post) => (
-              <div
+              <article
                 key={post.slug}
                 onClick={() => onSelectPost(post.slug)}
-                className="group rounded-3xl bg-slate-900/80 hover:bg-slate-900 border border-slate-800 hover:border-cyan-500/40 shadow-xl overflow-hidden cursor-pointer transition-all hover:-translate-y-1 flex flex-col justify-between"
+                className="group rounded-2xl bg-white border border-slate-200/90 hover:border-teal-500/40 shadow-sm hover:shadow-xl overflow-hidden cursor-pointer transition-all hover:-translate-y-1 flex flex-col justify-between"
               >
                 <div>
-                  <div className="relative h-48 w-full overflow-hidden bg-slate-950">
+                  <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-50 border-b border-slate-100">
                     <img 
                       src={post.coverImage} 
                       alt={post.title}
-                      width="800"
-                      height="450"
+                      width="1200"
+                      height="675"
                       loading="lazy"
                       decoding="async"
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
                     />
-                    <div className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-950/80 backdrop-blur-md text-[10px] font-bold text-cyan-300 border border-cyan-500/30">
-                      {post.categoryLabel}
-                    </div>
                   </div>
 
-                  <div className="p-6 space-y-3">
-                    <div className="flex items-center gap-2 text-[11px] text-slate-400 font-mono">
-                      <span className="flex items-center gap-1"><Clock className="w-3 h-3" />{post.readTime}</span>
-                      <span>•</span>
-                      <span>{post.publishedAt}</span>
+                  <div className="p-5 sm:p-6 space-y-2.5">
+                    <div className="text-[11px] font-extrabold tracking-widest uppercase text-rose-600">
+                      {post.categoryLabel}
                     </div>
 
-                    <h4 className="text-base font-bold text-white group-hover:text-cyan-400 transition-colors leading-snug line-clamp-2">
+                    <h4 className="text-base sm:text-lg font-black text-slate-900 group-hover:text-teal-700 transition-colors leading-snug line-clamp-2">
                       {post.title}
                     </h4>
 
-                    <p className="text-xs text-slate-400 leading-relaxed line-clamp-3">
+                    <p className="text-xs text-slate-600 leading-relaxed line-clamp-2">
                       {post.excerpt}
                     </p>
                   </div>
                 </div>
 
-                <div className="p-6 pt-0">
-                  <div className="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs font-semibold text-cyan-400">
-                    <span>Read Article &rarr;</span>
-                    <span className="text-[10px] font-mono text-slate-500">Waqas Mehmood</span>
+                <div className="px-5 sm:px-6 pb-5 pt-0">
+                  <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-teal-700">
+                    <span className="flex items-center gap-1">Read Article <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" /></span>
+                    <span className="text-[11px] font-mono text-slate-400">{post.readTime}</span>
                   </div>
                 </div>
-              </div>
+              </article>
             ))}
           </div>
         )}
