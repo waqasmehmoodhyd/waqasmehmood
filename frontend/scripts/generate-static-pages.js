@@ -4,6 +4,7 @@ import { fileURLToPath } from 'url';
 import { TOOLS_SEO_DATA, PARTNER_RESOURCES } from '../src/data/toolsSeoData.js';
 import { CITIES_DATA } from '../src/data/citiesData.js';
 import { BLOG_POSTS } from '../src/data/blogData.js';
+import { SERVICE_PAGES_LIST } from '../src/data/servicePagesData.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -97,7 +98,11 @@ const renderFooter = () => `
       <p class="text-slate-500">&copy; ${new Date().getFullYear()} Waqas Mehmood. All rights reserved. • <a href="/privacy" class="text-teal-600 hover:underline">Privacy Policy</a></p>
     </div>
     <div>
-      <h3 class="text-slate-900 font-semibold text-sm mb-3">Core Pillars</h3>
+      <h3 class="text-slate-900 font-semibold text-sm mb-3">Commercial Services</h3>
+      <ul class="space-y-2 mb-4">
+        ${SERVICE_PAGES_LIST.map(sp => `<li><a href="${sp.route}" class="hover:text-teal-600 font-medium text-teal-700">${sp.navLabel}</a></li>`).join('\n        ')}
+      </ul>
+      <h3 class="text-slate-900 font-semibold text-sm mb-3">Core Tool Pillars</h3>
       <ul class="space-y-2">
         <li><a href="/on-page-seo" class="hover:text-teal-600">One Page SEO Tools</a></li>
         <li><a href="/off-page-seo" class="hover:text-teal-600">Off Page & Backlink Tools</a></li>
@@ -717,6 +722,135 @@ writeRouteFile('/services', generatePageHtml({
   contentHtml: servicesHtml
 }));
 generatedRoutes.push('/services');
+
+// =========================================================================
+// 2.5. DEDICATED COMMERCIAL SERVICE LANDING PAGES (5 MONEY PAGES)
+// =========================================================================
+for (const sp of SERVICE_PAGES_LIST) {
+  const serviceSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": `https://waqasmehmood.com${sp.route}#service`,
+        "name": sp.focusKeyword,
+        "description": sp.seoDesc,
+        "url": `https://waqasmehmood.com${sp.route}`,
+        "provider": {
+          "@type": "Person",
+          "name": "Waqas Mehmood",
+          "url": "https://waqasmehmood.com/about"
+        },
+        "areaServed": ["Pakistan", "Hyderabad", "Karachi", "Lahore", "Islamabad", "UAE"]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `https://waqasmehmood.com${sp.route}#breadcrumb`,
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://waqasmehmood.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://waqasmehmood.com/services" },
+          { "@type": "ListItem", "position": 3, "name": sp.navLabel, "item": `https://waqasmehmood.com${sp.route}` }
+        ]
+      },
+      ...(sp.faqs && sp.faqs.length > 0 ? [{
+        "@type": "FAQPage",
+        "@id": `https://waqasmehmood.com${sp.route}#faq`,
+        "mainEntity": sp.faqs.map(f => ({
+          "@type": "Question",
+          "name": f.q,
+          "acceptedAnswer": { "@type": "Answer", "text": f.a }
+        }))
+      }] : [])
+    ]
+  };
+
+  const spHtml = `
+<nav aria-label="Breadcrumb" class="mb-6 text-xs text-slate-500 font-mono">
+  <ol class="flex items-center gap-2">
+    <li><a href="/" class="hover:text-teal-600">Home</a></li>
+    <li>/</li>
+    <li><a href="/services" class="hover:text-teal-600">Services</a></li>
+    <li>/</li>
+    <li class="text-teal-700 font-bold">${sp.navLabel}</li>
+  </ol>
+</nav>
+<section class="rounded-3xl bg-white border border-teal-500/20 shadow-sm p-8 sm:p-12 space-y-6 mb-12">
+  <span class="inline-block px-3.5 py-1 rounded-full bg-teal-50 border border-teal-200 text-xs font-bold text-teal-700">${sp.eyebrow}</span>
+  <h1 class="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-tight">${sp.h1}</h1>
+  <p class="text-sm sm:text-base text-slate-600 leading-relaxed max-w-3xl">${sp.heroLead}</p>
+  <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+    ${sp.highlights.map(h => `
+      <div class="p-4 rounded-2xl bg-[#f0fdf4] border border-teal-500/20">
+        <div class="text-2xl font-black text-teal-700">${h.value}</div>
+        <div class="text-xs text-slate-600 font-medium mt-0.5">${h.label}</div>
+      </div>
+    `).join('')}
+  </div>
+  <div class="flex flex-wrap items-center gap-4 pt-3">
+    <a href="/contact" class="px-7 py-3.5 rounded-full font-bold text-sm bg-teal-600 hover:bg-teal-500 text-white shadow-lg transition-all">Request Free Audit &amp; Proposal &rarr;</a>
+    <a href="https://wa.me/923033111126" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-full font-bold text-sm bg-slate-900 hover:bg-slate-800 text-white transition-all">WhatsApp: +92 303 3111126</a>
+  </div>
+</section>
+<section class="mb-12 space-y-6">
+  <h2 id="deliverables" class="text-2xl sm:text-3xl font-black text-slate-900">${sp.focusKeyword}: Core Deliverables</h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+    ${sp.deliverables.map(d => `
+      <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-2">
+        <h3 class="text-base font-bold text-slate-900">✓ ${d.title}</h3>
+        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${d.desc}</p>
+      </div>
+    `).join('')}
+  </div>
+</section>
+<section class="rounded-3xl bg-slate-900 p-8 sm:p-10 text-white space-y-6 mb-12">
+  <h2 id="process" class="text-2xl sm:text-3xl font-black text-white">How We Execute ${sp.focusKeyword}</h2>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+    ${sp.processSteps.map(st => `
+      <div class="p-5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
+        <div class="text-xs font-mono font-black text-cyan-400">STEP ${st.step}</div>
+        <h3 class="text-sm font-bold text-white">${st.title}</h3>
+        <p class="text-xs text-slate-400 leading-relaxed">${st.desc}</p>
+      </div>
+    `).join('')}
+  </div>
+</section>
+<section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+  <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-3">
+    <h3 class="text-sm font-bold text-slate-900">Free In-House Diagnostic Tools</h3>
+    <ul class="space-y-2 text-xs font-bold text-teal-700">
+      ${sp.relatedTools.map(t => `<li><a href="${t.url}" class="hover:underline">${t.title} &rarr;</a></li>`).join('')}
+    </ul>
+  </div>
+  <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-3">
+    <h3 class="text-sm font-bold text-slate-900">Related Engineering Playbooks</h3>
+    <ul class="space-y-2 text-xs font-bold text-teal-700">
+      ${sp.relatedBlogs.map(b => `<li><a href="${b.url}" class="hover:underline">${b.title} &rarr;</a></li>`).join('')}
+    </ul>
+  </div>
+</section>
+<section class="space-y-4 mb-12">
+  <h2 id="faq" class="text-2xl font-black text-slate-900">Frequently Asked Questions — ${sp.focusKeyword}</h2>
+  <div class="space-y-3">
+    ${sp.faqs.map(f => `
+      <div class="p-5 rounded-2xl bg-white border border-slate-200">
+        <h3 class="text-sm font-bold text-slate-900 mb-1.5">${f.q}</h3>
+        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${f.a}</p>
+      </div>
+    `).join('')}
+  </div>
+</section>
+  `;
+
+  writeRouteFile(sp.route, generatePageHtml({
+    path: sp.route,
+    title: sp.seoTitle,
+    description: sp.seoDesc,
+    canonicalPath: sp.route,
+    schemaJson: serviceSchema,
+    contentHtml: spHtml
+  }));
+  generatedRoutes.push(sp.route);
+}
 
 // =========================================================================
 // 3. ABOUT (/about)

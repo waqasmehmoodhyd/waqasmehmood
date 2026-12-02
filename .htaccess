@@ -1,5 +1,6 @@
 # Set DirectoryIndex so React index.html takes priority over WordPress index.php
 DirectoryIndex index.html index.php
+DirectorySlash Off
 
 # Proper 404 Error Document (Fixes Soft 404 & GSC 404 Warnings)
 ErrorDocument 404 /404.html
@@ -37,6 +38,12 @@ ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
     RewriteEngine On
 
+    # 0. Enforce non-trailing-slash canonical URLs (301 redirect /page/ -> /page)
+    RewriteCond %{REQUEST_URI} !^/$
+    RewriteCond %{REQUEST_URI} !^/api/
+    RewriteCond %{REQUEST_URI} !^/ext/
+    RewriteRule ^(.+)/$ /$1 [R=301,L]
+
     # 1. Block access to sensitive configuration, database and git files
     <FilesMatch "(^\.env|\.git|\.sqlite|\.sqlite3|composer\.(json|lock)|package(-lock)?\.json)$">
         Order allow,deny
@@ -44,7 +51,7 @@ ErrorDocument 404 /404.html
     </FilesMatch>
 
     # 2. Block and permanently remove legacy casino/gambling spam URLs with HTTP 410 Gone (Fast de-index in Google Search Console)
-    RewriteCond %{REQUEST_URI} (casino|gambling|slots?|baccarat|blackjack|roulette|rummy|betting|1x2gaming|bluberi|push-gaming|thunderkick|merkur|dragon-tiger|fruit-million|wild-spin|5-reel-drive|moon-princess|bonus-codes|free-chips|fire-strike|24k-casino|big-bass|neogames|red-rake|quickfire|playtech|gamesys|random-logic|best-online-game|mobile-phone-bill-new-zealand) [NC]
+    RewriteCond %{REQUEST_URI} (casino|gambling|online-gamble|slots?|baccarat|blackjack|roulette|rummy|betting|1x2gaming|bluberi|push-gaming|thunderkick|merkur|dragon-tiger|fruit-million|wild-spin|5-reel-drive|moon-princess|bonus-codes|free-chips|fire-strike|24k-casino|big-bass|neogames|red-rake|quickfire|playtech|gamesys|random-logic|best-online-game|mobile-phone-bill-new-zealand) [NC]
     RewriteRule ^ - [G,L]
 
     # 2b. 301 Permanent Redirect legacy pillar-prefixed tool URLs to canonical /tools/:slug
@@ -78,9 +85,9 @@ ErrorDocument 404 /404.html
     RewriteCond %{REQUEST_URI} ^/api(/.*)?$
     RewriteRule ^api(/.*)?$ backend/public/index.php [L,QSA]
 
-    # 4. Serve actual existing files or directories directly
-    RewriteCond %{REQUEST_FILENAME} -f [OR]
-    RewriteCond %{REQUEST_FILENAME} -d
+    # 4. Serve root index.html and actual existing files directly
+    RewriteRule ^$ index.html [L]
+    RewriteCond %{REQUEST_FILENAME} -f
     RewriteRule ^ - [L]
 
     # 4b. Pre-rendered HTML route matching (e.g. /services -> services/index.html)

@@ -22,7 +22,9 @@ import AeoGeoAnalyzer from './components/AeoGeoAnalyzer.jsx';
 import BlogAdminStudio from './components/BlogAdminStudio.jsx';
 import PrivacyView from './components/PrivacyView.jsx';
 import GmbAiToolsSuite from './components/GmbAiToolsSuite.jsx';
+import ServiceLandingView from './components/ServiceLandingView.jsx';
 import { BLOG_POSTS, getMergedBlogPosts } from './data/blogData.js';
+import { SERVICE_PAGES_LIST, SERVICE_PAGES_MAP } from './data/servicePagesData.js';
 
 const API_BASE = (typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'))
   ? 'http://127.0.0.1:8000/api'
@@ -126,7 +128,8 @@ export default function App() {
   const navigate = useNavigate();
   const pillarsData = PILLARS_DATA;
 
-  const [activeTab, setActiveTab] = useState('home'); // 'home' | 'services' | 'about' | 'contact' | 'all-tools' | 'active-tool' | 'location'
+  const [activeTab, setActiveTab] = useState('home'); // 'home' | 'services' | 'service-page' | 'about' | 'contact' | 'all-tools' | 'active-tool' | 'location'
+  const [activeServiceSlug, setActiveServiceSlug] = useState('seo-services');
   const [selectedCity, setSelectedCity] = useState('hyderabad');
   const [searchOpen, setSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
@@ -974,6 +977,11 @@ export default function App() {
         'Comprehensive SEO management and best SEO services. Monthly retainers, dedicated SEO manager, technical audits, and high-ROAS digital growth.',
         '/services'
       );
+    } else if (SERVICE_PAGES_MAP[cleanPath.replace(/^\//, '')]) {
+      const sp = SERVICE_PAGES_MAP[cleanPath.replace(/^\//, '')];
+      setActiveServiceSlug(sp.slug);
+      setActiveTab('service-page');
+      updateSeoMetadata(sp.seoTitle, sp.seoDesc, sp.route);
     } else if (cleanPath.startsWith('/locations/') || cleanPath === '/locations') {
       let slug = cleanPath.replace('/locations/', '').replace('/locations', '');
       if (!slug || !CITIES_DATA[slug]) slug = 'hyderabad';
@@ -6733,6 +6741,20 @@ export default function App() {
       )}
 
       {/* ======================================================== */}
+      {/* 3.4.4. COMMERCIAL SERVICE LANDING PAGES                  */}
+      {/* ======================================================== */}
+      {activeTab === 'service-page' && (
+        <ServiceLandingView
+          serviceSlug={activeServiceSlug}
+          onOpenHire={openHireModal}
+          onOpenTool={(toolSlug) => {
+            const found = allToolsList.find(t => t.slug === toolSlug);
+            if (found) openToolPage(found);
+          }}
+        />
+      )}
+
+      {/* ======================================================== */}
       {/* 3.5. 404 NOT FOUND PAGE (PREVENTS SPAM / SOFT 404S)      */}
       {/* ======================================================== */}
       {activeTab === 'not-found' && (
@@ -7532,6 +7554,13 @@ export default function App() {
               <ul className="space-y-2">
                 <li><Link to="/" onClick={() => goToTab('home')} className="hover:text-white transition-colors">Best SEO Expert Home</Link></li>
                 <li><Link to="/services" onClick={() => goToTab('services')} className="hover:text-white transition-colors">Best SEO Services & Management</Link></li>
+                {SERVICE_PAGES_LIST.map((sp) => (
+                  <li key={sp.slug}>
+                    <Link to={sp.route} onClick={() => { setActiveServiceSlug(sp.slug); goToTab('service-page', sp.route); }} className="hover:text-white transition-colors text-teal-300/90">
+                      {sp.navLabel}
+                    </Link>
+                  </li>
+                ))}
                 <li><Link to="/all-tools" onClick={() => goToTab('all-tools')} className="hover:text-white transition-colors">{allToolsList.length} Free Native Tools</Link></li>
                 <li><Link to="/blog" onClick={() => goToTab('blog')} className="hover:text-white transition-colors flex items-center gap-1.5"><BookOpen className="w-3 h-3 text-teal-600" /> SEO & Marketing Blog</Link></li>
                 <li><Link to="/about" onClick={() => goToTab('about')} className="hover:text-white transition-colors">About Waqas Mehmood</Link></li>
