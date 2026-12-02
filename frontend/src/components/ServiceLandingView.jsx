@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   CheckCircle2, ArrowRight, Sparkles, ChevronDown,
-  Phone, MessageSquare, Wrench, BookOpen, ShieldCheck
+  MessageSquare, Wrench, BookOpen, ShieldCheck
 } from 'lucide-react';
 import { SERVICE_PAGES_LIST, SERVICE_PAGES_MAP } from '../data/servicePagesData.js';
 

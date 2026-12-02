@@ -251,7 +251,7 @@ export const SERVICE_PAGES_LIST = [
     faqs: [
       {
         q: 'What minimum monthly ad budget is recommended for Google Ads?',
-        a: 'For local lead generation in Pakistan, campaigns typically perform well starting from PKR 60,000–150,000/month in ad spend; for UAE/UK/US markets, \$1,000–\$3,000+/month provides enough data to optimize fast.'
+        a: 'For local lead generation in Pakistan, campaigns typically perform well starting from PKR 60,000–150,000/month in ad spend; for UAE/UK/US markets, $1,000–$3,000+/month provides enough data to optimize fast.'
       },
       {
         q: 'How do you reduce wasted Google Ads spend?',

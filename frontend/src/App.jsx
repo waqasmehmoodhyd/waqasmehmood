@@ -6744,14 +6744,19 @@ export default function App() {
       {/* 3.4.4. COMMERCIAL SERVICE LANDING PAGES                  */}
       {/* ======================================================== */}
       {activeTab === 'service-page' && (
-        <ServiceLandingView
-          serviceSlug={activeServiceSlug}
-          onOpenHire={openHireModal}
-          onOpenTool={(toolSlug) => {
-            const found = allToolsList.find(t => t.slug === toolSlug);
-            if (found) openToolPage(found);
-          }}
-        />
+        <main>
+          <ServiceLandingView
+            serviceSlug={activeServiceSlug}
+            onOpenHire={(service) => {
+              setHireService(service || 'SEO Services in Pakistan');
+              setHireModalOpen(true);
+            }}
+            onOpenTool={(toolSlug) => {
+              const matched = allToolsList.find(t => t.slug === toolSlug);
+              if (matched) openTool(matched);
+            }}
+          />
+        </main>
       )}
 
       {/* ======================================================== */}
