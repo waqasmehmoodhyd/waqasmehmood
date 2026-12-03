@@ -337,13 +337,13 @@ export const SERVICE_PAGES_LIST = [
   {
     slug: 'seo-services-dubai',
     route: '/seo-services-dubai',
-    navLabel: 'SEO Services Dubai & UAE',
-    focusKeyword: 'SEO Company Dubai',
-    seoTitle: 'SEO Services Dubai & SEO Company in Dubai | Waqas Mehmood',
-    seoDesc: 'ROI-driven SEO services in Dubai & UAE by Waqas Mehmood. Trusted SEO company Dubai partner for real estate, clinics, and e-commerce growth.',
+    navLabel: 'SEO Services in Dubai & UAE',
+    focusKeyword: 'SEO Services in Dubai',
+    seoTitle: 'SEO Services in Dubai & SEO Company in Dubai | Waqas Mehmood',
+    seoDesc: 'ROI-driven SEO Services in Dubai & UAE by Waqas Mehmood. Trusted SEO company in Dubai partner for real estate, clinics, and e-commerce growth.',
     eyebrow: 'Dubai, Abu Dhabi & GCC Organic Search Growth',
-    h1: 'SEO Services Dubai & High-ROI SEO Company in Dubai',
-    heroLead: 'Competing in Dubai and the UAE requires precision technical SEO, Arabic/English search intent mapping, and high-trust local authority. As an experienced SEO expert Dubai and remote SEO company in Dubai partner, Waqas Mehmood helps UAE real estate agencies, clinics, and e-commerce brands capture high-ticket leads without inflated agency retainers.',
+    h1: 'ROI-Driven SEO Services in Dubai & UAE',
+    heroLead: 'Competing in Dubai and the UAE requires precision technical SEO, Arabic/English search intent mapping, and high-trust local authority. Our SEO Services in Dubai help UAE real estate agencies, medical clinics, and e-commerce brands capture high-ticket leads on Google.ae without inflated agency retainers.',
     highlights: [
       { label: 'UAE Markets', value: 'Dubai / Abu Dhabi' },
       { label: 'Lead Focus', value: 'Real Estate / B2B' },
@@ -351,7 +351,7 @@ export const SERVICE_PAGES_LIST = [
     ],
     deliverables: [
       {
-        title: 'UAE Commercial & Real Estate SEO',
+        title: 'UAE Commercial & Real Estate SEO Services in Dubai',
         desc: 'Targeting high-value Dubai property, healthcare, hospitality, and B2B search queries across Google.ae.'
       },
       {
@@ -384,8 +384,8 @@ export const SERVICE_PAGES_LIST = [
     ],
     faqs: [
       {
-        q: 'Why hire Waqas Mehmood as your SEO company in Dubai partner?',
-        a: 'You get senior, developer-led SEO execution (technical fixes, schema, speed, and keyword strategy) at transparent remote pricing—without paying bloated Dubai agency overhead.'
+        q: 'Why choose Waqas Mehmood for SEO Services in Dubai?',
+        a: 'Our SEO Services in Dubai give you senior, developer-led execution (technical fixes, schema, speed, and keyword strategy) at transparent remote pricing—without paying bloated Dubai agency overhead.'
       },
       {
         q: 'Do you have experience with UAE real estate and service businesses?',
