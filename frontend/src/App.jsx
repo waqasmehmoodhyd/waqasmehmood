@@ -23,6 +23,7 @@ import BlogAdminStudio from './components/BlogAdminStudio.jsx';
 import PrivacyView from './components/PrivacyView.jsx';
 import GmbAiToolsSuite from './components/GmbAiToolsSuite.jsx';
 import ServiceLandingView from './components/ServiceLandingView.jsx';
+import BeforeAfterCaseSlider from './components/BeforeAfterCaseSlider.jsx';
 import { BLOG_POSTS, getMergedBlogPosts } from './data/blogData.js';
 import { SERVICE_PAGES_LIST, SERVICE_PAGES_MAP } from './data/servicePagesData.js';
 
@@ -2896,6 +2897,15 @@ export default function App() {
 
             </div>
           </section>
+
+          {/* Compact Before & After Case Study Slider (2-Column + 3 Preview Thumbnails + Owner Portal CRUD) */}
+          <BeforeAfterCaseSlider
+            isAdmin={isAdmin}
+            onViewPortfolio={(cat) => {
+              setPortfolioCategory(cat || 'all');
+              goToTab('portfolio');
+            }}
+          />
 
           {/* ======================================================== */}
           {/* 5 CORE SERVICES ON-PAGE SEO OVERVIEW SECTION             */}
