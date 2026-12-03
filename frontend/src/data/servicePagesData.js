@@ -333,6 +333,73 @@ export const SERVICE_PAGES_LIST = [
         a: 'Yes! When users ask AI assistants for "best SEO expert in Pakistan" or "best dental clinic in Karachi", AI engines cite businesses with clear entity schema, consistent NAP, and verifiable proof.'
       }
     ]
+  },
+  {
+    slug: 'seo-services-dubai',
+    route: '/seo-services-dubai',
+    navLabel: 'SEO Services Dubai & UAE',
+    focusKeyword: 'SEO Company Dubai',
+    seoTitle: 'SEO Services Dubai & SEO Company in Dubai | Waqas Mehmood',
+    seoDesc: 'ROI-driven SEO services in Dubai & UAE by Waqas Mehmood. Trusted SEO company Dubai partner for real estate, clinics, and e-commerce growth.',
+    eyebrow: 'Dubai, Abu Dhabi & GCC Organic Search Growth',
+    h1: 'SEO Services Dubai & High-ROI SEO Company in Dubai',
+    heroLead: 'Competing in Dubai and the UAE requires precision technical SEO, Arabic/English search intent mapping, and high-trust local authority. As an experienced SEO expert Dubai and remote SEO company in Dubai partner, Waqas Mehmood helps UAE real estate agencies, clinics, and e-commerce brands capture high-ticket leads without inflated agency retainers.',
+    highlights: [
+      { label: 'UAE Markets', value: 'Dubai / Abu Dhabi' },
+      { label: 'Lead Focus', value: 'Real Estate / B2B' },
+      { label: 'Technical Stack', value: 'CWV + Schema' }
+    ],
+    deliverables: [
+      {
+        title: 'UAE Commercial & Real Estate SEO',
+        desc: 'Targeting high-value Dubai property, healthcare, hospitality, and B2B search queries across Google.ae.'
+      },
+      {
+        title: 'Dubai Local Map Pack & GBP Optimization',
+        desc: 'Optimizing Google Business Profiles for Business Bay, Downtown Dubai, Dubai Marina, JLT, and Abu Dhabi.'
+      },
+      {
+        title: 'Technical Speed & Core Web Vitals',
+        desc: 'Sub-second mobile performance, WebP media pipelines, and zero-error JSON-LD schema implementation.'
+      },
+      {
+        title: 'High-Authority GCC & Global Backlinks',
+        desc: 'White-hat digital PR and niche editorial placements that build domain trust across UAE search results.'
+      }
+    ],
+    processSteps: [
+      { step: '01', title: 'Google.ae Competitor Gap Audit', desc: 'Benchmark your domain against top-ranking Dubai competitors to uncover untapped high-CPC keywords.' },
+      { step: '02', title: 'Technical & Schema Engineering', desc: 'Resolve crawl bottlenecks, Core Web Vitals, and deploy localized UAE Service/LocalBusiness schema.' },
+      { step: '03', title: 'High-Intent Landing & Content Silos', desc: 'Build conversion-optimized service and project pages tailored to Dubai & Abu Dhabi buyers.' },
+      { step: '04', title: 'Authority Links & Monthly ROI', desc: 'Acquire clean UAE/global citations and track qualified WhatsApp, call, and form leads in GA4.' }
+    ],
+    relatedTools: [
+      { title: 'Website SEO Checker', url: '/tools/website-seo-checker' },
+      { title: 'AI AEO & GEO Analyzer', url: '/tools/ai-aeo-geo-analyzer' },
+      { title: 'SEO ROI Calculator', url: '/tools/seo-roi-calculator' }
+    ],
+    relatedBlogs: [
+      { title: 'SEO vs Google Ads: Full Search Payback Guide', url: '/blog/google-ads-roas-vs-seo-roi-calculator-guide' },
+      { title: 'Optimize for Google AI Overviews & ChatGPT Search GEO', url: '/blog/optimize-for-google-ai-overviews-chatgpt-geo-guide' }
+    ],
+    faqs: [
+      {
+        q: 'Why hire Waqas Mehmood as your SEO company in Dubai partner?',
+        a: 'You get senior, developer-led SEO execution (technical fixes, schema, speed, and keyword strategy) at transparent remote pricing—without paying bloated Dubai agency overhead.'
+      },
+      {
+        q: 'Do you have experience with UAE real estate and service businesses?',
+        a: 'Yes. We have worked on UAE property, real estate, and Meta/Google Ads lead generation campaigns, combining organic SEO with paid search intelligence.'
+      },
+      {
+        q: 'How long does it take to rank on Google.ae in Dubai?',
+        a: 'Technical and Google Business Profile improvements show early traction within 4 to 6 weeks, while competitive Dubai commercial keywords typically reach Page 1 in 3 to 6 months.'
+      },
+      {
+        q: 'Can you manage both SEO and Google Ads for Dubai businesses?',
+        a: 'Yes. Combining Google Ads for immediate Dubai leads with long-term organic SEO maximizes total blended ROAS.'
+      }
+    ]
   }
 ];
 
