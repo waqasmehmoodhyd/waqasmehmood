@@ -51,6 +51,12 @@ export const BLOG_POSTS = [
     },
     "relatedResources": [
       {
+        "type": "Commercial Service",
+        "title": "Local SEO Services & GMB Optimization",
+        "url": "/local-seo-services",
+        "desc": "Hire Waqas Mehmood for Google Maps 3-Pack rankings, GMB optimization, and NAP citation cleanup."
+      },
+      {
         "type": "Native In-House Tool",
         "title": "Local SEO Audit & Citation Tool",
         "url": "/tools/local-seo-audit-tool",
@@ -203,6 +209,12 @@ export const BLOG_POSTS = [
     },
     "relatedResources": [
       {
+        "type": "Commercial Service",
+        "title": "Google Ads Management & PPC Services Pakistan",
+        "url": "/google-ads-management",
+        "desc": "Scale qualified leads and e-commerce sales to 4.5x+ ROAS with expert Google Ads management."
+      },
+      {
         "type": "Native In-House Tool",
         "title": "Google Ads ROAS & Breakeven Calculator",
         "url": "/tools/roas-calculator",
@@ -320,6 +332,12 @@ export const BLOG_POSTS = [
       "buttonText": "Hire Waqas for Semantic Schema Setup"
     },
     "relatedResources": [
+      {
+        "type": "Commercial Service",
+        "title": "Technical SEO Services & Core Web Vitals Audits",
+        "url": "/technical-seo-services",
+        "desc": "Fix crawl errors, JavaScript rendering, Core Web Vitals, and JSON-LD schema directly in code."
+      },
       {
         "type": "Native In-House Tool",
         "title": "1-Click Schema JSON-LD Generator",
@@ -450,6 +468,12 @@ export const BLOG_POSTS = [
       "buttonText": "Hire Waqas for Custom AI & GEO Setup"
     },
     "relatedResources": [
+      {
+        "type": "Commercial Service",
+        "title": "AI SEO Services (AEO & GEO Optimization)",
+        "url": "/ai-seo-services",
+        "desc": "Get your brand cited in Google AI Overviews, ChatGPT Search, and Perplexity answers."
+      },
       {
         "type": "Native In-House Tool",
         "title": "Open SEO AI & Bot Analyzer",
@@ -613,6 +637,12 @@ export const BLOG_POSTS = [
       "buttonText": "Hire Waqas to Fix Your Technical Crawl Errors"
     },
     "relatedResources": [
+      {
+        "type": "Commercial Service",
+        "title": "Technical SEO Services & Core Web Vitals Audits",
+        "url": "/technical-seo-services",
+        "desc": "Fix crawl errors, JavaScript rendering, Core Web Vitals, and JSON-LD schema directly in code."
+      },
       {
         "type": "Native In-House Tool",
         "title": "Free AI Website Crawler",
@@ -789,6 +819,12 @@ export const BLOG_POSTS = [
     },
     "relatedResources": [
       {
+        "type": "Commercial Service",
+        "title": "Technical SEO Services & Core Web Vitals Audits",
+        "url": "/technical-seo-services",
+        "desc": "Fix crawl errors, JavaScript rendering, Core Web Vitals, and JSON-LD schema directly in code."
+      },
+      {
         "type": "Native In-House Tool",
         "title": "Free Website SEO Checker",
         "url": "/tools/website-seo-checker",
@@ -964,6 +1000,12 @@ export const BLOG_POSTS = [
     },
     "relatedResources": [
       {
+        "type": "Commercial Service",
+        "title": "SEO Services in Pakistan (Full-Funnel Growth)",
+        "url": "/seo-services",
+        "desc": "ROI-driven SEO Services in Pakistan covering keyword mapping, on-page CRO, and authority links."
+      },
+      {
         "type": "Native In-House Tool",
         "title": "Interactive SEO ROI Calculator",
         "url": "/tools/seo-roi-calculator",
@@ -1126,6 +1168,12 @@ export const BLOG_POSTS = [
       "buttonText": "Hire Waqas for Enterprise Link Strategy"
     },
     "relatedResources": [
+      {
+        "type": "Commercial Service",
+        "title": "Technical SEO Services & Core Web Vitals Audits",
+        "url": "/technical-seo-services",
+        "desc": "Fix crawl errors, JavaScript rendering, Core Web Vitals, and JSON-LD schema directly in code."
+      },
       {
         "type": "Native In-House Tool",
         "title": "Competitor Backlink Analyzer",
@@ -1296,6 +1344,12 @@ export const BLOG_POSTS = [
     },
     "relatedResources": [
       {
+        "type": "Commercial Service",
+        "title": "AI SEO Services (AEO & GEO Optimization)",
+        "url": "/ai-seo-services",
+        "desc": "Get your brand cited in Google AI Overviews, ChatGPT Search, and Perplexity answers."
+      },
+      {
         "type": "Native In-House Tool",
         "title": "AI, AEO & GEO Search Analyzer",
         "url": "/tools/ai-aeo-geo-analyzer",
@@ -1436,6 +1490,12 @@ export const BLOG_POSTS = [
     },
     "relatedResources": [
       {
+        "type": "Commercial Service",
+        "title": "Technical SEO Services & Core Web Vitals Audits",
+        "url": "/technical-seo-services",
+        "desc": "Fix crawl errors, JavaScript rendering, Core Web Vitals, and JSON-LD schema directly in code."
+      },
+      {
         "type": "Native In-House Tool",
         "title": "Native Full-Site Website Crawler",
         "url": "/tools/website-crawler",
@@ -1569,6 +1629,12 @@ export const BLOG_POSTS = [
       "buttonText": "Hire Waqas for Custom Schema Setup"
     },
     "relatedResources": [
+      {
+        "type": "Commercial Service",
+        "title": "Technical SEO Services & Core Web Vitals Audits",
+        "url": "/technical-seo-services",
+        "desc": "Fix crawl errors, JavaScript rendering, Core Web Vitals, and JSON-LD schema directly in code."
+      },
       {
         "type": "Native In-House Tool",
         "title": "Native Schema Markup Generator",
@@ -1710,6 +1776,12 @@ export const BLOG_POSTS = [
     },
     "relatedResources": [
       {
+        "type": "Commercial Service",
+        "title": "Google Ads Management & PPC Services Pakistan",
+        "url": "/google-ads-management",
+        "desc": "Scale qualified leads and e-commerce sales to 4.5x+ ROAS with expert Google Ads management."
+      },
+      {
         "type": "Native In-House Tool",
         "title": "ROAS & Breakeven Calculator",
         "url": "/tools/roas-calculator",
@@ -1848,6 +1920,12 @@ export const BLOG_POSTS = [
       "buttonText": "Hire Waqas for Local SEO Retainer"
     },
     "relatedResources": [
+      {
+        "type": "Commercial Service",
+        "title": "Local SEO Services & GMB Optimization",
+        "url": "/local-seo-services",
+        "desc": "Hire Waqas Mehmood for Google Maps 3-Pack rankings, GMB optimization, and NAP citation cleanup."
+      },
       {
         "type": "Native In-House Tool",
         "title": "Google Business Profile Health Checker",
@@ -1988,6 +2066,12 @@ export const BLOG_POSTS = [
       "buttonText": "Hire Waqas for Enterprise SEO"
     },
     "relatedResources": [
+      {
+        "type": "Commercial Service",
+        "title": "AI SEO Services (AEO & GEO Optimization)",
+        "url": "/ai-seo-services",
+        "desc": "Get your brand cited in Google AI Overviews, ChatGPT Search, and Perplexity answers."
+      },
       {
         "type": "Chrome Extension",
         "title": "Detailed SEO & AI Engine (Chrome Store)",
@@ -2134,6 +2218,12 @@ export const BLOG_POSTS = [
     },
     "relatedResources": [
       {
+        "type": "Commercial Service",
+        "title": "AI SEO Services (AEO & GEO Optimization)",
+        "url": "/ai-seo-services",
+        "desc": "Get your brand cited in Google AI Overviews, ChatGPT Search, and Perplexity answers."
+      },
+      {
         "type": "Chrome Extension",
         "title": "Install Detailed SEO & AI Engine",
         "url": "https://chromewebstore.google.com/detail/nfijchmapfphajphbbmlegmdkpbpdnbo?utm_source=item-share-cb",
@@ -2244,6 +2334,12 @@ export const BLOG_POSTS = [
       "buttonText": "Consult with Waqas Mehmood"
     },
     "relatedResources": [
+      {
+        "type": "Commercial Service",
+        "title": "AI SEO Services (AEO & GEO Optimization)",
+        "url": "/ai-seo-services",
+        "desc": "Get your brand cited in Google AI Overviews, ChatGPT Search, and Perplexity answers."
+      },
       {
         "type": "Chrome Extension",
         "title": "Detailed SEO & AI Engine Extension",
@@ -2378,6 +2474,12 @@ export const BLOG_POSTS = [
     },
     "relatedResources": [
       {
+        "type": "Commercial Service",
+        "title": "Technical SEO Services & Core Web Vitals Audits",
+        "url": "/technical-seo-services",
+        "desc": "Fix crawl errors, JavaScript rendering, Core Web Vitals, and JSON-LD schema directly in code."
+      },
+      {
         "type": "Chrome Extension",
         "title": "Detailed SEO & AI Engine Store Link",
         "url": "https://chromewebstore.google.com/detail/nfijchmapfphajphbbmlegmdkpbpdnbo?utm_source=item-share-cb",
@@ -2467,6 +2569,12 @@ export const BLOG_POSTS = [
     },
     "relatedResources": [
       {
+        "type": "Commercial Service",
+        "title": "AI SEO Services (AEO & GEO Optimization)",
+        "url": "/ai-seo-services",
+        "desc": "Get your brand cited in Google AI Overviews, ChatGPT Search, and Perplexity answers."
+      },
+      {
         "type": "Chrome Extension",
         "title": "Detailed SEO & AI Engine (Live)",
         "url": "https://chromewebstore.google.com/detail/nfijchmapfphajphbbmlegmdkpbpdnbo?utm_source=item-share-cb",
@@ -2555,6 +2663,12 @@ export const BLOG_POSTS = [
       "buttonText": "Hire Waqas for Full Technical SEO Audit"
     },
     "relatedResources": [
+      {
+        "type": "Commercial Service",
+        "title": "Technical SEO Services & Core Web Vitals Audits",
+        "url": "/technical-seo-services",
+        "desc": "Fix crawl errors, JavaScript rendering, Core Web Vitals, and JSON-LD schema directly in code."
+      },
       {
         "type": "Native In-House Tool",
         "title": "Free AI Website Crawler",
@@ -2670,6 +2784,12 @@ export const BLOG_POSTS = [
     },
     "relatedResources": [
       {
+        "type": "Commercial Service",
+        "title": "Local SEO Services & GMB Optimization",
+        "url": "/local-seo-services",
+        "desc": "Hire Waqas Mehmood for Google Maps 3-Pack rankings, GMB optimization, and NAP citation cleanup."
+      },
+      {
         "type": "Native In-House Tool",
         "title": "Local SEO Audit Tool",
         "url": "/tools/local-seo-audit-tool",
@@ -2783,6 +2903,12 @@ export const BLOG_POSTS = [
       "buttonText": "Hire Waqas for Semantic Schema Setup"
     },
     "relatedResources": [
+      {
+        "type": "Commercial Service",
+        "title": "Technical SEO Services & Core Web Vitals Audits",
+        "url": "/technical-seo-services",
+        "desc": "Fix crawl errors, JavaScript rendering, Core Web Vitals, and JSON-LD schema directly in code."
+      },
       {
         "type": "Native In-House Tool",
         "title": "1-Click Schema Generator",
@@ -2898,6 +3024,12 @@ export const BLOG_POSTS = [
     },
     "relatedResources": [
       {
+        "type": "Commercial Service",
+        "title": "AI SEO Services (AEO & GEO Optimization)",
+        "url": "/ai-seo-services",
+        "desc": "Get your brand cited in Google AI Overviews, ChatGPT Search, and Perplexity answers."
+      },
+      {
         "type": "Native In-House Tool",
         "title": "Interactive Heading Checker (H1-H6)",
         "url": "/tools/heading-checker",
@@ -3011,6 +3143,12 @@ export const BLOG_POSTS = [
       "buttonText": "Hire Waqas for Technical SEO Audit"
     },
     "relatedResources": [
+      {
+        "type": "Commercial Service",
+        "title": "Technical SEO Services & Core Web Vitals Audits",
+        "url": "/technical-seo-services",
+        "desc": "Fix crawl errors, JavaScript rendering, Core Web Vitals, and JSON-LD schema directly in code."
+      },
       {
         "type": "Native In-House Tool",
         "title": "Robots.txt Tester & Directive Validator",
@@ -3139,6 +3277,12 @@ export const BLOG_POSTS = [
     },
     "relatedResources": [
       {
+        "type": "Commercial Service",
+        "title": "Technical SEO Services & Core Web Vitals Audits",
+        "url": "/technical-seo-services",
+        "desc": "Fix crawl errors, JavaScript rendering, Core Web Vitals, and JSON-LD schema directly in code."
+      },
+      {
         "type": "Native In-House Tool",
         "title": "Website Speed & TTFB Checker",
         "url": "/tools/website-speed-checker",
@@ -3260,6 +3404,12 @@ export const BLOG_POSTS = [
     },
     "relatedResources": [
       {
+        "type": "Commercial Service",
+        "title": "SEO Services in Pakistan (Full-Funnel Growth)",
+        "url": "/seo-services",
+        "desc": "ROI-driven SEO Services in Pakistan covering keyword mapping, on-page CRO, and authority links."
+      },
+      {
         "type": "Native In-House Tool",
         "title": "SERP Snippet Preview Visualizer",
         "url": "/tools/serp-snippet-preview",
@@ -3376,6 +3526,12 @@ export const BLOG_POSTS = [
     },
     "relatedResources": [
       {
+        "type": "Commercial Service",
+        "title": "Local SEO Services & GMB Optimization",
+        "url": "/local-seo-services",
+        "desc": "Hire Waqas Mehmood for Google Maps 3-Pack rankings, GMB optimization, and NAP citation cleanup."
+      },
+      {
         "type": "Native In-House Tool",
         "title": "NAP Consistency Checker",
         "url": "/tools/nap-consistency-checker",
@@ -3462,6 +3618,12 @@ export const BLOG_POSTS = [
       "buttonText": "Hire Waqas to Manage Your GBP"
     },
     "relatedResources": [
+      {
+        "type": "Commercial Service",
+        "title": "Local SEO Services & GMB Optimization",
+        "url": "/local-seo-services",
+        "desc": "Hire Waqas Mehmood for Google Maps 3-Pack rankings, GMB optimization, and NAP citation cleanup."
+      },
       {
         "type": "Native In-House Tool",
         "title": "AI GMB Review Response Generator",
