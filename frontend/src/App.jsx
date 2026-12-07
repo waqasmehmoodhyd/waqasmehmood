@@ -2901,6 +2901,7 @@ export default function App() {
           {/* Compact Before & After Case Study Slider (2-Column + 3 Preview Thumbnails + Owner Portal CRUD) */}
           <BeforeAfterCaseSlider
             isAdmin={isAdmin}
+            onContact={() => goToTab('contact')}
             onViewPortfolio={(cat) => {
               setPortfolioCategory(cat || 'all');
               goToTab('portfolio');

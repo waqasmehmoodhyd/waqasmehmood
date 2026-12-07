@@ -3,64 +3,26 @@ import {
   ChevronLeft, ChevronRight, ArrowRight, Plus, Pencil, Trash2, X, Upload, TrendingUp
 } from 'lucide-react';
 
-const STORAGE_KEY = 'wm_before_after_slides_v1';
+const STORAGE_KEY = 'wm_before_after_slides_v2';
 
 const DEFAULT_SLIDES = [
   {
-    id: 'dubai-real-estate-seo',
-    tag: 'Case 01 • 90 Days',
-    shortTitle: 'Dubai Real Estate SEO',
-    title: 'Dubai Real Estate Agency — SEO Services in Dubai',
-    growth: '+1,800% Clicks',
+    id: 'boomers-insurance-seo',
+    tag: 'Case 01 • Verified GSC',
+    shortTitle: 'Boomers Insurance SEO',
+    title: 'Boomers Insurance Services — Google Search SEO Growth',
+    growth: '+270% Clicks',
     category: 'seo',
     beforeDate: 'Sep 2026',
-    afterDate: 'Dec 2026',
+    afterDate: 'Nov 7 – Dec 4, 2026',
     beforeImage: '',
     afterImage: '',
-    beforeNote: 'Problem: JS crawl errors, zero UAE schema, thin property pages.',
-    afterNote: 'Result: 67 qualified property leads/month from Google.ae.',
+    beforeNote: 'Problem: Few pages for Google to show (107 search terms, ~75 imp/day).',
+    afterNote: 'Result: 41 leads from Google search in 28 days, up from 1 (GA4).',
     metrics: [
-      { label: 'Clicks/mo', before: '180', after: '3,420' },
-      { label: 'Page 1 KWs', before: '2', after: '48' },
-      { label: 'Avg Pos', before: '34.2', after: '4.1' }
-    ]
-  },
-  {
-    id: 'karachi-dental-local-seo',
-    tag: 'Case 02 • 60 Days',
-    shortTitle: 'Karachi Clinic Map Pack',
-    title: 'Clifton Dental Clinic — Local SEO & Map Pack',
-    growth: '+420% GBP Calls',
-    category: 'local-seo',
-    beforeDate: 'Oct 2026',
-    afterDate: 'Dec 2026',
-    beforeImage: '',
-    afterImage: '',
-    beforeNote: 'Problem: Inconsistent NAP citations & unverified GBP categories.',
-    afterNote: 'Result: #1 Map Pack across Clifton, DHA & Shahrah-e-Faisal.',
-    metrics: [
-      { label: 'Calls/mo', before: '19', after: '99' },
-      { label: 'Top 3 Maps', before: '1 KW', after: '18 KWs' },
-      { label: 'Directions', before: '42', after: '260' }
-    ]
-  },
-  {
-    id: 'b2b-saas-technical-seo',
-    tag: 'Case 03 • 120 Days',
-    shortTitle: 'B2B SaaS Tech & AI SEO',
-    title: 'B2B SaaS Platform — Technical & AI SEO (GEO)',
-    growth: '+610% Non-Brand',
-    category: 'seo',
-    beforeDate: 'Aug 2026',
-    afterDate: 'Dec 2026',
-    beforeImage: '',
-    afterImage: '',
-    beforeNote: 'Problem: Client-only React rendering & slow 4.9s mobile LCP.',
-    afterNote: 'Result: Pre-rendered SSR + cited in Google AI Overviews.',
-    metrics: [
-      { label: 'Demos/mo', before: '11', after: '78' },
-      { label: 'Clicks/mo', before: '640', after: '4,540' },
-      { label: 'CWV Score', before: '46/100', after: '98/100' }
+      { label: 'Clicks/mo', before: '140', after: '518' },
+      { label: 'Page 1 KWs', before: '46', after: '198+' },
+      { label: 'Impressions', before: '2.26K', after: '74.3K' }
     ]
   }
 ];
@@ -132,7 +94,7 @@ function GscFallbackChart({ variant }) {
   );
 }
 
-export default function BeforeAfterCaseSlider({ isAdmin, onViewPortfolio }) {
+export default function BeforeAfterCaseSlider({ isAdmin, onViewPortfolio, onContact }) {
   const [slides, setSlides] = useState(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
@@ -304,10 +266,10 @@ export default function BeforeAfterCaseSlider({ isAdmin, onViewPortfolio }) {
               </button>
               <button
                 type="button"
-                onClick={() => onViewPortfolio && onViewPortfolio(activeSlide.category)}
+                onClick={() => (onContact ? onContact() : onViewPortfolio && onViewPortfolio(activeSlide.category))}
                 className="px-3 py-1.5 rounded-lg bg-teal-600 hover:bg-teal-500 text-white text-xs font-bold flex items-center gap-1.5 transition-all cursor-pointer"
               >
-                <span>Full Case Study</span>
+                <span>Contact for SEO</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </div>
