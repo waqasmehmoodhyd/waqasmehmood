@@ -1,0 +1,149 @@
+<?php
+
+namespace App\Http\Controllers\Api;
+
+use App\Http\Controllers\Controller;
+use Illuminate\Http\JsonResponse;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\File;
+
+class AuditPulseAdminController extends Controller
+{
+    private function defaultConfig(): array
+    {
+        return [
+            'onpage' => true,
+            'technical' => true,
+            'offpage' => true,
+            'local' => true,
+            'ads' => true,
+            'youtube' => true,
+            'report' => true,
+            'patreonBanner' => true,
+            'patreonUrl' => 'https://www.patreon.com/',
+            'patreonCtaText' => 'Support on Patreon',
+            'showAnnouncement' => true,
+            'announcementText' => 'AuditPulse V2.0: YouTube SEO Studio & Executive PDF Reports are now live!',
+            'latestVersion' => '2.0.0',
+            'remoteConfigUrl' => 'https://waqasmehmood.com/auditpulse-config.json',
+            'updatedAt' => now()->timestamp * 1000,
+        ];
+    }
+
+    public function getConfig(): JsonResponse
+    {
+        $publicConfigPath = public_path('auditpulse-config.json');
+        if (File::exists($publicConfigPath)) {
+            $decoded = json_decode(File::get($publicConfigPath), true);
+            if (is_array($decoded)) {
+                return response()->json(array_merge($this->defaultConfig(), $decoded));
+            }
+        }
+        return response()->json($this->defaultConfig());
+    }
+
+    public function saveConfig(Request $request): JsonResponse
+    {
+        $adminSecret = env('ADMIN_SECRET_KEY', 'waqas2026');
+        $key = $request->header('X-Admin-Key') ?? $request->input('admin_key');
+
+        if ($key !== $adminSecret) {
+            return response()->json([
+                'success' => false,
+                'message' => 'Unauthorized admin session.'
+            ], 401);
+        }
+
+        $payload = array_merge($this->defaultConfig(), $request->only([
+            'onpage', 'technical', 'offpage', 'local', 'ads', 'youtube', 'report',
+            'patreonBanner', 'patreonUrl', 'patreonCtaText',
+            'showAnnouncement', 'announcementText', 'latestVersion', 'remoteConfigUrl'
+        ]));
+        $payload['updatedAt'] = now()->timestamp * 1000;
+
+        $json = json_encode($payload, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES);
+
+        // Save to Laravel public/ AND project root (for Apache direct delivery)
+        File::put(public_path('auditpulse-config.json'), $json);
+        $rootPath = base_path('../auditpulse-config.json');
+        if (File::isDirectory(dirname($rootPath))) {
+            File::put($rootPath, $json);
+        }
+
+        return response()->json([
+            'success' => true,
+            'message' => 'Live config updated for all extension users!',
+            'config' => $payload
+        ]);
+    }
+
+    public function recordTelemetry(Request $request): JsonResponse
+    {
+        $telemetryPath = storage_path('app/auditpulse-telemetry.json');
+        $data = [
+            'installs' => [],
+            'popupImpressions' => 0,
+            'dashboardImpressions' => 0,
+            'moduleViews' => [],
+        ];
+
+        if (File::exists($telemetryPath)) {
+            $decoded = json_decode(File::get($telemetryPath), true);
+            if (is_array($decoded)) {
+                $data = array_merge($data, $decoded);
+            }
+        }
+
+        $installId = substr((string) $request->input('installId', 'anon'), 0, 40);
+        $surface = (string) $request->input('surface', 'popup');
+        $module = (string) $request->input('module', '');
+
+        if ($installId && !in_array($installId, $data['installs'], true)) {
+            $data['installs'][] = $installId;
+        }
+        if ($surface === 'popup' && !$module) {
+            $data['popupImpressions']++;
+        } elseif ($surface === 'dashboard' && !$module) {
+            $data['dashboardImpressions']++;
+        }
+        if ($module) {
+            $data['moduleViews'][$module] = ($data['moduleViews'][$module] ?? 0) + 1;
+        }
+
+        File::put($telemetryPath, json_encode($data, JSON_PRETTY_PRINT));
+
+        return response()->json(['success' => true]);
+    }
+
+    public function getTelemetry(Request $request): JsonResponse
+    {
+        $adminSecret = env('ADMIN_SECRET_KEY', 'waqas2026');
+        $key = $request->header('X-Admin-Key') ?? $request->input('admin_key');
+
+        if ($key !== $adminSecret) {
+            return response()->json(['success' => false, 'message' => 'Unauthorized'], 401);
+        }
+
+        $telemetryPath = storage_path('app/auditpulse-telemetry.json');
+        if (File::exists($telemetryPath)) {
+            $decoded = json_decode(File::get($telemetryPath), true);
+            if (is_array($decoded)) {
+                return response()->json([
+                    'success' => true,
+                    'totalInstalls' => count($decoded['installs'] ?? []),
+                    'popupImpressions' => $decoded['popupImpressions'] ?? 0,
+                    'dashboardImpressions' => $decoded['dashboardImpressions'] ?? 0,
+                    'moduleViews' => $decoded['moduleViews'] ?? [],
+                ]);
+            }
+        }
+
+        return response()->json([
+            'success' => true,
+            'totalInstalls' => 0,
+            'popupImpressions' => 0,
+            'dashboardImpressions' => 0,
+            'moduleViews' => [],
+        ]);
+    }
+}

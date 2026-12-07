@@ -20,6 +20,7 @@ import BlogHubView from './components/BlogHubView.jsx';
 import BlogPostView from './components/BlogPostView.jsx';
 import AeoGeoAnalyzer from './components/AeoGeoAnalyzer.jsx';
 import BlogAdminStudio from './components/BlogAdminStudio.jsx';
+import AdminPortalView from './components/AdminPortalView.jsx';
 import PrivacyView from './components/PrivacyView.jsx';
 import GmbAiToolsSuite from './components/GmbAiToolsSuite.jsx';
 import ServiceLandingView from './components/ServiceLandingView.jsx';
@@ -1119,6 +1120,14 @@ export default function App() {
           true
         );
       }
+    } else if (cleanPath === '/admin') {
+      setActiveTab('admin-portal');
+      updateSeoMetadata(
+        'Owner Admin Panel | Waqas Mehmood',
+        'Private 2FA-protected AuditPulse control panel.',
+        '/admin',
+        true
+      );
     } else if (cleanPath === '/blog-admin' || cleanPath === '/admin/blog' || cleanPath === '/blog-studio') {
       setActiveTab('blog-studio');
       updateSeoMetadata(
@@ -6732,6 +6741,12 @@ export default function App() {
       {/* ======================================================== */}
       {/* 3.4.2. BLOG ADMIN STUDIO (RANK MATH ON-PAGE SEO SCORER)   */}
       {/* ======================================================== */}
+      {activeTab === 'admin-portal' && (
+        <main>
+          <AdminPortalView apiBase={API_BASE} />
+        </main>
+      )}
+
       {activeTab === 'blog-studio' && (
         <main>
           <BlogAdminStudio 

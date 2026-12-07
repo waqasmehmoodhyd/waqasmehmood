@@ -1,0 +1,16 @@
+{
+  "onpage": true,
+  "technical": true,
+  "offpage": true,
+  "local": true,
+  "ads": true,
+  "youtube": true,
+  "report": true,
+  "patreonBanner": true,
+  "patreonUrl": "https://www.patreon.com/",
+  "patreonCtaText": "Support on Patreon",
+  "showAnnouncement": true,
+  "announcementText": "AuditPulse V2.0: YouTube SEO Studio & Executive PDF Reports are now live!",
+  "latestVersion": "2.0.0",
+  "remoteConfigUrl": "https://waqasmehmood.com/auditpulse-config.json"
+}

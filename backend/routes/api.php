@@ -3,6 +3,7 @@
 use App\Http\Controllers\Api\SeoToolController;
 use App\Http\Controllers\Api\PortfolioController;
 use App\Http\Controllers\Api\AdminAuthController;
+use App\Http\Controllers\Api\AuditPulseAdminController;
 use App\Http\Controllers\Api\ContactController;
 use App\Http\Controllers\Api\MathSolverController;
 use App\Http\Controllers\Api\SiteCrawlerController;
@@ -45,4 +46,10 @@ Route::get('/crawler/stream', [SiteCrawlerController::class, 'stream']);
 // 7. AI / AEO / GEO Engine Analyzer Scraper
 Route::post('/seo/analyze', [AeoGeoAnalyzerController::class, 'analyze']);
 Route::post('/tools/aeo-geo-analyze', [AeoGeoAnalyzerController::class, 'analyze']);
+
+// 8. AuditPulse Extension Remote Control & Telemetry
+Route::get('/auditpulse/config', [AuditPulseAdminController::class, 'getConfig']);
+Route::post('/auditpulse/config', [AuditPulseAdminController::class, 'saveConfig']);
+Route::post('/auditpulse/telemetry', [AuditPulseAdminController::class, 'recordTelemetry']);
+Route::get('/auditpulse/telemetry', [AuditPulseAdminController::class, 'getTelemetry']);
 
