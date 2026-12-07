@@ -20,8 +20,12 @@ class AuditPulseAdminController extends Controller
             'youtube' => true,
             'report' => true,
             'patreonBanner' => true,
-            'patreonUrl' => 'https://www.patreon.com/',
-            'patreonCtaText' => 'Support on Patreon',
+            'patreonUrl' => 'https://waqasmehmood.com/support',
+            'patreonCtaText' => 'Donate $1 ♥',
+            'intlSupportUrl' => 'https://www.buymeacoffee.com/',
+            'pkAccountLabel' => 'SadaPay / NayaPay (Waqas Mehmood)',
+            'pkAccountNumber' => '03033111126',
+            'pkIban' => '',
             'showAnnouncement' => true,
             'announcementText' => 'AuditPulse V2.0: YouTube SEO Studio & Executive PDF Reports are now live!',
             'latestVersion' => '2.0.0',
@@ -57,6 +61,7 @@ class AuditPulseAdminController extends Controller
         $payload = array_merge($this->defaultConfig(), $request->only([
             'onpage', 'technical', 'offpage', 'local', 'ads', 'youtube', 'report',
             'patreonBanner', 'patreonUrl', 'patreonCtaText',
+            'intlSupportUrl', 'pkAccountLabel', 'pkAccountNumber', 'pkIban',
             'showAnnouncement', 'announcementText', 'latestVersion', 'remoteConfigUrl'
         ]));
         $payload['updatedAt'] = now()->timestamp * 1000;

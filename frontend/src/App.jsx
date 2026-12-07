@@ -21,6 +21,7 @@ import BlogPostView from './components/BlogPostView.jsx';
 import AeoGeoAnalyzer from './components/AeoGeoAnalyzer.jsx';
 import BlogAdminStudio from './components/BlogAdminStudio.jsx';
 import AdminPortalView from './components/AdminPortalView.jsx';
+import SupportPageView from './components/SupportPageView.jsx';
 import PrivacyView from './components/PrivacyView.jsx';
 import GmbAiToolsSuite from './components/GmbAiToolsSuite.jsx';
 import ServiceLandingView from './components/ServiceLandingView.jsx';
@@ -1127,6 +1128,13 @@ export default function App() {
         'Private 2FA-protected AuditPulse control panel.',
         '/admin',
         true
+      );
+    } else if (cleanPath === '/support' || cleanPath === '/donate') {
+      setActiveTab('support-page');
+      updateSeoMetadata(
+        'Support AuditPulse Suite ($1 Donation) | Waqas Mehmood',
+        'Support our free Chrome extension & SEO tools with $1 via International Card or SadaPay/NayaPay/Raast.',
+        '/support'
       );
     } else if (cleanPath === '/blog-admin' || cleanPath === '/admin/blog' || cleanPath === '/blog-studio') {
       setActiveTab('blog-studio');
@@ -6744,6 +6752,12 @@ export default function App() {
       {activeTab === 'admin-portal' && (
         <main>
           <AdminPortalView apiBase={API_BASE} />
+        </main>
+      )}
+
+      {activeTab === 'support-page' && (
+        <main>
+          <SupportPageView apiBase={API_BASE} />
         </main>
       )}
 

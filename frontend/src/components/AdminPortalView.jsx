@@ -25,8 +25,12 @@ const DEFAULT_CONFIG = {
   youtube: true,
   report: true,
   patreonBanner: true,
-  patreonUrl: 'https://www.patreon.com/',
-  patreonCtaText: 'Support on Patreon',
+  patreonUrl: 'https://waqasmehmood.com/support',
+  patreonCtaText: 'Donate $1 ♥',
+  intlSupportUrl: 'https://www.buymeacoffee.com/',
+  pkAccountLabel: 'SadaPay / NayaPay (Waqas Mehmood)',
+  pkAccountNumber: '03033111126',
+  pkIban: '',
   showAnnouncement: true,
   announcementText: 'AuditPulse V2.0: YouTube SEO Studio & Executive PDF Reports are now live!',
   latestVersion: '2.0.0',
@@ -477,15 +481,15 @@ export default function AdminPortalView({ apiBase }) {
           </div>
 
           <div className="lg:col-span-5 space-y-5">
-            {/* Patreon */}
+            {/* Patreon / $1 Support */}
             <div className="p-5 rounded-2xl bg-slate-900/80 border border-slate-800 space-y-3">
               <h2 className="text-xs font-black uppercase tracking-wider text-slate-200 flex items-center gap-1.5">
                 <Heart className="w-4 h-4 text-rose-500" />
-                <span>Patreon Donations &amp; Payment CTA</span>
+                <span>$1 Support (International + Pakistan SadaPay/NayaPay)</span>
               </h2>
               <div className="space-y-2.5 text-xs">
                 <div>
-                  <label className="text-[10px] font-bold uppercase text-slate-400 block mb-1">Patreon URL</label>
+                  <label className="text-[10px] font-bold uppercase text-slate-400 block mb-1">Extension Support Link</label>
                   <input
                     type="text"
                     value={config.patreonUrl}
@@ -494,12 +498,51 @@ export default function AdminPortalView({ apiBase }) {
                   />
                 </div>
                 <div>
-                  <label className="text-[10px] font-bold uppercase text-slate-400 block mb-1">CTA Text</label>
+                  <label className="text-[10px] font-bold uppercase text-slate-400 block mb-1">Extension CTA Text</label>
                   <input
                     type="text"
                     value={config.patreonCtaText}
                     onChange={(e) => setConfig((prev) => ({ ...prev, patreonCtaText: e.target.value }))}
                     className="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs font-bold"
+                  />
+                </div>
+                <div>
+                  <label className="text-[10px] font-bold uppercase text-slate-400 block mb-1">International $1 URL (BuyMeACoffee / Ko-fi / LemonSqueezy)</label>
+                  <input
+                    type="text"
+                    value={config.intlSupportUrl || ''}
+                    onChange={(e) => setConfig((prev) => ({ ...prev, intlSupportUrl: e.target.value }))}
+                    className="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs"
+                  />
+                </div>
+                <div className="grid grid-cols-2 gap-2">
+                  <div>
+                    <label className="text-[10px] font-bold uppercase text-slate-400 block mb-1">PK Account Label</label>
+                    <input
+                      type="text"
+                      value={config.pkAccountLabel || ''}
+                      onChange={(e) => setConfig((prev) => ({ ...prev, pkAccountLabel: e.target.value }))}
+                      className="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs"
+                    />
+                  </div>
+                  <div>
+                    <label className="text-[10px] font-bold uppercase text-slate-400 block mb-1">PK Account / Number</label>
+                    <input
+                      type="text"
+                      value={config.pkAccountNumber || ''}
+                      onChange={(e) => setConfig((prev) => ({ ...prev, pkAccountNumber: e.target.value }))}
+                      className="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs font-mono"
+                    />
+                  </div>
+                </div>
+                <div>
+                  <label className="text-[10px] font-bold uppercase text-slate-400 block mb-1">PK Raast / Bank IBAN (Optional)</label>
+                  <input
+                    type="text"
+                    value={config.pkIban || ''}
+                    onChange={(e) => setConfig((prev) => ({ ...prev, pkIban: e.target.value }))}
+                    placeholder="PK00MEZN0000..."
+                    className="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs font-mono"
                   />
                 </div>
               </div>
