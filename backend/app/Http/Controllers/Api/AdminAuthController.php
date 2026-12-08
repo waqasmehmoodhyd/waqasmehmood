@@ -17,7 +17,7 @@ class AdminAuthController extends Controller
             'password' => 'required|string',
         ]);
 
-        $adminSecret = env('ADMIN_SECRET_KEY', 'waqas2026');
+        $adminSecret = env('ADMIN_SECRET_KEY', 'Noorulhuda@112299');
 
         if ($request->password === $adminSecret) {
             return response()->json([
@@ -38,7 +38,7 @@ class AdminAuthController extends Controller
      */
     public function verify(Request $request): JsonResponse
     {
-        $adminSecret = env('ADMIN_SECRET_KEY', 'waqas2026');
+        $adminSecret = env('ADMIN_SECRET_KEY', 'Noorulhuda@112299');
         $key = $request->header('X-Admin-Key') ?? $request->input('admin_key');
 
         if ($key === $adminSecret) {

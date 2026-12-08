@@ -3,6 +3,7 @@ import { Heart, Globe, Smartphone, Copy, Check, ExternalLink, ShieldCheck, Spark
 
 export default function SupportPageView({ apiBase }) {
   const [cfg, setCfg] = useState({
+    intlSupportEnabled: false,
     intlSupportUrl: 'https://www.buymeacoffee.com/',
     pkAccountLabel: 'SadaPay / NayaPay (Waqas Mehmood)',
     pkAccountNumber: '03033111126',
@@ -74,16 +75,22 @@ export default function SupportPageView({ apiBase }) {
               </p>
             </div>
 
-            <a
-              href={cfg.intlSupportUrl || 'https://www.buymeacoffee.com/'}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full py-3 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg transition-all"
-            >
-              <Heart className="w-4 h-4 fill-current" />
-              <span>Donate $1 Now</span>
-              <ExternalLink className="w-4 h-4" />
-            </a>
+            {cfg.intlSupportEnabled ? (
+              <a
+                href={cfg.intlSupportUrl || 'https://www.buymeacoffee.com/'}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full py-3 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg transition-all"
+              >
+                <Heart className="w-4 h-4 fill-current" />
+                <span>Donate $1 Now</span>
+                <ExternalLink className="w-4 h-4" />
+              </a>
+            ) : (
+              <div className="w-full py-3 px-4 rounded-xl bg-slate-800/80 border border-slate-700 text-slate-300 font-bold text-xs text-center">
+                International Card Checkout Pending Approval — Coming Soon
+              </div>
+            )}
           </div>
 
           {/* Card 2: Pakistani Users */}

@@ -22,6 +22,7 @@ class AuditPulseAdminController extends Controller
             'patreonBanner' => true,
             'patreonUrl' => 'https://waqasmehmood.com/support',
             'patreonCtaText' => 'Donate $1 ♥',
+            'intlSupportEnabled' => false,
             'intlSupportUrl' => 'https://www.buymeacoffee.com/',
             'pkAccountLabel' => 'SadaPay / NayaPay (Waqas Mehmood)',
             'pkAccountNumber' => '03033111126',
@@ -48,7 +49,7 @@ class AuditPulseAdminController extends Controller
 
     public function saveConfig(Request $request): JsonResponse
     {
-        $adminSecret = env('ADMIN_SECRET_KEY', 'waqas2026');
+        $adminSecret = env('ADMIN_SECRET_KEY', 'Noorulhuda@112299');
         $key = $request->header('X-Admin-Key') ?? $request->input('admin_key');
 
         if ($key !== $adminSecret) {
@@ -61,7 +62,7 @@ class AuditPulseAdminController extends Controller
         $payload = array_merge($this->defaultConfig(), $request->only([
             'onpage', 'technical', 'offpage', 'local', 'ads', 'youtube', 'report',
             'patreonBanner', 'patreonUrl', 'patreonCtaText',
-            'intlSupportUrl', 'pkAccountLabel', 'pkAccountNumber', 'pkIban',
+            'intlSupportEnabled', 'intlSupportUrl', 'pkAccountLabel', 'pkAccountNumber', 'pkIban',
             'showAnnouncement', 'announcementText', 'latestVersion', 'remoteConfigUrl'
         ]));
         $payload['updatedAt'] = now()->timestamp * 1000;
@@ -122,7 +123,7 @@ class AuditPulseAdminController extends Controller
 
     public function getTelemetry(Request $request): JsonResponse
     {
-        $adminSecret = env('ADMIN_SECRET_KEY', 'waqas2026');
+        $adminSecret = env('ADMIN_SECRET_KEY', 'Noorulhuda@112299');
         $key = $request->header('X-Admin-Key') ?? $request->input('admin_key');
 
         if ($key !== $adminSecret) {

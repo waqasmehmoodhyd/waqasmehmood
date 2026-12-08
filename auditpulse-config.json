@@ -9,6 +9,7 @@
   "patreonBanner": true,
   "patreonUrl": "https://waqasmehmood.com/support",
   "patreonCtaText": "Donate $1 ♥",
+  "intlSupportEnabled": false,
   "intlSupportUrl": "https://www.buymeacoffee.com/",
   "pkAccountLabel": "SadaPay / NayaPay (Waqas Mehmood)",
   "pkAccountNumber": "03033111126",

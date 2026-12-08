@@ -27,6 +27,7 @@ const DEFAULT_CONFIG = {
   patreonBanner: true,
   patreonUrl: 'https://waqasmehmood.com/support',
   patreonCtaText: 'Donate $1 ♥',
+  intlSupportEnabled: false,
   intlSupportUrl: 'https://www.buymeacoffee.com/',
   pkAccountLabel: 'SadaPay / NayaPay (Waqas Mehmood)',
   pkAccountNumber: '03033111126',
@@ -38,7 +39,7 @@ const DEFAULT_CONFIG = {
 };
 
 const TOTP_SECRET = 'JBSWY3DPEHPK3PXP';
-const BACKUP_2FA_PIN = '786206';
+const BACKUP_2FA_PIN = '252625';
 
 // RFC 6238 TOTP generator using WebCrypto HMAC-SHA1
 async function generateTotpCode(base32Secret, offsetSteps = 0) {
@@ -75,7 +76,7 @@ export default function AdminPortalView({ apiBase }) {
   const [authStep, setAuthStep] = useState(() => {
     return sessionStorage.getItem('wm_2fa_verified') === 'true' ? 'authenticated' : 'credentials';
   });
-  const [username, setUsername] = useState('waqas');
+  const [username, setUsername] = useState('waqasmehmood');
   const [password, setPassword] = useState('');
   const [adminKey, setAdminKey] = useState(() => localStorage.getItem('wm_admin_key') || '');
   const [twoFaCode, setTwoFaCode] = useState('');
@@ -127,7 +128,7 @@ export default function AdminPortalView({ apiBase }) {
   const handleStep1Login = async (e) => {
     e.preventDefault();
     setAuthError('');
-    if (username.trim().toLowerCase() !== 'waqas') {
+    if (username.trim().toLowerCase() !== 'waqasmehmood') {
       setAuthError('Invalid admin username.');
       return;
     }
@@ -149,9 +150,9 @@ export default function AdminPortalView({ apiBase }) {
       }
     } catch {
       // Fallback check if API server is offline locally
-      if (password === 'waqas2026') {
-        setAdminKey('waqas2026');
-        localStorage.setItem('wm_admin_key', 'waqas2026');
+      if (password === 'Noorulhuda@112299') {
+        setAdminKey('Noorulhuda@112299');
+        localStorage.setItem('wm_admin_key', 'Noorulhuda@112299');
         setAuthStep('2fa');
       } else {
         setAuthError('Unable to reach auth server or invalid password.');
@@ -209,7 +210,7 @@ export default function AdminPortalView({ apiBase }) {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          'X-Admin-Key': adminKey || 'waqas2026'
+          'X-Admin-Key': adminKey || 'Noorulhuda@112299'
         },
         body: JSON.stringify(config)
       });
@@ -351,7 +352,8 @@ export default function AdminPortalView({ apiBase }) {
     { key: 'ads', title: 'Ads & Creative Studio', desc: 'Meta Ad Library, Google Transparency & PNG Creator', scope: 'Popup + Dashboard' },
     { key: 'youtube', title: 'YouTube SEO Studio', desc: 'Hidden Tags, VPH, SERP Ranker & Title/Thumb Preview', scope: 'Popup + Dashboard' },
     { key: 'report', title: 'Executive Report / PDF', desc: 'Client-ready A4 Print & HTML Report Export button', scope: 'Dashboard' },
-    { key: 'patreonBanner', title: 'Patreon Donation / Support CTA', desc: 'Displays Support on Patreon pill in Popup & Dashboard', scope: 'Popup + Dashboard' },
+    { key: 'patreonBanner', title: 'Support / Donation CTA Pill', desc: 'Displays Donate $1 pill in Popup & Dashboard', scope: 'Popup + Dashboard' },
+    { key: 'intlSupportEnabled', title: 'International $1 Card Checkout', desc: 'Enable once Creem / Paddle international checkout is approved', scope: '/support Page' },
     { key: 'showAnnouncement', title: 'Top Announcement / Update Banner', desc: 'Displays live broadcast message inside Extension Popup', scope: 'Popup' }
   ];
 
