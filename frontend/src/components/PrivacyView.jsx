@@ -174,15 +174,16 @@ export default function PrivacyView({ goToTab }) {
         <section className="space-y-3">
           <h2 className="text-xl font-extrabold text-white flex items-center gap-2">
             <span className="text-cyan-400 font-mono text-base">06.</span>
-            Detailed SEO &amp; AI Engine Chrome Extension
+            SEO &amp; AI Overview Auditor V2.0 Chrome Extension
           </h2>
           <p>
-            The official Chrome Extension (<a href="https://ext.waqasmehmood.com/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">Detailed SEO &amp; AI Engine</a>) distributed via the Chrome Web Store operates under a strict Zero-Data-Collection manifest:
+            Our official Chrome Extension (<strong>SEO &amp; AI Overview Auditor — AEO, GEO &amp; Local SEO Suite</strong>, V2.0, upgrading Detailed SEO &amp; AI Engine) distributed via the Chrome Web Store operates with strict user-first privacy:
           </p>
-          <ul className="list-disc list-inside space-y-1 text-slate-400 pl-2">
-            <li>Does NOT read or transmit personal browsing history.</li>
-            <li>Analyzes DOM structures, schema tags, and heading hierarchy exclusively on the user's active tab when clicked.</li>
-            <li>Has zero background analytics or third-party tracking scripts.</li>
+          <ul className="list-disc list-inside space-y-1.5 text-slate-400 pl-2">
+            <li><strong>Zero Personal Browsing History Collection:</strong> Does NOT read, log, or sell your personal browsing history, passwords, or form inputs.</li>
+            <li><strong>User-Triggered Audits Only:</strong> Uses <code>activeTab</code>, <code>scripting</code>, and <code>tabs</code> solely when you click the extension or trigger a live sync on websites, Google Maps, Meta Ad Library, Google Ads Transparency Center, or YouTube pages.</li>
+            <li><strong>Local Storage &amp; Reports:</strong> Stores your audited SEO/AEO/GEO results, saved competitor/ad/YouTube scans, and client PDF/HTML reports locally in <code>chrome.storage.local</code> inside your browser.</li>
+            <li><strong>Remote Feature Flags &amp; Anonymous Counts:</strong> Fetches non-executable JSON feature flags (<code>auditpulse-config.json</code>) and sends only anonymous, non-PII install/feature-click counters (no URLs, no emails, no IP profiling) to maintain extension stability.</li>
           </ul>
         </section>
 
