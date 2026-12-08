@@ -2,6 +2,9 @@
     RewriteEngine On
     RewriteBase /
 
+    # Unify /detailed-seo-ai and /detailed-seo-ai/ to the main subdomain landing page
+    RewriteRule ^detailed-seo-ai(/.*)?$ / [R=301,L]
+
     # Custom 404 Error Document
     ErrorDocument 404 /404.html
 

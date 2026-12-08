@@ -1827,5 +1827,28 @@
   </div>
 
   <script src="app.js?v=20261125-bridge"></script>
+  <script>
+    (function () {
+      function activateRoadmapTab(target) {
+        var btns = document.querySelectorAll('.roadmap-tab-btn');
+        var panels = document.querySelectorAll('.roadmap-panel');
+        btns.forEach(function (b) {
+          var isMatch = b.getAttribute('data-roadmap-tab') === target;
+          b.classList.toggle('active', isMatch);
+          b.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === 'roadmap-' + target);
+        });
+      }
+
+      document.addEventListener('click', function (e) {
+        var btn = e.target.closest('.roadmap-tab-btn');
+        if (!btn) return;
+        var target = btn.getAttribute('data-roadmap-tab');
+        if (target) activateRoadmapTab(target);
+      });
+    })();
+  </script>
 </body>
 </html>
