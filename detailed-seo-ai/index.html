@@ -169,15 +169,209 @@
     ]
   }
   </script>
+  <style>
+    /* Roadmap & V2/V3/V4 Feature Flags */
+    .roadmap-section {
+      padding: 80px 0;
+      background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+      border-top: 1px solid #e2e8f0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .roadmap-tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 28px 0 36px;
+    }
+    .roadmap-tab-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      border: 1.5px solid #cbd5e1;
+      background: #ffffff;
+      color: #0f172a;
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .roadmap-tab-btn:hover {
+      border-color: #6366f1;
+      transform: translateY(-1px);
+    }
+    .roadmap-tab-btn.active {
+      background: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.16);
+    }
+    .flag-live, .flag-soon, .flag-v4 {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .flag-live {
+      background: #dcfce7;
+      color: #15803d;
+      border: 1px solid #86efac;
+    }
+    .flag-soon {
+      background: #fef3c7;
+      color: #b45309;
+      border: 1px solid #fcd34d;
+    }
+    .flag-v4 {
+      background: #e0e7ff;
+      color: #4338ca;
+      border: 1px solid #a5b4fc;
+    }
+    .roadmap-panel {
+      display: none;
+    }
+    .roadmap-panel.active {
+      display: block;
+    }
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .roadmap-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .roadmap-card.is-soon {
+      border-style: dashed;
+      border-color: #fbbf24;
+      background: #fffbeb;
+    }
+    .roadmap-card.is-v4 {
+      border-style: dashed;
+      border-color: #818cf8;
+      background: #eef2ff;
+    }
+    .roadmap-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .roadmap-card h3 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 800;
+      color: #0f172a;
+    }
+    .roadmap-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: #475569;
+      line-height: 1.55;
+    }
+    .roadmap-card ul {
+      margin: 4px 0 0;
+      padding-left: 18px;
+      font-size: 13px;
+      color: #334155;
+      line-height: 1.6;
+    }
+    .roadmap-ss-box {
+      margin-top: 24px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+    .roadmap-ss-caption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .roadmap-ss-box img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+      display: block;
+    }
+    .roadmap-support-bar {
+      margin-top: 28px;
+      padding: 20px 24px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .v2-ss-frame {
+      background: #0b0f19;
+      border-radius: 16px;
+      padding: 10px;
+      border: 1px solid #334155;
+      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.22);
+    }
+    .v2-ss-frame img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      display: block;
+    }
+    .v2-ss-subbar {
+      margin-top: 12px;
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 10px;
+      border: 1px solid #e2e8f0;
+    }
+    .v2-ss-subbar-label {
+      font-size: 11px;
+      font-weight: 800;
+      color: #0f172a;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+    .v2-ss-subbar img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      display: block;
+    }
+  </style>
 </head>
 <body class="light-theme">
 
   <!-- TOP ANNOUNCEMENT BAR -->
   <div class="announcement-bar">
     <div class="container announcement-content">
-      <span class="badge-pill">2026 ENGINE</span>
-      <span>World's First Chrome Extension with Built-in <strong>AEO & Perplexity Citability Scoring</strong>. 100% Free!</span>
-      <a href="https://chromewebstore.google.com/detail/detailed-seo-ai-engine-wa/nfijchmapfphajphbbmlegmdkpbpdnbo" target="_blank" rel="noopener noreferrer" class="announcement-link">Install on Chrome Web Store &rarr;</a>
+      <span class="badge-pill">V2.0 LIVE NOW</span>
+      <span><strong>5 Live SEO Pillars + GBP Dashboard</strong> are live in V2.0! Check <strong>V3.0 &amp; V4.0 Coming Soon</strong> features.</span>
+      <a href="#roadmap" class="announcement-link">View V2 Live &amp; V3/V4 Roadmap &rarr;</a>
     </div>
   </div>
 
@@ -193,14 +387,12 @@
       </a>
 
       <nav class="nav-links">
-        <a href="#feature-spotlights" class="nav-link">AI & Features</a>
+        <a href="#roadmap" class="nav-link" style="color:#4f46e5; font-weight:800;">V2 / V3 / V4 Roadmap</a>
+        <a href="#feature-spotlights" class="nav-link">Live V2 Features</a>
         <a href="#interactive-demo" class="nav-link">Live Demo</a>
-        <a href="#video-demo" class="nav-link">Video Tour</a>
         <a href="#comparison" class="nav-link">vs Detailed.com</a>
-        <a href="#author-spotlight" class="nav-link">Creator</a>
-        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="https://waqasmehmood.com/support" target="_blank" class="nav-link" style="color:#e11d48; font-weight:700;">Support V3/V4 &hearts;</a>
         <a href="https://waqasmehmood.com/all-tools" target="_blank" class="nav-link" style="color:#0d9488; font-weight:700;">32 Free Tools &rarr;</a>
-        <a href="https://waqasmehmood.com/services" target="_blank" class="nav-link">SEO Services</a>
       </nav>
 
       <div class="header-actions">
@@ -220,16 +412,16 @@
       <div class="hero-content">
         <div class="pill-badge-hero">
           <span class="pulse-dot"></span>
-          <span>V2.0 Live &bull; By Waqas Mehmood &bull; 100% Free Suite</span>
+          <span>V2.0 LIVE NOW &bull; V3.0 &amp; V4.0 Coming Soon &bull; 100% Free</span>
         </div>
 
         <h1 class="hero-title" id="main-heading">
           SEO &amp; AI Overview Auditor —
-          <span class="gradient-text">AEO, GEO &amp; Local SEO Suite V2.</span>
+          <span class="gradient-text">Live V2.0 Suite &amp; Future Roadmap.</span>
         </h1>
 
         <p class="hero-lead">
-          Inspect any webpage's <strong class="seo-focus-keyword">SEO, AEO &amp; GEO</strong> scores, <strong class="seo-focus-keyword">Schema JSON-LD</strong>, live <strong class="seo-focus-keyword">Google Maps Competitors</strong>, <strong class="seo-focus-keyword">Meta &amp; Google Ads Spy</strong>, <strong class="seo-focus-keyword">YouTube SEO</strong>, and export clean <strong class="seo-focus-keyword">A4 PDF Client Reports</strong> in one click.
+          Currently <strong>Live in V2.0</strong>: <strong class="seo-focus-keyword">Executive Overview</strong>, <strong class="seo-focus-keyword">On-Page SEO</strong>, <strong class="seo-focus-keyword">Technical SEO</strong>, <strong class="seo-focus-keyword">Off-Page Links</strong> &amp; <strong class="seo-focus-keyword">Local SEO / GBP + Full Browser Dashboard</strong>. Coming soon in <strong>V3 &amp; V4</strong> with your support: Ads &amp; Analytics, YouTube SEO &amp; Local AEO.
         </p>
 
         <div class="hero-cta-group" id="hero-desktop-cta">
@@ -237,11 +429,11 @@
             <svg class="icon-chrome" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
               <path d="M12 0C8.21 0 4.831 1.757 2.632 4.501l3.953 6.848A5.454 5.454 0 0 1 12 6.545h10.691A12 12 0 0 0 12 0zM1.931 5.499A11.943 11.943 0 0 0 0 12c0 6.012 4.42 10.991 10.189 11.864l3.953-6.847a5.45 5.45 0 0 1-6.883-2.316L1.931 5.499zm13.722 5.046a5.455 5.455 0 0 1 1.802 5.097L13.5 24c5.185-.726 9.35-4.542 10.155-9.673H13.653l2 3.818zM12 7.636a4.364 4.364 0 1 0 0 8.728 4.364 4.364 0 0 0 0-8.728z"/>
             </svg>
-            <span>Add to Chrome &mdash; It's Free</span>
+            <span>Add V2.0 to Chrome &mdash; Free</span>
           </a>
 
-          <a href="#feature-spotlights" class="btn btn-outline btn-lg">
-            <span>Explore AI & SEO Features &darr;</span>
+          <a href="#roadmap" class="btn btn-outline btn-lg">
+            <span>See Live V2 &amp; Coming Soon V3/V4 &darr;</span>
           </a>
         </div>
 
@@ -508,394 +700,387 @@
     </div>
   </section>
 
-  <!-- ================= TOP PRIORITY: 2026 AI, AEO & FLAGSHIP FEATURE SPOTLIGHTS ================= -->
+  <!-- ================= VERSION ROADMAP: LIVE V2.0 VS COMING SOON V3.0 & V4.0 ================= -->
+  <section class="roadmap-section" id="roadmap">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">LIVE VS COMING SOON ROADMAP</span>
+        <h2 class="section-title">Currently Live in V2.0 &mdash; Expected Features in V3 &amp; V4</h2>
+        <p class="section-subtitle">
+          Hamari Chrome Extension abhi <strong>V2.0 me 100% Free Live</strong> hai. Neeche clearly dekhein ke V2.0 me kya live mil raha hai aur aapki support ke sath <strong>V3.0</strong> aur <strong>V4.0</strong> me kaunse features aane wale hain.
+        </p>
+      </div>
+
+      <div class="roadmap-tabs" role="tablist" aria-label="Extension Version Roadmap">
+        <button type="button" class="roadmap-tab-btn active" data-roadmap-tab="v2">
+          <span>V2.0 Modules</span>
+          <span class="flag-live">&#9679; LIVE NOW</span>
+        </button>
+        <button type="button" class="roadmap-tab-btn" data-roadmap-tab="v3">
+          <span>V3.0 Expansion</span>
+          <span class="flag-soon">&#9203; COMING SOON</span>
+        </button>
+        <button type="button" class="roadmap-tab-btn" data-roadmap-tab="v4">
+          <span>V4.0 Future Plan</span>
+          <span class="flag-v4">&#128640; COMING SOON</span>
+        </button>
+      </div>
+
+      <!-- V2.0 LIVE PANEL -->
+      <div class="roadmap-panel active" id="roadmap-v2">
+        <div class="roadmap-grid">
+          <div class="roadmap-card">
+            <div class="roadmap-card-head">
+              <h3>1. Executive Overview</h3>
+              <span class="flag-live">LIVE</span>
+            </div>
+            <p>5-Pillar unified SEO, AEO &amp; GEO scoring with Actionable Audit Optimization Matrix.</p>
+            <ul>
+              <li>On-Page, Technical, Off-Page, Local SEO &amp; Ads/Pixel scores</li>
+              <li>All / Critical / Warnings / Passed issue filter</li>
+              <li>1-Click Copy Agency Report &amp; Export Data</li>
+            </ul>
+          </div>
+
+          <div class="roadmap-card">
+            <div class="roadmap-card-head">
+              <h3>2. On-Page SEO</h3>
+              <span class="flag-live">LIVE</span>
+            </div>
+            <p>Pixel-accurate SERP preview, metadata lengths &amp; complete H1&ndash;H6 semantic tree.</p>
+            <ul>
+              <li>Live Google SERP Simulator (Desktop &amp; Mobile)</li>
+              <li>Page Title &amp; Meta Description char counters</li>
+              <li>Semantic Headings Tree (H1&ndash;H6) inspection</li>
+            </ul>
+          </div>
+
+          <div class="roadmap-card">
+            <div class="roadmap-card-head">
+              <h3>3. Technical SEO</h3>
+              <span class="flag-live">LIVE</span>
+            </div>
+            <p>Deep crawlability, indexability, security &amp; structured data verification.</p>
+            <ul>
+              <li>Indexability &amp; Security (Robots Meta, HTTPS 256-bit)</li>
+              <li>Schema.org JSON-LD &amp; OpenGraph / Twitter cards</li>
+              <li>Canonical verification &amp; DOM Architecture specs</li>
+            </ul>
+          </div>
+
+          <div class="roadmap-card">
+            <div class="roadmap-card-head">
+              <h3>4. Off-Page Links</h3>
+              <span class="flag-live">LIVE</span>
+            </div>
+            <p>Link architecture, internal vs external equity &amp; anchor text distribution.</p>
+            <ul>
+              <li>Total links with Dofollow vs Nofollow ratio</li>
+              <li>Internal Site Architecture vs External Authority</li>
+              <li>Outbound domains &amp; Top Anchor Texts detected</li>
+            </ul>
+          </div>
+
+          <div class="roadmap-card">
+            <div class="roadmap-card-head">
+              <h3>5. Local SEO / GBP + Dashboard</h3>
+              <span class="flag-live">LIVE</span>
+            </div>
+            <p>Google Maps rank, GBP categories, NAP audit &amp; Full Browser Audit Dashboard (up to Competitor Gap).</p>
+            <ul>
+              <li>Rank &amp; Competitors, Category Finder, Basic Audit, AI Strategy, Review Audit</li>
+              <li>PA, DA, SS, RD, BL, Words + Place ID &amp; CID</li>
+              <li>Full Browser Dashboard up to Competitor Gap</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="roadmap-ss-box">
+          <div class="roadmap-ss-caption">
+            <span>V2.0 Live Full Browser Audit Dashboard Scope (Up to Competitor Gap)</span>
+            <span class="flag-live">&#9679; LIVE IN V2.0</span>
+          </div>
+          <img src="assets/showcase/v2-gbp-dashboard-tabs.png" alt="AuditPulse V2.0 Live Full Browser Dashboard Tabs: Overview, Website vs profile, NAP and duplicates, Schema check, Category ideas, Competitor gap" loading="lazy">
+        </div>
+      </div>
+
+      <!-- V3.0 COMING SOON PANEL -->
+      <div class="roadmap-panel" id="roadmap-v3">
+        <div class="roadmap-grid">
+          <div class="roadmap-card is-soon">
+            <div class="roadmap-card-head">
+              <h3>Ads &amp; Analytics + Dashboard</h3>
+              <span class="flag-soon">COMING SOON</span>
+            </div>
+            <p>Expected in V3.0: Live Paid Ads &amp; Pixel detection plus dedicated Ads Dashboard.</p>
+            <ul>
+              <li>Meta Pixel, GA4, Microsoft Clarity &amp; Google Ads Tag audit</li>
+              <li>Funnel &amp; Tier Estimate (Organic vs Paid)</li>
+              <li>1-Click Meta Ad Library &amp; Google Ads Transparency lookup</li>
+            </ul>
+          </div>
+
+          <div class="roadmap-card is-soon">
+            <div class="roadmap-card-head">
+              <h3>YouTube SEO + Dashboard</h3>
+              <span class="flag-soon">COMING SOON</span>
+            </div>
+            <p>Expected in V3.0: vidIQ-Style YouTube Video &amp; Search Live Inspector + Dashboard.</p>
+            <ul>
+              <li>Live Hidden Tags, VPH Velocity &amp; Video SEO Score</li>
+              <li>YouTube Suggest Keyword Explorer</li>
+              <li>SERP Competition Scanner in Full Studio</li>
+            </ul>
+          </div>
+
+          <div class="roadmap-card is-soon">
+            <div class="roadmap-card-head">
+              <h3>Local GBP Dashboard &rarr; Local AEO</h3>
+              <span class="flag-soon">COMING SOON</span>
+            </div>
+            <p>Expected in V3.0: Full Browser Dashboard expands beyond Competitor Gap up to Local AEO.</p>
+            <ul>
+              <li><strong>Rank check [LIVE GEO]</strong> &mdash; live geo-grid ranking</li>
+              <li><strong>Service pages [LANDING GAP]</strong> &mdash; local landing page gaps</li>
+              <li><strong>Local AEO</strong> &mdash; AI answer readiness for local businesses</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="roadmap-ss-box">
+          <div class="roadmap-ss-caption">
+            <span>V3.0 Expected Dashboard Tabs (Expanding up to Local AEO)</span>
+            <span class="flag-soon">&#9203; COMING SOON IN V3.0</span>
+          </div>
+          <img src="assets/showcase/v3-gbp-dashboard-tabs.png" alt="AuditPulse V3.0 Coming Soon Dashboard Tabs up to Rank check, Service pages, and Local AEO" loading="lazy">
+        </div>
+      </div>
+
+      <!-- V4.0 COMING SOON PANEL -->
+      <div class="roadmap-panel" id="roadmap-v4">
+        <div class="roadmap-grid">
+          <div class="roadmap-card is-v4">
+            <div class="roadmap-card-head">
+              <h3>Reviews Intelligence Hub</h3>
+              <span class="flag-v4">V4.0 PLAN</span>
+            </div>
+            <p>Full-scale review velocity, sentiment mining &amp; competitor review gap benchmarking.</p>
+          </div>
+
+          <div class="roadmap-card is-v4">
+            <div class="roadmap-card-head">
+              <h3>Ads &amp; Creative Studio</h3>
+              <span class="flag-v4">META + GOOGLE</span>
+            </div>
+            <p>Full browser Ads &amp; Creative Studio combining Meta Ad Library &amp; Google Ads Transparency.</p>
+          </div>
+
+          <div class="roadmap-card is-v4">
+            <div class="roadmap-card-head">
+              <h3>YouTube SEO Studio</h3>
+              <span class="flag-v4">VIDIQ STYLE</span>
+            </div>
+            <p>Complete YouTube channel, competitor video tags, thumbnail &amp; keyword studio in full view.</p>
+          </div>
+        </div>
+
+        <div class="roadmap-ss-box">
+          <div class="roadmap-ss-caption">
+            <span>V4.0 Future Plan Dashboard Tabs (Reviews, Ads &amp; Creative Studio, YouTube SEO)</span>
+            <span class="flag-v4">&#128640; COMING SOON &bull; V4 PLAN</span>
+          </div>
+          <img src="assets/showcase/v4-dashboard-tabs.png" alt="AuditPulse V4.0 Future Plan Dashboard Tabs: Reviews, Ads and Creative Studio Meta + Google, YouTube SEO vidIQ Style" loading="lazy">
+        </div>
+      </div>
+
+      <div class="roadmap-support-bar">
+        <div>
+          <strong style="font-size:16px; display:block; margin-bottom:4px;">Support Development &amp; Help Unlock V3.0 + V4.0 Faster!</strong>
+          <span style="font-size:13.5px; color:#cbd5e1;">Abhi V2.0 100% Free Live hai. Aapki support se V3.0 (Ads, YouTube SEO &amp; Local AEO) aur V4.0 Studios jald live honge.</span>
+        </div>
+        <a href="https://waqasmehmood.com/support" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="background:#e11d48; border-color:#e11d48; white-space:nowrap;">
+          Support Project &hearts;
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LIVE V2.0 FEATURE BRIEFINGS WITH REAL SCREENSHOTS ================= -->
   <div class="spotlights-wrapper" id="feature-spotlights">
 
-    <!-- SPOTLIGHT 1: AI & AEO 2026 (TOP SPOT) -->
+    <!-- LIVE FEATURE 1: EXECUTIVE OVERVIEW -->
     <section class="spotlight-section">
       <div class="container">
         <div class="spotlight-row">
           <div class="spotlight-text">
-            <span class="spotlight-badge badge-ai">🚀 2026 WORLD'S FIRST &bull; ANSWER ENGINE OPTIMIZATION (AEO)</span>
-            <h2 class="spotlight-title">Audit Your Content for Perplexity, ChatGPT & Gemini AI Citations</h2>
+            <span class="spotlight-badge badge-ai">&#9679; LIVE IN V2.0 &bull; 1. EXECUTIVE OVERVIEW</span>
+            <h2 class="spotlight-title">5-Pillar Audit Score &amp; Actionable Optimization Matrix</h2>
             <p class="spotlight-desc">
-              Over 40% of search queries in 2026 are answered directly by AI engines. While legacy SEO extensions only check 2015 HTML tags, our engine scans your live content for direct answer definitions (40–60 words), clean HTML table structures, and entity authority signals — giving you an instant <strong>AEO Citability Score out of 100</strong>.
+              Extension open karte hi aapko ek nazar me website ki complete SEO, AEO &amp; GEO health milti hai. Har pillar ka live score aur prioritized fix list instant ready hoti hai.
             </p>
             <ul class="spotlight-checklist">
               <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>Direct Answer Snippet Detection:</strong> Scans whether definitions immediately following H2/H3 question headers match LLM extraction patterns.</div>
+                <span class="spotlight-check-icon">&#10003;</span>
+                <div><strong>Unified SEO, AEO &amp; GEO Gauges:</strong> Instant pillar-by-pillar score cards (On-Page, Technical, Off-Page, Local SEO, Ads &amp; Pixels).</div>
               </li>
               <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>Factual Data Table Verification:</strong> Checks for semantic <code>&lt;th&gt;</code> table headers that Perplexity and Gemini love to cite as data sources.</div>
+                <span class="spotlight-check-icon">&#10003;</span>
+                <div><strong>Actionable Audit Optimization Matrix:</strong> Filter issues by <em>All</em>, <em>Critical</em>, <em>Warnings</em>, or <em>Passed</em> with exact priority labels.</div>
               </li>
               <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>Entity Disambiguation Signals:</strong> Verifies author credentials, about pages, and LocalBusiness schema for AI source trust.</div>
+                <span class="spotlight-check-icon">&#10003;</span>
+                <div><strong>1-Click Agency Export:</strong> Copy formatted Agency Report or Export Data directly from the footer bar.</div>
               </li>
             </ul>
-            <a href="https://chromewebstore.google.com/detail/detailed-seo-ai-engine-wa/nfijchmapfphajphbbmlegmdkpbpdnbo" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Add to Chrome &mdash; Free</a>
+            <a href="https://chromewebstore.google.com/detail/detailed-seo-ai-engine-wa/nfijchmapfphajphbbmlegmdkpbpdnbo" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Try V2.0 Free &rarr;</a>
           </div>
 
           <div class="spotlight-visual">
-            <div class="screenshot-window">
-              <div class="screenshot-header">
-                <div class="window-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
-                <div class="browser-address-bar"><span>🔒 https://waqasmehmood.com/services/technical-seo</span><span class="ext-badge-active">AEO 2026</span></div>
-              </div>
-              <div class="screenshot-body">
-                <!-- Screenshot Mockup: AI & AEO 2026 Tab -->
-                <div class="ai-score-banner" style="margin-bottom:16px;">
-                  <div>
-                    <div class="banner-title" style="font-size:15px;">AEO Citability Score: 92/100</div>
-                    <div class="banner-sub">Optimized for Perplexity AI, ChatGPT Search & Gemini Grounding</div>
-                  </div>
-                  <span class="ai-badge-top" style="padding:4px 10px; font-size:10px;">HIGH CITABILITY</span>
-                </div>
-                <div class="ai-signals-list">
-                  <div class="ai-signal-item" style="padding:12px; margin-bottom:8px;">
-                    <span class="check-icon" style="font-size:16px;">✓</span>
-                    <div>
-                      <strong style="color:#0f172a; font-size:12.5px;">Direct Answer Snippets (5 Found):</strong>
-                      <div style="color:#64748b; font-size:11.5px; margin-top:2px;">Found 5 concise 40–60 word definitions directly following H2/H3 question headings. Perfect for AI summarization.</div>
-                    </div>
-                  </div>
-                  <div class="ai-signal-item" style="padding:12px; margin-bottom:8px;">
-                    <span class="check-icon" style="font-size:16px;">✓</span>
-                    <div>
-                      <strong style="color:#0f172a; font-size:12.5px;">Factual Data Tables (3 Verified):</strong>
-                      <div style="color:#64748b; font-size:11.5px; margin-top:2px;">Clean HTML tables with verified &lt;th&gt; headers found. Ready for AI table extraction.</div>
-                    </div>
-                  </div>
-                  <div class="ai-signal-item" style="padding:12px;">
-                    <span class="check-icon" style="font-size:16px;">✓</span>
-                    <div>
-                      <strong style="color:#0f172a; font-size:12.5px;">Entity Knowledge Graph Links:</strong>
-                      <div style="color:#64748b; font-size:11.5px; margin-top:2px;">Verified <code>sameAs</code> entity authority citation links to Google Business Profile & LinkedIn.</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+            <div class="v2-ss-frame">
+              <img src="assets/showcase/v2-executive-overview.jpg" alt="AuditPulse V2.0 Executive Overview showing 5-pillar SEO scores and Actionable Audit Optimization Matrix" loading="lazy">
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SPOTLIGHT 2: CLIENT PDF REPORT EXPORT (REVERSE ROW) -->
+    <!-- LIVE FEATURE 2: ON-PAGE SEO -->
     <section class="spotlight-section">
       <div class="container">
         <div class="spotlight-row reverse">
           <div class="spotlight-text">
-            <span class="spotlight-badge badge-pdf">📄 1-CLICK WHITE-LABEL REPORTING &bull; CLIENT-READY</span>
-            <h2 class="spotlight-title">Export Executive, Branded PDF Audit Reports in 1 Second</h2>
+            <span class="spotlight-badge badge-pdf">&#9679; LIVE IN V2.0 &bull; 2. ON-PAGE SEO</span>
+            <h2 class="spotlight-title">Pixel-Accurate Google SERP Simulator &amp; Heading Tree</h2>
             <p class="spotlight-desc">
-              Detailed.com and SEO Minion have no built-in reporting features. With Waqas Mehmood's 2026 engine, you can click <strong>"PDF Report"</strong> at any time to generate a clean, executive one-page audit summary formatted for client pitches, CMO reviews, and developer handoffs.
+              Google search me aapka page Desktop aur Mobile par kaisa dikhega, Title/Meta truncation aur H1&ndash;H6 structure bina kisi external tool ke check karein.
             </p>
             <ul class="spotlight-checklist">
               <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>Executive Scorecard:</strong> Displays SEO Visibility, AEO Targeting, and Overall Page Health percentage badges at a glance.</div>
+                <span class="spotlight-check-icon">&#10003;</span>
+                <div><strong>Live Google SERP Simulator:</strong> Toggle Desktop &amp; Mobile snippets with exact URL breadcrumb, title &amp; description preview.</div>
               </li>
               <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>Full Diagnostic Tables:</strong> Summarizes title length, meta description, canonical match, H1–H4 counts, and schema types.</div>
+                <span class="spotlight-check-icon">&#10003;</span>
+                <div><strong>Title &amp; Meta Character Checks:</strong> Instant <code>48 / 60 chars</code> and <code>134 / 160 chars</code> validation with 1-click copy.</div>
               </li>
               <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>Instant Print / Save as PDF:</strong> Auto-triggers the browser print dialog with zero manual formatting needed.</div>
+                <span class="spotlight-check-icon">&#10003;</span>
+                <div><strong>Semantic Headings Tree (H1&ndash;H6):</strong> Full heading hierarchy count and structure audit.</div>
               </li>
             </ul>
-            <a href="https://chromewebstore.google.com/detail/detailed-seo-ai-engine-wa/nfijchmapfphajphbbmlegmdkpbpdnbo" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Add to Chrome &mdash; Free</a>
           </div>
 
           <div class="spotlight-visual">
-            <div class="screenshot-window">
-              <div class="screenshot-header">
-                <div class="window-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
-                <div class="browser-address-bar"><span>📄 Report: Technical SEO Executive Audit.pdf</span><span class="ext-badge-active" style="background:#e11d48;">PDF READY</span></div>
-              </div>
-              <div class="screenshot-body" style="background:#f8fafc; padding:18px;">
-                <!-- Screenshot Mockup: PDF Report Paper Simulation -->
-                <div style="background:#fff; border:1px solid #e2e8f0; border-radius:8px; padding:18px; box-shadow:0 2px 8px rgba(0,0,0,0.04);">
-                  <div style="display:flex; justify-content:space-between; align-items:flex-start; border-bottom:2px solid #e2e8f0; padding-bottom:12px; margin-bottom:12px;">
-                    <div>
-                      <div style="font-weight:900; font-size:16px; color:#0f172a;">WAQAS MEHMOOD</div>
-                      <div style="font-size:10px; font-weight:700; color:#0d9488;">EXECUTIVE SEO & AI SEARCH AUDIT REPORT</div>
-                    </div>
-                    <div style="text-align:right; font-size:10px; color:#64748b;">Target: waqasmehmood.com<br>Score: 94% Health</div>
-                  </div>
-                  <!-- Mini Score Ribbon -->
-                  <div style="display:grid; grid-template-columns:repeat(4, 1fr); gap:8px; margin-bottom:12px; text-align:center;">
-                    <div style="background:#f1f5f9; padding:6px; border-radius:6px;"><div style="font-size:14px; font-weight:800; color:#059669;">96%</div><div style="font-size:8px; color:#64748b;">SEO</div></div>
-                    <div style="background:#f1f5f9; padding:6px; border-radius:6px;"><div style="font-size:14px; font-weight:800; color:#0891b2;">92%</div><div style="font-size:8px; color:#64748b;">AEO</div></div>
-                    <div style="background:#f1f5f9; padding:6px; border-radius:6px;"><div style="font-size:14px; font-weight:800; color:#4f46e5;">88%</div><div style="font-size:8px; color:#64748b;">GEO</div></div>
-                    <div style="background:rgba(13,148,136,0.08); padding:6px; border-radius:6px; border:1px solid rgba(13,148,136,0.25);"><div style="font-size:14px; font-weight:800; color:#0d9488;">94%</div><div style="font-size:8px; color:#0d9488;">OVERALL</div></div>
-                  </div>
-                  <!-- Mini table preview -->
-                  <div style="font-size:10.5px; color:#334155; line-height:1.6;">
-                    <div style="display:flex; justify-content:space-between; padding:3px 0; border-bottom:1px solid #f1f5f9;"><strong>Page Title:</strong> <span>Optimal (56 chars, 510px)</span></div>
-                    <div style="display:flex; justify-content:space-between; padding:3px 0; border-bottom:1px solid #f1f5f9;"><strong>Headings Hierarchy:</strong> <span>H1: 1 &bull; H2: 8 &bull; H3: 14</span></div>
-                    <div style="display:flex; justify-content:space-between; padding:3px 0; border-bottom:1px solid #f1f5f9;"><strong>JSON-LD Schemas:</strong> <span>ProfessionalService, LocalBusiness</span></div>
-                    <div style="display:flex; justify-content:space-between; padding:3px 0;"><strong>Perplexity Citability:</strong> <span style="color:#059669; font-weight:700;">High (5 Direct Answers)</span></div>
-                  </div>
-                </div>
-              </div>
+            <div class="v2-ss-frame">
+              <img src="assets/showcase/v2-onpage-seo.jpg" alt="AuditPulse V2.0 On-Page SEO tab with Live Google SERP Simulator, Page Title, Meta Description and Headings Tree" loading="lazy">
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SPOTLIGHT 3: SCHEMA (JSON-LD) INSPECTOR -->
+    <!-- LIVE FEATURE 3: TECHNICAL SEO -->
     <section class="spotlight-section">
       <div class="container">
         <div class="spotlight-row">
           <div class="spotlight-text">
-            <span class="spotlight-badge badge-schema">⚡ STRUCTURED DATA &bull; KNOWLEDGE GRAPH</span>
-            <h2 class="spotlight-title">Deep JSON-LD Schema Inspector with 1-Click Code Copy</h2>
+            <span class="spotlight-badge badge-schema">&#9679; LIVE IN V2.0 &bull; 3. TECHNICAL SEO</span>
+            <h2 class="spotlight-title">Indexability, Security, Schema.org &amp; Canonical Audit</h2>
             <p class="spotlight-desc">
-              Structured data is how Google and AI systems build entity understanding about your business. Our extension automatically parses, formats, and validates every single JSON-LD script on the page with zero technical hassle.
+              Technical bottlenecks jo ranking rokte hain unhein milliseconds me pakrein &mdash; robots directives, SSL, JSON-LD schema aur DOM specs ek hi jagah.
             </p>
             <ul class="spotlight-checklist">
               <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>1-Click Schema Code Copy:</strong> Easily copy any formatted JSON-LD snippet to your clipboard to debug or deploy on other pages.</div>
+                <span class="spotlight-check-icon">&#10003;</span>
+                <div><strong>Indexability &amp; Security:</strong> Robots Meta Directive check (<code>index, follow</code>) &amp; HTTPS 256-bit SSL status.</div>
               </li>
               <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>Entity <code>sameAs</code> Authority Verification:</strong> Validates links connecting your brand to Google Maps, Wikidata, LinkedIn, and social profiles.</div>
+                <span class="spotlight-check-icon">&#10003;</span>
+                <div><strong>Schema.org &amp; OpenGraph Tabs:</strong> Inspect all JSON-LD structured data and social OpenGraph/Twitter tags.</div>
               </li>
               <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>Multi-Schema Detection:</strong> Identifies ProfessionalService, LocalBusiness, FAQPage, Article, Product, and Breadcrumbs.</div>
+                <span class="spotlight-check-icon">&#10003;</span>
+                <div><strong>Canonical &amp; DOM Specs:</strong> Self-referencing canonical verification, HTML Language, Charset, DOM Elements &amp; Mobile Viewport.</div>
               </li>
             </ul>
-            <a href="https://chromewebstore.google.com/detail/detailed-seo-ai-engine-wa/nfijchmapfphajphbbmlegmdkpbpdnbo" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Add to Chrome &mdash; Free</a>
           </div>
 
           <div class="spotlight-visual">
-            <div class="screenshot-window">
-              <div class="screenshot-header">
-                <div class="window-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
-                <div class="browser-address-bar"><span>🔒 Schema Inspector: 4 Scripts Detected</span><span class="ext-badge-active" style="background:#7c3aed;">JSON-LD</span></div>
-              </div>
-              <div class="screenshot-body">
-                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
-                  <span style="font-size:12px; font-weight:800; color:#0f172a;">Active Page Schemas:</span>
-                  <span style="background:#d1fae5; color:#059669; font-size:10px; font-weight:700; padding:2px 8px; border-radius:12px;">✓ 4 Valid Types</span>
-                </div>
-                <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px;">
-                  <span style="background:rgba(13,148,136,0.08); color:#0d9488; border:1px solid rgba(13,148,136,0.25); font-size:10.5px; font-weight:700; padding:2px 8px; border-radius:4px;">ProfessionalService</span>
-                  <span style="background:rgba(13,148,136,0.08); color:#0d9488; border:1px solid rgba(13,148,136,0.25); font-size:10.5px; font-weight:700; padding:2px 8px; border-radius:4px;">LocalBusiness</span>
-                  <span style="background:rgba(13,148,136,0.08); color:#0d9488; border:1px solid rgba(13,148,136,0.25); font-size:10.5px; font-weight:700; padding:2px 8px; border-radius:4px;">FAQPage</span>
-                </div>
-                <div style="background:#0f172a; color:#38bdf8; padding:14px; border-radius:8px; font-family:monospace; font-size:11px; line-height:1.5; max-height:160px; overflow:auto;">
-<span style="color:#94a3b8;">{</span>
-  <span style="color:#f472b6;">"@context"</span>: <span style="color:#34d399;">"https://schema.org"</span>,
-  <span style="color:#f472b6;">"@type"</span>: <span style="color:#34d399;">"ProfessionalService"</span>,
-  <span style="color:#f472b6;">"name"</span>: <span style="color:#34d399;">"Waqas Mehmood"</span>,
-  <span style="color:#f472b6;">"telephone"</span>: <span style="color:#34d399;">"+923033111126"</span>,
-  <span style="color:#f472b6;">"sameAs"</span>: <span style="color:#94a3b8;">[</span>
-    <span style="color:#34d399;">"https://share.google/rwnMRpUr6G9OqHnhy"</span>
-  <span style="color:#94a3b8;">]</span>
-<span style="color:#94a3b8;">}</span>
-                </div>
-                <div style="display:flex; justify-content:flex-end; margin-top:8px;">
-                  <span style="background:#f1f5f9; border:1px solid #cbd5e1; font-size:11px; font-weight:700; color:#334155; padding:4px 10px; border-radius:4px; cursor:pointer;">📋 Copy Schema Code</span>
-                </div>
-              </div>
+            <div class="v2-ss-frame">
+              <img src="assets/showcase/v2-technical-seo.jpg" alt="AuditPulse V2.0 Technical SEO tab with Robots Meta, SSL, Canonical URL Verification and Document Architecture Specs" loading="lazy">
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SPOTLIGHT 4: VISUAL HEADINGS HIERARCHY TREE (REVERSE ROW) -->
+    <!-- LIVE FEATURE 4: OFF-PAGE LINKS -->
     <section class="spotlight-section">
       <div class="container">
         <div class="spotlight-row reverse">
           <div class="spotlight-text">
-            <span class="spotlight-badge badge-headings">🌳 CONTENT ARCHITECTURE &bull; SEMANTIC TREE</span>
-            <h2 class="spotlight-title">Visual Heading Hierarchy Tree with Single-H1 Verification</h2>
+            <span class="spotlight-badge badge-headings">&#9679; LIVE IN V2.0 &bull; 4. OFF-PAGE LINKS</span>
+            <h2 class="spotlight-title">Link Architecture, Dofollow Equity &amp; Anchor Text Audit</h2>
             <p class="spotlight-desc">
-              Search engines and screen readers rely on a logical, unfragmented heading structure. Our extension presents the entire page outline in a color-coded visual hierarchy tree so you can catch SEO mistakes in seconds.
+              Har page ki internal linking aur outbound authority ka exact breakdown dekhein taake PageRank flow aur anchor diversity balance rahe.
             </p>
             <ul class="spotlight-checklist">
               <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>Single H1 Verification:</strong> Immediately flags if an active page is missing an H1 or accidentally has multiple H1s diluting topical authority.</div>
+                <span class="spotlight-check-icon">&#10003;</span>
+                <div><strong>Dofollow vs Nofollow Split:</strong> Total on-page links count with instant Dofollow / Nofollow ratio bar.</div>
               </li>
               <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>Skipped Heading Alerts:</strong> Detects unnatural heading jumps (e.g. going straight from H2 to H4 without an H3).</div>
+                <span class="spotlight-check-icon">&#10003;</span>
+                <div><strong>Internal vs External Authority:</strong> Exact link counts and percentage split between internal navigation and external citations.</div>
               </li>
               <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>Exact Tag Counters:</strong> Live breakdown showing total counts for H1, H2, H3, H4, H5, and H6.</div>
+                <span class="spotlight-check-icon">&#10003;</span>
+                <div><strong>Outbound Domains &amp; Top Anchors:</strong> Sample outbound domains linked and top anchor texts detected on-page.</div>
               </li>
             </ul>
-            <a href="https://chromewebstore.google.com/detail/detailed-seo-ai-engine-wa/nfijchmapfphajphbbmlegmdkpbpdnbo" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Add to Chrome &mdash; Free</a>
           </div>
 
           <div class="spotlight-visual">
-            <div class="screenshot-window">
-              <div class="screenshot-header">
-                <div class="window-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
-                <div class="browser-address-bar"><span>🔒 Headings Tree: Single H1 Optimal</span><span class="ext-badge-active" style="background:#059669;">H1-H6 MAP</span></div>
-              </div>
-              <div class="screenshot-body">
-                <div class="headings-counts-strip" style="margin-bottom:12px;">
-                  <span class="h-pill active" style="background:#dbeafe; color:#1e40af; border-color:#93c5fd;">H1: 1 (Optimal)</span>
-                  <span class="h-pill">H2: 8</span>
-                  <span class="h-pill">H3: 14</span>
-                  <span class="h-pill">H4: 4</span>
-                </div>
-                <div class="heading-tree-preview" style="padding:14px; gap:8px;">
-                  <div class="tree-item h1"><span class="tag-h1" style="font-size:10px; padding:2px 6px;">H1</span> Senior Technical SEO & Growth Engineering Specialist</div>
-                  <div class="tree-item h2"><span class="tag-h2" style="font-size:10px; padding:2px 6px;">H2</span> Core Pillars of Modern Organic Search Dominance</div>
-                  <div class="tree-item h3"><span class="tag-h3" style="font-size:10px; padding:2px 6px;">H3</span> 1. High-Performance Core Web Vitals & Crawl Budget</div>
-                  <div class="tree-item h3"><span class="tag-h3" style="font-size:10px; padding:2px 6px;">H3</span> 2. Entity Disambiguation with LocalBusiness JSON-LD</div>
-                  <div class="tree-item h2"><span class="tag-h2" style="font-size:10px; padding:2px 6px;">H2</span> Battle-Tested Client Case Studies & Verified Results</div>
-                </div>
-              </div>
+            <div class="v2-ss-frame">
+              <img src="assets/showcase/v2-offpage-links.jpg" alt="AuditPulse V2.0 Off-Page Links tab showing Link Architecture, Dofollow ratio, Outbound Domains and Anchor Texts" loading="lazy">
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SPOTLIGHT 5: REAL-TIME GOOGLE SERP PIXEL-WIDTH META SIMULATOR -->
+    <!-- LIVE FEATURE 5: LOCAL SEO / GBP + FULL BROWSER DASHBOARD -->
     <section class="spotlight-section">
       <div class="container">
         <div class="spotlight-row">
           <div class="spotlight-text">
-            <span class="spotlight-badge">🎯 SERP SNIPPET ACCURACY &bull; GOOGLE PIXEL GAUGES</span>
-            <h2 class="spotlight-title">Real-Time Google Pixel-Width Gauges (Desktop 580px / Mobile)</h2>
+            <span class="spotlight-badge badge-links">&#9679; LIVE IN V2.0 &bull; 5. LOCAL SEO / GBP + DASHBOARD</span>
+            <h2 class="spotlight-title">Google Business Profile Audit &amp; Full Browser Dashboard</h2>
             <p class="spotlight-desc">
-              Google doesn't measure titles by character count — it truncates titles when they exceed <strong>580 pixels</strong> on desktop. Our extension simulates Google's exact rendering engine so you know whether your title will get cut off in real search results.
+              Local SEO agencies ke liye complete GBP toolkit &mdash; Rank &amp; Competitors, Category Finder, Place ID/CID aur Full Browser Audit Dashboard (V2 me Competitor Gap tak live).
             </p>
             <ul class="spotlight-checklist">
               <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>Live Pixel-Width Meter:</strong> Real-time progress bar calculated using Google SERP proportional fonts.</div>
+                <span class="spotlight-check-icon">&#10003;</span>
+                <div><strong>5 Local Sub-Tabs:</strong> Rank &amp; Competitors, Category Finder, Basic Audit, AI Strategy &amp; Review Audit.</div>
               </li>
               <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>Canonical Match Verification:</strong> Instantly validates whether <code>canonical</code> matches the live URL or points to an external page.</div>
+                <span class="spotlight-check-icon">&#10003;</span>
+                <div><strong>Authority &amp; Maps Signals:</strong> PA, DA, SS, RD, BL, Word Count, Place ID, CID &amp; Live Google Maps Competitor Benchmark.</div>
               </li>
               <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>Robots Directives Summary:</strong> Verifies index, noindex, follow, and max-snippet directives.</div>
+                <span class="spotlight-check-icon">&#10003;</span>
+                <div><strong>Full Browser Audit Dashboard (V2 Live):</strong> Overview, Website vs profile, NAP &amp; duplicates, Schema check, Category ideas &amp; Competitor gap.</div>
               </li>
             </ul>
-            <a href="https://chromewebstore.google.com/detail/detailed-seo-ai-engine-wa/nfijchmapfphajphbbmlegmdkpbpdnbo" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Add to Chrome &mdash; Free</a>
           </div>
 
           <div class="spotlight-visual">
-            <div class="screenshot-window">
-              <div class="screenshot-header">
-                <div class="window-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
-                <div class="browser-address-bar"><span>🔒 SERP Simulator: 510px / 580px</span><span class="ext-badge-active">PIXEL METER</span></div>
-              </div>
-              <div class="screenshot-body">
-                <div class="data-row" style="margin-bottom:14px;">
-                  <div class="data-row-head">
-                    <span class="row-label" style="font-size:11px;">PAGE TITLE</span>
-                    <span class="row-badge" style="color:#059669; font-weight:700;">56 chars &bull; 510px (Optimal)</span>
-                  </div>
-                  <div class="data-row-val" style="font-size:12.5px;">Senior Technical SEO Specialist & Growth Engineer | Waqas Mehmood</div>
-                  <div class="gauge-bar" style="height:6px; margin-top:6px;"><div class="gauge-fill" style="width: 78%; background:#10b981;"></div></div>
-                </div>
-
-                <div class="data-row" style="margin-bottom:14px;">
-                  <div class="data-row-head">
-                    <span class="row-label" style="font-size:11px;">META DESCRIPTION</span>
-                    <span class="row-badge" style="color:#059669; font-weight:700;">154 chars (Optimal)</span>
-                  </div>
-                  <div class="data-row-val" style="font-size:12.5px;">Dominate organic search with high-velocity technical SEO, Local 3-Pack authority citations, and modern AEO schema architectures.</div>
-                  <div class="gauge-bar" style="height:6px; margin-top:6px;"><div class="gauge-fill" style="width: 88%; background:#10b981;"></div></div>
-                </div>
-
-                <div class="meta-pills-grid" style="margin-top:14px;">
-                  <div class="meta-stat-pill">
-                    <span class="lbl">Canonical Status</span>
-                    <span class="val text-emerald">✓ Match</span>
-                  </div>
-                  <div class="meta-stat-pill">
-                    <span class="lbl">Indexability</span>
-                    <span class="val text-blue">index, follow</span>
-                  </div>
-                  <div class="meta-stat-pill">
-                    <span class="lbl">Content Volume</span>
-                    <span class="val text-slate">1,842 words</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SPOTLIGHT 6: LINK INTELLIGENCE & NOFOLLOW HIGHLIGHTER (REVERSE ROW) -->
-    <section class="spotlight-section">
-      <div class="container">
-        <div class="spotlight-row reverse">
-          <div class="spotlight-text">
-            <span class="spotlight-badge">🔗 PAGERANK ARCHITECTURE &bull; LINK GRAPH</span>
-            <h2 class="spotlight-title">Audit Internal vs. External PageRank & Unique Referring Domains</h2>
-            <p class="spotlight-desc">
-              Understand how PageRank flows through your site and audit all outbound references. Count internal links, external links, and unique domains, while automatically spotting nofollow, sponsored, and ugc link tags.
-            </p>
-            <ul class="spotlight-checklist">
-              <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>Internal vs External Ratio:</strong> Immediate breakdown showing total internal links vs outbound references.</div>
-              </li>
-              <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>Unique Domains Counter:</strong> Identifies how many distinct root domains your page links out to.</div>
-              </li>
-              <li>
-                <span class="spotlight-check-icon">✓</span>
-                <div><strong>Rel Attribute Detection:</strong> Highlights dofollow, nofollow, sponsored, and user-generated content (ugc) links.</div>
-              </li>
-            </ul>
-            <a href="https://chromewebstore.google.com/detail/detailed-seo-ai-engine-wa/nfijchmapfphajphbbmlegmdkpbpdnbo" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Add to Chrome &mdash; Free</a>
-          </div>
-
-          <div class="spotlight-visual">
-            <div class="screenshot-window">
-              <div class="screenshot-header">
-                <div class="window-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
-                <div class="browser-address-bar"><span>🔒 Links Architecture: 84 Total Links</span><span class="ext-badge-active" style="background:#0d9488;">LINK GRAPH</span></div>
-              </div>
-              <div class="screenshot-body">
-                <div class="links-grid-summary" style="margin-bottom:14px;">
-                  <div class="link-box"><div class="num">84</div><div class="lbl">Total Links</div></div>
-                  <div class="link-box"><div class="num text-blue">62</div><div class="lbl">Internal</div></div>
-                  <div class="link-box"><div class="num text-cyan">22</div><div class="lbl">External</div></div>
-                  <div class="link-box"><div class="num text-slate">16</div><div class="lbl">Unique Domains</div></div>
-                </div>
-                <div class="links-sample-list">
-                  <div class="link-sample-item" style="padding:8px 12px;">
-                    <span class="domain-tag">google.com</span>
-                    <span class="link-href">https://share.google/rwnMRpUr6G9OqHnhy</span>
-                    <span class="nofollow-badge">dofollow</span>
-                  </div>
-                  <div class="link-sample-item" style="padding:8px 12px;">
-                    <span class="domain-tag">schema.org</span>
-                    <span class="link-href">https://schema.org/ProfessionalService</span>
-                    <span class="nofollow-badge">dofollow</span>
-                  </div>
-                  <div class="link-sample-item" style="padding:8px 12px;">
-                    <span class="domain-tag">linkedin.com</span>
-                    <span class="link-href">https://linkedin.com/in/waqasmehmood</span>
-                    <span class="nofollow-badge">dofollow</span>
-                  </div>
-                </div>
+            <div class="v2-ss-frame">
+              <img src="assets/showcase/v2-local-seo-gbp.jpg" alt="AuditPulse V2.0 Local SEO and GBP tab with Rank and Competitors, Category Finder, Place ID, CID and Full Browser Audit" loading="lazy">
+              <div class="v2-ss-subbar">
+                <div class="v2-ss-subbar-label">&#9679; V2.0 Full Browser Dashboard Tabs (Live up to Competitor Gap)</div>
+                <img src="assets/showcase/v2-gbp-dashboard-tabs.png" alt="V2.0 Full Browser Dashboard tabs: Overview, Website vs profile, NAP and duplicates, Schema check, Category ideas, Competitor gap" loading="lazy">
               </div>
             </div>
           </div>
