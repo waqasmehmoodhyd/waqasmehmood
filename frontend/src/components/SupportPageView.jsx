@@ -3,8 +3,8 @@ import { Heart, Globe, Smartphone, Copy, Check, ExternalLink, ShieldCheck, Spark
 
 export default function SupportPageView({ apiBase }) {
   const [cfg, setCfg] = useState({
-    intlSupportEnabled: false,
-    intlSupportUrl: 'https://www.buymeacoffee.com/',
+    intlSupportEnabled: true,
+    intlSupportUrl: 'https://www.patreon.com/waqasmehmood26',
     pkAccountLabel: 'SadaPay / NayaPay (Waqas Mehmood)',
     pkAccountNumber: '03033111126',
     pkIban: 'Add your Raast / Bank IBAN in /admin'
@@ -77,7 +77,7 @@ export default function SupportPageView({ apiBase }) {
 
             {cfg.intlSupportEnabled ? (
               <a
-                href={cfg.intlSupportUrl || 'https://www.buymeacoffee.com/'}
+                href={cfg.intlSupportUrl || 'https://www.patreon.com/waqasmehmood26'}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-3 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg transition-all"
