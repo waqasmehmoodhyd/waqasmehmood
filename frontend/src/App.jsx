@@ -165,24 +165,8 @@ export default function App() {
     return false;
   });
 
-  // Homepage "Version 2 is live for you!" Publicity Popup
-  const [v2LaunchPopupOpen, setV2LaunchPopupOpen] = useState(false);
-  useEffect(() => {
-    if (typeof window === 'undefined') return;
-    const cleanPath = (window.location.pathname || '/').replace(/\/+$/, '') || '/';
-    if (cleanPath !== '/') return;
-    try {
-      if (sessionStorage.getItem('wm_v2_popup_dismissed') === 'true') return;
-    } catch (e) {}
-    const timer = window.setTimeout(() => setV2LaunchPopupOpen(true), 650);
-    return () => window.clearTimeout(timer);
-  }, []);
-  const dismissV2Popup = () => {
-    setV2LaunchPopupOpen(false);
-    try {
-      sessionStorage.setItem('wm_v2_popup_dismissed', 'true');
-    } catch (e) {}
-  };
+  // Floating Bottom-Right V2.0 Extension Widget State
+  const [v2QuoteDismissed, setV2QuoteDismissed] = useState(false);
 
   // Admin Owner Authorization State (Only Waqas can add/delete projects)
   const [isAdmin, setIsAdmin] = useState(() => {
@@ -7771,81 +7755,55 @@ export default function App() {
         </button>
       </nav>
 
-      {/* HOMEPAGE PUBLICITY POPUP: VERSION 2 IS LIVE FOR YOU! */}
-      {v2LaunchPopupOpen && activeTab === 'home' && (
-        <div
-          className="fixed inset-0 z-[100] flex items-center justify-center bg-slate-950/70 backdrop-blur-sm p-4"
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="v2-live-popup-title"
-          onClick={dismissV2Popup}
-        >
-          <div
-            className="relative w-full max-w-lg rounded-3xl bg-slate-900 border border-indigo-500/35 shadow-[0_24px_70px_rgba(15,23,42,0.75)] p-6 sm:p-7 text-white"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <button
-              type="button"
-              onClick={dismissV2Popup}
-              aria-label="Close popup"
-              className="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white flex items-center justify-center transition-colors cursor-pointer"
-            >
-              <X className="w-4 h-4" />
-            </button>
-
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 text-xs font-extrabold tracking-wide uppercase mb-4">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>AuditPulse SEO Suite &bull; 100% Free</span>
-            </div>
-
-            <h2 id="v2-live-popup-title" className="text-2xl sm:text-3xl font-extrabold tracking-tight text-white mb-2">
-              Version 2 is live for you!
-            </h2>
-            <p className="text-sm text-slate-300 leading-relaxed mb-4">
-              Our Chrome Extension <strong className="text-white">SEO &amp; AI Overview Auditor V2.0</strong> is now live with 5 complete SEO pillars + Full Browser GBP Dashboard:
-            </p>
-
-            <div className="grid grid-cols-2 gap-2 text-xs text-slate-200 mb-5">
-              <div className="px-3 py-2 rounded-xl bg-slate-800/80 border border-slate-700/70 font-semibold">&#10003; Executive Overview</div>
-              <div className="px-3 py-2 rounded-xl bg-slate-800/80 border border-slate-700/70 font-semibold">&#10003; On-Page SEO</div>
-              <div className="px-3 py-2 rounded-xl bg-slate-800/80 border border-slate-700/70 font-semibold">&#10003; Technical SEO</div>
-              <div className="px-3 py-2 rounded-xl bg-slate-800/80 border border-slate-700/70 font-semibold">&#10003; Off-Page Links</div>
-              <div className="col-span-2 px-3 py-2 rounded-xl bg-indigo-500/15 border border-indigo-400/35 text-indigo-200 font-semibold">
-                &#10003; Local SEO / GBP + Full Browser Dashboard &bull; V3 &amp; V4 Roadmap Inside
-              </div>
-            </div>
-
-            <div className="flex flex-col sm:flex-row gap-3">
+      {/* FLOATING BOTTOM-RIGHT EXTENSION WIDGET (WHATSAPP-STYLE) */}
+      {activeTab !== 'admin-portal' && (
+        <div className="fixed bottom-24 right-4 md:bottom-6 md:right-6 z-[95] flex items-center gap-2.5 group">
+          {!v2QuoteDismissed && (
+            <div className="relative flex items-center">
               <a
                 href="https://ext.waqasmehmood.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={dismissV2Popup}
-                className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-gradient-to-r from-indigo-500 to-cyan-500 hover:from-indigo-400 hover:to-cyan-400 text-white font-bold text-sm shadow-lg transition-all"
+                className="flex items-center gap-2 px-4 py-2.5 pr-8 rounded-2xl bg-slate-900/95 hover:bg-slate-950 text-white border border-indigo-500/40 shadow-[0_12px_32px_rgba(15,23,42,0.45)] backdrop-blur-md transition-all duration-200 group-hover:scale-[1.03] group-hover:border-cyan-400/70"
               >
-                <span>Explore V2.0 &amp; Roadmap</span>
-                <ArrowRight className="w-4 h-4" />
+                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0" />
+                <div className="text-left">
+                  <div className="text-xs sm:text-sm font-extrabold tracking-tight text-white whitespace-nowrap">
+                    Version 2 is live ! SEO extension
+                  </div>
+                  <div className="text-[10.5px] text-cyan-300 font-semibold max-h-0 overflow-hidden opacity-0 group-hover:max-h-6 group-hover:opacity-100 transition-all duration-200 whitespace-nowrap">
+                    Click to explore V2.0 &amp; Roadmap &rarr;
+                  </div>
+                </div>
               </a>
-              <a
-                href="https://chromewebstore.google.com/detail/detailed-seo-ai-engine-wa/nfijchmapfphajphbbmlegmdkpbpdnbo"
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={dismissV2Popup}
-                className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-bold text-sm transition-all"
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.preventDefault();
+                  e.stopPropagation();
+                  setV2QuoteDismissed(true);
+                }}
+                aria-label="Hide extension bubble"
+                className="absolute right-2 top-1/2 -translate-y-1/2 w-5 h-5 rounded-full bg-slate-800/90 hover:bg-slate-700 text-slate-300 hover:text-white flex items-center justify-center text-xs cursor-pointer"
               >
-                <span>Add to Chrome — Free</span>
-                <ExternalLink className="w-4 h-4" />
-              </a>
+                &times;
+              </button>
             </div>
+          )}
 
-            <button
-              type="button"
-              onClick={dismissV2Popup}
-              className="mt-4 w-full text-center text-xs text-slate-400 hover:text-slate-200 transition-colors cursor-pointer"
-            >
-              Continue to waqasmehmood.com
-            </button>
-          </div>
+          <a
+            href="https://ext.waqasmehmood.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Version 2 is live ! SEO extension"
+            aria-label="Version 2 is live ! SEO extension"
+            className="relative w-14 h-14 rounded-full bg-gradient-to-br from-indigo-600 via-blue-600 to-cyan-500 text-white flex items-center justify-center shadow-[0_10px_28px_rgba(79,70,229,0.5)] border-2 border-white/25 hover:scale-110 hover:shadow-[0_14px_34px_rgba(6,182,212,0.6)] transition-all duration-200 cursor-pointer shrink-0"
+          >
+            <span className="absolute -top-1 -right-1 px-1.5 py-0.5 rounded-full bg-emerald-500 text-slate-950 font-black text-[9px] leading-none border border-white shadow">
+              V2
+            </span>
+            <Shield className="w-7 h-7" />
+          </a>
         </div>
       )}
 
