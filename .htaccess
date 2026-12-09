@@ -38,6 +38,10 @@ ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
     RewriteEngine On
 
+    # 0a. Block and permanently remove ALL legacy casino/gambling/spam URLs with HTTP 410 Gone BEFORE any 301 redirect
+    RewriteCond %{REQUEST_URI} (casino|gambling|online-gamble|slot-machines?|slots?|baccarat|blackjack|roulette|rummy|poker|bingo|keno|slingo|jackpot|betting|1x2gaming|bluberi|push-gaming|thunderkick|merkur|dragon-tiger|fruit-million|wild-spin|5-reel-drive|moon-princess|bonus-codes|free-chips|fire-strike|24k-casino|big-bass|neogames|red-rake|quickfire|playtech|gamesys|random-logic|best-online-game|mobile-phone-bill-new-zealand|no-deposit|minimum-deposit|real-money|neteller|mastercard|bank-cheque|boku|ethereum-casinos|asakabank|leprechaun-links|nottingham-top-valley|is-a-slingshot-automatic|cards-clubs-hearts|elvis-frog|super-fun-21|vegas-slots|riverbelle|knossi|win-british|top-real-money|top-100-online|best-10-casinos|best-100-uk|great-britain-casino|best-australia|best-uk-online|best-slots|top-slot-games|european-roulette) [NC]
+    RewriteRule ^ - [G,L]
+
     # 0. Enforce non-trailing-slash canonical URLs (301 redirect /page/ -> /page)
     RewriteCond %{REQUEST_URI} !^/$
     RewriteCond %{REQUEST_URI} !^/api/
@@ -49,10 +53,6 @@ ErrorDocument 404 /404.html
         Order allow,deny
         Deny from all
     </FilesMatch>
-
-    # 2. Block and permanently remove legacy casino/gambling spam URLs with HTTP 410 Gone (Fast de-index in Google Search Console)
-    RewriteCond %{REQUEST_URI} (casino|gambling|online-gamble|slots?|baccarat|blackjack|roulette|rummy|betting|1x2gaming|bluberi|push-gaming|thunderkick|merkur|dragon-tiger|fruit-million|wild-spin|5-reel-drive|moon-princess|bonus-codes|free-chips|fire-strike|24k-casino|big-bass|neogames|red-rake|quickfire|playtech|gamesys|random-logic|best-online-game|mobile-phone-bill-new-zealand) [NC]
-    RewriteRule ^ - [G,L]
 
     # 2b. 301 Permanent Redirect legacy pillar-prefixed tool URLs to canonical /tools/:slug
     # e.g. /local-seo/google-business-profile-checker/ -> /tools/google-business-profile-checker
