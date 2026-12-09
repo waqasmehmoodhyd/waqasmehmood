@@ -165,6 +165,25 @@ export default function App() {
     return false;
   });
 
+  // Homepage "Version 2 is live for you!" Publicity Popup
+  const [v2LaunchPopupOpen, setV2LaunchPopupOpen] = useState(false);
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const cleanPath = (window.location.pathname || '/').replace(/\/+$/, '') || '/';
+    if (cleanPath !== '/') return;
+    try {
+      if (sessionStorage.getItem('wm_v2_popup_dismissed') === 'true') return;
+    } catch (e) {}
+    const timer = window.setTimeout(() => setV2LaunchPopupOpen(true), 650);
+    return () => window.clearTimeout(timer);
+  }, []);
+  const dismissV2Popup = () => {
+    setV2LaunchPopupOpen(false);
+    try {
+      sessionStorage.setItem('wm_v2_popup_dismissed', 'true');
+    } catch (e) {}
+  };
+
   // Admin Owner Authorization State (Only Waqas can add/delete projects)
   const [isAdmin, setIsAdmin] = useState(() => {
     return localStorage.getItem('wm_admin_active') === 'true';
@@ -7740,6 +7759,84 @@ export default function App() {
           <span>Contact</span>
         </button>
       </nav>
+
+      {/* HOMEPAGE PUBLICITY POPUP: VERSION 2 IS LIVE FOR YOU! */}
+      {v2LaunchPopupOpen && activeTab === 'home' && (
+        <div
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-slate-950/70 backdrop-blur-sm p-4"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="v2-live-popup-title"
+          onClick={dismissV2Popup}
+        >
+          <div
+            className="relative w-full max-w-lg rounded-3xl bg-slate-900 border border-indigo-500/35 shadow-[0_24px_70px_rgba(15,23,42,0.75)] p-6 sm:p-7 text-white"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              onClick={dismissV2Popup}
+              aria-label="Close popup"
+              className="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white flex items-center justify-center transition-colors cursor-pointer"
+            >
+              <X className="w-4 h-4" />
+            </button>
+
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 text-xs font-extrabold tracking-wide uppercase mb-4">
+              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+              <span>AuditPulse SEO Suite &bull; 100% Free</span>
+            </div>
+
+            <h2 id="v2-live-popup-title" className="text-2xl sm:text-3xl font-extrabold tracking-tight text-white mb-2">
+              Version 2 is live for you!
+            </h2>
+            <p className="text-sm text-slate-300 leading-relaxed mb-4">
+              Our Chrome Extension <strong className="text-white">SEO &amp; AI Overview Auditor V2.0</strong> is now live with 5 complete SEO pillars + Full Browser GBP Dashboard:
+            </p>
+
+            <div className="grid grid-cols-2 gap-2 text-xs text-slate-200 mb-5">
+              <div className="px-3 py-2 rounded-xl bg-slate-800/80 border border-slate-700/70 font-semibold">&#10003; Executive Overview</div>
+              <div className="px-3 py-2 rounded-xl bg-slate-800/80 border border-slate-700/70 font-semibold">&#10003; On-Page SEO</div>
+              <div className="px-3 py-2 rounded-xl bg-slate-800/80 border border-slate-700/70 font-semibold">&#10003; Technical SEO</div>
+              <div className="px-3 py-2 rounded-xl bg-slate-800/80 border border-slate-700/70 font-semibold">&#10003; Off-Page Links</div>
+              <div className="col-span-2 px-3 py-2 rounded-xl bg-indigo-500/15 border border-indigo-400/35 text-indigo-200 font-semibold">
+                &#10003; Local SEO / GBP + Full Browser Dashboard &bull; V3 &amp; V4 Roadmap Inside
+              </div>
+            </div>
+
+            <div className="flex flex-col sm:flex-row gap-3">
+              <a
+                href="https://ext.waqasmehmood.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={dismissV2Popup}
+                className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-gradient-to-r from-indigo-500 to-cyan-500 hover:from-indigo-400 hover:to-cyan-400 text-white font-bold text-sm shadow-lg transition-all"
+              >
+                <span>Explore V2.0 &amp; Roadmap</span>
+                <ArrowRight className="w-4 h-4" />
+              </a>
+              <a
+                href="https://chromewebstore.google.com/detail/detailed-seo-ai-engine-wa/nfijchmapfphajphbbmlegmdkpbpdnbo"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={dismissV2Popup}
+                className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-bold text-sm transition-all"
+              >
+                <span>Add to Chrome — Free</span>
+                <ExternalLink className="w-4 h-4" />
+              </a>
+            </div>
+
+            <button
+              type="button"
+              onClick={dismissV2Popup}
+              className="mt-4 w-full text-center text-xs text-slate-400 hover:text-slate-200 transition-colors cursor-pointer"
+            >
+              Continue to waqasmehmood.com
+            </button>
+          </div>
+        </div>
+      )}
 
     </div>
   );
