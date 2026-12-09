@@ -69,9 +69,9 @@ export default function SupportPageView({ apiBase }) {
                   $1 USD
                 </span>
               </div>
-              <h2 className="text-xl font-black text-white">$1 Support (Card / Apple Pay / Google Pay)</h2>
+              <h2 className="text-xl font-black text-white">$1 Support via Patreon (Card / PayPal / Apple Pay)</h2>
               <p className="text-xs text-slate-400 leading-relaxed">
-                Fast, secure 1-click checkout via <strong>Buy Me a Coffee / Ko-fi / LemonSqueezy</strong>. No account required — supports Visa, Mastercard, Apple Pay &amp; Google Pay globally.
+                Fast, secure checkout via <strong>Patreon (AuditPulse Supporter — $1/mo)</strong>. Supports Visa, Mastercard, PayPal, Apple Pay &amp; Google Pay globally — and unlocks early access to V3.0 &amp; V4.0 beta features.
               </p>
             </div>
 
@@ -83,7 +83,7 @@ export default function SupportPageView({ apiBase }) {
                 className="w-full py-3 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg transition-all"
               >
                 <Heart className="w-4 h-4 fill-current" />
-                <span>Donate $1 Now</span>
+                <span>Support $1 on Patreon</span>
                 <ExternalLink className="w-4 h-4" />
               </a>
             ) : (
