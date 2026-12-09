@@ -1352,7 +1352,7 @@ export default function App() {
       projectUrl: 'https://drive.google.com/file/d/19VL95ChuPI4zU6UbFKTTvqQXHqjbovWh/view?usp=sharing',
     },
 
-    // 4. Google Ads (PPC) (1 Project)
+    // 4. Google Ads (PPC) (2 Projects)
     {
       id: 12,
       title: 'Google Search Ads / PPC',
@@ -1363,6 +1363,17 @@ export default function App() {
       tags: ['Google Ads', 'Google Search', 'PPC Campaigns', 'Keyword Bidding'],
       image: '/portfolio/Time_series-Google-Ads.png',
       projectUrl: 'https://drive.google.com/file/d/1hO7xSgqdSP2kmhXtySAIED7_qGLAK7Wq/view?usp=sharing',
+    },
+    {
+      id: 15,
+      title: 'Google Ads Lead Generation (35 Days)',
+      category: 'googleads',
+      categoryLabel: 'Google Ads',
+      desc: 'High-intent Lead Generation Google Ads campaign running for 35 total days: delivered 40.00 conversions (including 10.00 Lead Form submissions) at $29.47 Cost/Conv on $1.18K total ad spend.',
+      metrics: '40 Conversions • $29.47 CPA • 35 Days',
+      tags: ['Google Ads', 'Lead Generation', '40 Conversions', '$29.47 Cost/Conv', '10 Lead Forms', '35 Days • $1.18K Spend'],
+      image: '/portfolio/Google-Ads-Lead-Generation-35d.jpg',
+      projectUrl: 'https://waqasmehmood.com/google-ads-management',
     },
 
     // 5. SEO Services (2 Projects)
@@ -1397,7 +1408,7 @@ export default function App() {
         localStorage.removeItem('wm_portfolio_projects');
       } catch (e) {}
     }
-    const saved = typeof window !== 'undefined' ? localStorage.getItem('wm_portfolio_v5') : null;
+    const saved = typeof window !== 'undefined' ? localStorage.getItem('wm_portfolio_v6') : null;
     if (!saved) return defaultProjects;
     try {
       const parsed = JSON.parse(saved);
@@ -1443,7 +1454,7 @@ export default function App() {
             projectUrl: item.project_url || 'https://waqasmehmood.com'
           }));
           setProjects(formatted);
-          localStorage.setItem('wm_portfolio_v5', JSON.stringify(formatted));
+          localStorage.setItem('wm_portfolio_v6', JSON.stringify(formatted));
         }
       }
     } catch (e) {
@@ -1598,7 +1609,7 @@ export default function App() {
 
     const updated = projects.filter(p => p.id !== id);
     setProjects(updated);
-    localStorage.setItem('wm_portfolio_v5', JSON.stringify(updated));
+    localStorage.setItem('wm_portfolio_v6', JSON.stringify(updated));
     alert("Project removed from your live portfolio successfully.");
   };
 
@@ -1654,7 +1665,7 @@ export default function App() {
         };
         const updated = [created, ...projects];
         setProjects(updated);
-        localStorage.setItem('wm_portfolio_v5', JSON.stringify(updated));
+        localStorage.setItem('wm_portfolio_v6', JSON.stringify(updated));
         alert('Project published to your live database successfully!');
       } else {
         throw new Error('API save failed');
@@ -1667,7 +1678,7 @@ export default function App() {
       };
       const updated = [created, ...projects];
       setProjects(updated);
-      localStorage.setItem('wm_portfolio_v5', JSON.stringify(updated));
+      localStorage.setItem('wm_portfolio_v6', JSON.stringify(updated));
       alert('Project saved to your live portfolio!');
     }
 
