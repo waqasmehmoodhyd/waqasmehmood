@@ -37,7 +37,7 @@ export const BLOG_POSTS = [
     "readTime": "9 min read",
     "publishedAt": "2026-12-09",
     "updatedAt": "2026-12-09",
-    "coverImage": "/blog-thumbs/local-seo-hyderabad-sindh-google-maps.webp",
+    "coverImage": "/blog-thumbs/how-to-choose-seo-expert-in-hyderabad.svg",
     "excerpt": "Hiring an SEO expert in Hyderabad can transform your business calls and revenue—or waste months on spammy backlinks. Discover the exact 2026 framework to vet local specialists, verify Google Maps 3-Pack proof, and audit AI search readiness before you sign a retainer.",
     "featured": true,
     "toolCta": {
@@ -176,7 +176,7 @@ export const BLOG_POSTS = [
     "readTime": "8 min read",
     "publishedAt": "2026-12-09",
     "updatedAt": "2026-12-09",
-    "coverImage": "/blog-thumbs/google-ads-roas-vs-seo-roi-calculator-guide.webp",
+    "coverImage": "/blog-thumbs/what-is-business-marketing-seo-google-ads-2026.svg",
     "excerpt": "Effective business marketing in 2026 combines high-intent SEO, Google Ads lead generation, and AI search visibility into one measurable revenue engine. Discover which channels convert fastest and how to forecast ROI before spending a single dollar.",
     "featured": true,
     "toolCta": {
@@ -293,7 +293,7 @@ export const BLOG_POSTS = [
     "readTime": "7 min read",
     "publishedAt": "2026-12-09",
     "updatedAt": "2026-12-09",
-    "coverImage": "/blog-thumbs/ai-aeo-geo-search-engine-optimization-guide.webp",
+    "coverImage": "/blog-thumbs/is-it-possible-to-audit-ai-overviews-and-schema-in-one-click.svg",
     "excerpt": "Yes—an AI overview seo audit no longer requires five separate tools. Learn how to evaluate Google AI Overviews citability, Schema.org JSON-LD, headings, and Local SEO signals from a single browser click.",
     "featured": false,
     "toolCta": {
@@ -405,7 +405,7 @@ export const BLOG_POSTS = [
     "readTime": "8 min read",
     "publishedAt": "2026-12-09",
     "updatedAt": "2026-12-09",
-    "coverImage": "/blog-thumbs/top-10-seo-experts-in-pakistan.webp",
+    "coverImage": "/blog-thumbs/who-is-the-best-seo-expert-near-me-in-pakistan.svg",
     "excerpt": "When business owners search for an SEO expert near me, they want measurable leads—not vague promises. Learn the exact proof points, technical audits, and local authority signals that separate top specialists from generic agencies.",
     "featured": false,
     "toolCta": {
@@ -512,7 +512,7 @@ export const BLOG_POSTS = [
     "readTime": "8 min read",
     "publishedAt": "2026-12-09",
     "updatedAt": "2026-12-09",
-    "coverImage": "/blog-thumbs/google-ads-vs-meta-ads-roi-guide.webp",
+    "coverImage": "/blog-thumbs/where-to-invest-internet-marketing-service-seo-vs-ads.svg",
     "excerpt": "Choosing the right internet marketing service comes down to one question: do you need leads this week, or compounding organic traffic all year? Here is how to allocate your budget across SEO and Google Ads without wasting ad spend.",
     "featured": false,
     "toolCta": {

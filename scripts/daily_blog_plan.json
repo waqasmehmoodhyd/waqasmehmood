@@ -1,0 +1,50 @@
+{
+  "planName": "WaqasMehmood.com GSC Growth Daily 5-Blog Auto-Schedule",
+  "blogsPerDay": 5,
+  "batches": [
+    {
+      "day": 1,
+      "status": "pending",
+      "topics": [
+        { "prefix": "How", "focusKeyword": "seo service in hyderabad", "title": "How to Pick the Right SEO Service in Hyderabad for Local Lead Generation", "category": "local-seo", "targetUrl": "/locations/hyderabad" },
+        { "prefix": "What", "focusKeyword": "marketing agency near me", "title": "What Does a Full-Service Marketing Agency Near Me Actually Deliver?", "category": "google-ads", "targetUrl": "/services" },
+        { "prefix": "Is it possible", "focusKeyword": "website crawler free", "title": "Is It Possible to Find Every 404 & Broken Link with a Free Website Crawler?", "category": "technical-seo", "targetUrl": "/tools/website-crawler" },
+        { "prefix": "Who", "focusKeyword": "meta ads expert near me", "title": "Who Should Manage Your Meta Ads & Google Ads for Real Estate & Local Services?", "category": "google-ads", "targetUrl": "/google-ads-management" },
+        { "prefix": "Where", "focusKeyword": "local seo audit tool", "title": "Where Can You Run a Free Local SEO Audit Tool for Google Maps 3-Pack?", "category": "local-seo", "targetUrl": "/tools/local-seo-audit-tool" }
+      ]
+    },
+    {
+      "day": 2,
+      "status": "pending",
+      "topics": [
+        { "prefix": "How", "focusKeyword": "seo consultant in karachi", "title": "How an SEO Consultant in Karachi Scales E-Commerce & B2B Organic Traffic", "category": "local-seo", "targetUrl": "/locations/karachi" },
+        { "prefix": "What", "focusKeyword": "seo analyzer free", "title": "What Metrics Matter Most When Running a Free SEO Analyzer on Your Site?", "category": "technical-seo", "targetUrl": "/tools/seo-analyzer" },
+        { "prefix": "Is it possible", "focusKeyword": "google business profile checker", "title": "Is It Possible to Fix NAP & Category Errors Using a GBP Checker?", "category": "local-seo", "targetUrl": "/tools/google-business-profile-checker" },
+        { "prefix": "Who", "focusKeyword": "seo specialist in lahore", "title": "Who Needs a Technical SEO Specialist in Lahore for Core Web Vitals & Schema?", "category": "local-seo", "targetUrl": "/locations/lahore" },
+        { "prefix": "Where", "focusKeyword": "ai search optimization tools", "title": "Where to Test Your Website for Google AI Overviews & Perplexity Citations", "category": "ai-search", "targetUrl": "/tools/ai-aeo-geo-analyzer" }
+      ]
+    },
+    {
+      "day": 3,
+      "status": "pending",
+      "topics": [
+        { "prefix": "How", "focusKeyword": "gmb review response generator", "title": "How to Reply to Google Reviews Fast to Boost Local Maps Rankings", "category": "local-seo", "targetUrl": "/tools/gmb-review-response-generator" },
+        { "prefix": "What", "focusKeyword": "da pa checker", "title": "What Do DA, PA & Referring Domains Actually Mean for Off-Page SEO?", "category": "technical-seo", "targetUrl": "/tools/da-pa-checker" },
+        { "prefix": "Is it possible", "focusKeyword": "xml sitemap checker", "title": "Is It Possible to Speed Up Google Indexing by Fixing Your XML Sitemap?", "category": "technical-seo", "targetUrl": "/tools/xml-sitemap-checker" },
+        { "prefix": "Who", "focusKeyword": "seo consultant in islamabad", "title": "Who Benefits Most from Enterprise SEO & AI Search Consulting in Islamabad?", "category": "local-seo", "targetUrl": "/locations/islamabad" },
+        { "prefix": "Where", "focusKeyword": "google ads lead generation", "title": "Where to Optimize Google Ads Lead Generation Campaigns to Lower CPA", "category": "google-ads", "targetUrl": "/google-ads-management" }
+      ]
+    },
+    {
+      "day": 4,
+      "status": "pending",
+      "topics": [
+        { "prefix": "How", "focusKeyword": "open seo analyzer", "title": "How to Check AI Bot Permissions & SERP Pixels with Open SEO Analyzer", "category": "ai-search", "targetUrl": "/tools/open-seo" },
+        { "prefix": "What", "focusKeyword": "image alt text checker", "title": "What Is the Best Way to Audit Missing Image ALT Tags for SEO & Accessibility?", "category": "technical-seo", "targetUrl": "/tools/image-alt-checker" },
+        { "prefix": "Is it possible", "focusKeyword": "seo roi calculator", "title": "Is It Possible to Forecast Exact Organic Revenue Before Investing in SEO?", "category": "google-ads", "targetUrl": "/tools/seo-roi-calculator" },
+        { "prefix": "Who", "focusKeyword": "waqas mehmood seo", "title": "Who Is Waqas Mehmood? Inside the 32-Tool SEO & AI Engineering Suite", "category": "ai-search", "targetUrl": "/about" },
+        { "prefix": "Where", "focusKeyword": "free seo chrome extension", "title": "Where to Download a Free SEO Chrome Extension for On-Page, Technical & GBP Audits", "category": "ai-search", "targetUrl": "https://ext.waqasmehmood.com/" }
+      ]
+    }
+  ]
+}

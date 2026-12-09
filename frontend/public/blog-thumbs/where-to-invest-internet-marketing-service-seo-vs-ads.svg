@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f1f5f9"/>
+  <polygon points="780,0 1200,0 1200,675 680,675" fill="#0f766e"/>
+  <text x="72" y="110" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="800" letter-spacing="2" fill="#0f766e">GOOGLE ADS & SEO</text>
+  <text x="72" y="195" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="54" font-weight="900" fill="#0f172a">Where to Invest:</text>
+  <rect x="64" y="220" width="520" height="74" rx="14" fill="#fde047"/>
+  <text x="82" y="274" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="48" font-weight="900" fill="#0f172a">SEO vs Google Ads</text>
+  <text x="72" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="600" fill="#475569">Smart Internet Marketing Service Budget Split</text>
+  <rect x="72" y="548" width="275" height="48" rx="24" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="102" cy="572" r="14" fill="#0f766e"/>
+  <text x="95" y="578" font-family="system-ui, sans-serif" font-size="14" font-weight="900" fill="#ffffff">W</text>
+  <text x="128" y="578" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="800" fill="#0f172a">waqasmehmood.com</text>
+  <g transform="rotate(-1.5 885 338)">
+    <rect x="660" y="75" width="450" height="525" rx="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <rect x="660" y="75" width="450" height="78" rx="26" fill="#0f766e"/>
+    <rect x="660" y="125" width="450" height="28" fill="#0f766e"/>
+    <text x="885" y="126" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="900" letter-spacing="1.5" fill="#ffffff">BUDGET MATRIX</text>
+    
+      <rect x="690" y="185" width="390" height="52" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+      <circle cx="722" cy="211" r="12" fill="#10b981"/>
+      <path d="M716 211 l4 4 l8 -8" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="748" y="217" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#0f172a">24h Google Search Leads</text>
+    
+      <rect x="690" y="257" width="390" height="52" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+      <circle cx="722" cy="283" r="12" fill="#10b981"/>
+      <path d="M716 283 l4 4 l8 -8" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="748" y="289" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Compounding SEO Traffic</text>
+    
+      <rect x="690" y="329" width="390" height="52" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+      <circle cx="722" cy="355" r="12" fill="#10b981"/>
+      <path d="M716 355 l4 4 l8 -8" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="748" y="361" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Fast Landing Pages</text>
+    
+      <rect x="690" y="401" width="390" height="52" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+      <circle cx="722" cy="427" r="12" fill="#10b981"/>
+      <path d="M716 427 l4 4 l8 -8" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="748" y="433" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Negative Keyword Tree</text>
+    
+    <rect x="765" y="505" width="240" height="46" rx="23" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+    <text x="885" y="535" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="900" fill="#166534">HIGH ROI</text>
+  </g>
+</svg>

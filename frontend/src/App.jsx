@@ -2693,22 +2693,22 @@ export default function App() {
                   <div className="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 sm:gap-4 pt-1 max-w-2xl">
                     {/* Card 1: Official Chrome Extension */}
                     <a
-                      href="https://ext.waqasmehmood.com/detailed-seo-ai"
+                      href="https://ext.waqasmehmood.com/"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group flex-1 min-w-[220px] flex items-center gap-3.5 px-4 sm:px-5 py-3 rounded-2xl bg-[#eefcf8] dark:bg-slate-900/80 border border-teal-500/25 hover:border-teal-500/60 shadow-xs hover:shadow-md transition-all text-left cursor-pointer"
+                      className="group flex-1 min-w-[220px] flex items-center gap-3.5 px-4 sm:px-5 py-3 rounded-2xl bg-white/95 dark:bg-slate-900/90 border border-indigo-200 dark:border-indigo-500/40 hover:border-indigo-500 shadow-sm hover:shadow-md transition-all text-left cursor-pointer"
                     >
-                      <div className="w-10 h-10 rounded-xl bg-teal-500/15 border border-teal-500/20 flex items-center justify-center text-teal-700 dark:text-teal-400 shrink-0 group-hover:scale-105 transition-transform">
-                        <svg className="w-5 h-5 text-teal-600 dark:text-teal-400" viewBox="0 0 24 24" fill="currentColor">
+                      <div className="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+                        <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
                           <path d="M12 0C8.21 0 4.831 1.757 2.632 4.501l3.953 6.848A5.454 5.454 0 0 1 12 6.545h10.691A12 12 0 0 0 12 0zM1.931 5.499A11.943 11.943 0 0 0 0 12c0 6.012 4.42 10.991 10.189 11.864l3.953-6.847a5.45 5.45 0 0 1-6.883-2.316L1.931 5.499zm13.722 5.046a5.455 5.455 0 0 1 1.802 5.097L13.5 24c5.185-.726 9.35-4.542 10.155-9.673H13.653l2 3.818zM12 7.636a4.364 4.364 0 1 0 0 8.728 4.364 4.364 0 0 0 0-8.728z"/>
                         </svg>
                       </div>
                       <div>
                         <div className="flex items-center gap-1.5 leading-tight">
-                          <span className="text-sm sm:text-base font-black text-slate-900 dark:text-white group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors">Detailed SEO &amp; AI</span>
-                          <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700">LIVE</span>
+                          <span className="text-sm sm:text-base font-black text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">Detailed SEO &amp; AI</span>
+                          <span className="text-[9px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-600 text-white shadow-xs">LIVE V2</span>
                         </div>
-                        <div className="text-xs text-slate-600 dark:text-slate-400 font-medium mt-0.5">Chrome Web Store &bull; 100% Free</div>
+                        <div className="text-xs text-slate-700 dark:text-slate-300 font-semibold mt-0.5">Chrome Web Store &bull; 100% Free</div>
                       </div>
                     </a>
 
@@ -2716,17 +2716,17 @@ export default function App() {
                     <button
                       type="button"
                       onClick={() => setActiveTab('all-tools')}
-                      className="group flex-1 min-w-[220px] flex items-center gap-3.5 px-4 sm:px-5 py-3 rounded-2xl bg-[#eefcf8] dark:bg-slate-900/80 border border-teal-500/25 hover:border-teal-500/60 shadow-xs hover:shadow-md transition-all text-left cursor-pointer"
+                      className="group flex-1 min-w-[220px] flex items-center gap-3.5 px-4 sm:px-5 py-3 rounded-2xl bg-white/95 dark:bg-slate-900/90 border border-teal-200 dark:border-teal-500/40 hover:border-teal-500 shadow-sm hover:shadow-md transition-all text-left cursor-pointer"
                     >
-                      <div className="w-10 h-10 rounded-xl bg-teal-500/15 border border-teal-500/20 flex items-center justify-center text-teal-700 dark:text-teal-400 shrink-0 group-hover:scale-105 transition-transform">
-                        <Terminal className="w-5 h-5 text-teal-600 dark:text-teal-400" />
+                      <div className="w-10 h-10 rounded-xl bg-teal-600 text-white flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+                        <Terminal className="w-5 h-5" />
                       </div>
                       <div>
                         <div className="flex items-center gap-1.5 leading-tight">
                           <span className="text-sm sm:text-base font-black text-slate-900 dark:text-white group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors">32 In-House Tools</span>
-                          <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-teal-100 text-teal-800 dark:bg-teal-950 dark:text-teal-300 border border-teal-300 dark:border-teal-700">FREE</span>
+                          <span className="text-[9px] font-extrabold px-2 py-0.5 rounded-full bg-amber-300 text-slate-950 border border-amber-400 shadow-xs">FREE</span>
                         </div>
-                        <div className="text-xs text-slate-600 dark:text-slate-400 font-medium mt-0.5">AEO, GEO &amp; Technical Suite</div>
+                        <div className="text-xs text-slate-700 dark:text-slate-300 font-semibold mt-0.5">AEO, GEO &amp; Technical Suite</div>
                       </div>
                     </button>
                   </div>
