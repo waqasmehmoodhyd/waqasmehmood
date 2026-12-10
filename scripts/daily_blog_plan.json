@@ -4,7 +4,8 @@
   "batches": [
     {
       "day": 1,
-      "status": "pending",
+      "status": "published",
+      "publishedAt": "2026-12-10",
       "topics": [
         { "prefix": "How", "focusKeyword": "seo service in hyderabad", "title": "How to Pick the Right SEO Service in Hyderabad for Local Lead Generation", "category": "local-seo", "targetUrl": "/locations/hyderabad" },
         { "prefix": "What", "focusKeyword": "marketing agency near me", "title": "What Does a Full-Service Marketing Agency Near Me Actually Deliver?", "category": "google-ads", "targetUrl": "/services" },
