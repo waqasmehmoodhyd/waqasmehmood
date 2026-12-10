@@ -7,8 +7,43 @@ import {
   Palette, Laptop, Share2, Target, Plus, Eye, Send, Filter, Check, Award,
   Copy, Smartphone, Monitor, Image, ListTree, Link2, MapPin, Hash, BookOpen,
   Trash2, Lock, Unlock, Mail, MessageSquare, DollarSign, User, Briefcase,
-  HelpCircle, ChevronDown, Star, TrendingUp, Key, Sun, Moon, Contrast, Menu, X, Bot, Home
+  HelpCircle, ChevronDown, Star, TrendingUp, Key, Sun, Moon, Contrast, Menu, X, Bot, Home, Wrench
 } from 'lucide-react';
+
+function GoogleChromeIcon({ className = 'w-5 h-5' }) {
+  return (
+    <svg className={className} viewBox="0 0 48 48" aria-hidden="true">
+      <circle cx="24" cy="24" r="22" fill="#FFFFFF" />
+      <path fill="#EA4335" d="M24 2C15.1 2 7.4 7.3 4 14.9l8.7 15.1A11.9 11.9 0 0 1 24 12h20.4C40.7 6 32.9 2 24 2z" />
+      <path fill="#34A853" d="M4 14.9A22 22 0 0 0 21.8 45.9l8.7-15.1A12 12 0 0 1 12.7 30L4 14.9z" />
+      <path fill="#FBBC05" d="M24 12a12 12 0 0 1 10.4 18l-12.6 15.9A22 22 0 0 0 44.4 12H24z" />
+      <circle cx="24" cy="24" r="10.5" fill="#FFFFFF" />
+      <circle cx="24" cy="24" r="8.2" fill="#4285F4" />
+    </svg>
+  );
+}
+
+function GoogleAdsIcon({ className = 'w-5 h-5' }) {
+  return (
+    <svg className={className} viewBox="0 0 48 48" aria-hidden="true">
+      <path fill="#FBBC05" d="M7.6 35.8 20.1 14.1a4.5 4.5 0 0 1 7.8 4.5L15.4 40.3a4.5 4.5 0 0 1-7.8-4.5z" />
+      <path fill="#4285F4" d="M40.4 35.8 27.9 14.1a4.5 4.5 0 0 0-7.8 4.5l12.5 21.7a4.5 4.5 0 0 0 7.8-4.5z" />
+      <circle cx="11.5" cy="38.1" r="4.5" fill="#34A853" />
+    </svg>
+  );
+}
+
+function GoogleSearchIcon({ className = 'w-4 h-4' }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M10.5 3a7.5 7.5 0 0 1 5.303 2.197" stroke="#EA4335" strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M5.197 5.197A7.5 7.5 0 0 1 10.5 3" stroke="#FBBC05" strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M3 10.5a7.5 7.5 0 0 0 2.197 5.303" stroke="#34A853" strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M5.197 15.803A7.5 7.5 0 1 0 15.803 5.197" stroke="#4285F4" strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M16 16l4.5 4.5" stroke="#0D9488" strokeWidth="2.6" strokeLinecap="round" />
+    </svg>
+  );
+}
 import { TOOLS_SEO_DATA } from './data/toolsSeoData.js';
 import { CITIES_DATA } from './data/citiesData.js';
 import AiMathSolver from './components/AiMathSolver.jsx';
@@ -2308,6 +2343,7 @@ export default function App() {
               className="px-3 py-1.5 rounded-xl transition-all flex items-center gap-1.5 bg-teal-50 text-teal-700 border border-teal-200 hover:border-teal-400 hover:text-teal-900"
               title="Official Detailed SEO & AI Chrome Extension by Waqas Mehmood on ext.waqasmehmood.com"
             >
+              <GoogleChromeIcon className="w-4 h-4 shrink-0" />
               <span>Chrome Extension</span>
               <span className="text-[10px] font-bold px-1.5 py-0.2 rounded-full bg-teal-600 text-white font-mono">PRO</span>
             </a>
@@ -2318,7 +2354,7 @@ export default function App() {
               className="px-3 py-1.5 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200 hover:border-teal-400 text-slate-600 hover:text-slate-900 transition-all flex items-center gap-2 cursor-pointer shadow-inner group ml-1"
               title="Quick Search 32 Tools, Services & Locations (Ctrl+K)"
             >
-              <Search className="w-3.5 h-3.5 text-teal-600 group-hover:scale-110 transition-transform" />
+              <GoogleSearchIcon className="w-4 h-4 shrink-0 group-hover:scale-110 transition-transform" />
               <span className="hidden xl:inline text-slate-500 font-normal">Search tools...</span>
               <span className="inline xl:hidden text-slate-500 font-normal">Search</span>
               <kbd className="hidden sm:inline-flex items-center px-1.5 py-0.5 rounded bg-white text-[10px] font-mono text-teal-700 border border-teal-200 shadow-xs">
@@ -2332,10 +2368,10 @@ export default function App() {
             {/* Mobile Search Icon Button */}
             <button
               onClick={() => { setSearchQuery(''); setSearchOpen(true); }}
-              className="md:hidden w-8 h-8 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-center text-teal-600 hover:text-teal-800 hover:border-teal-400 transition-all cursor-pointer"
+              className="md:hidden w-8 h-8 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-center hover:border-teal-400 transition-all cursor-pointer"
               title="Search tools & services"
             >
-              <Search className="w-3.5 h-3.5" />
+              <GoogleSearchIcon className="w-4 h-4" />
             </button>
             {/* Localhost / Dev Email Delivery Tester Quick Button */}
             {(typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')) && (
@@ -2696,16 +2732,14 @@ export default function App() {
                       href="https://ext.waqasmehmood.com/"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group flex-1 min-w-[220px] flex items-center gap-3.5 px-4 sm:px-5 py-3 rounded-2xl bg-white/95 dark:bg-slate-900/90 border border-indigo-200 dark:border-indigo-500/40 hover:border-indigo-500 shadow-sm hover:shadow-md transition-all text-left cursor-pointer"
+                      className="group flex-1 min-w-[220px] flex items-center gap-3.5 px-4 sm:px-5 py-3 rounded-2xl bg-white/95 dark:bg-slate-900/90 border border-slate-200 dark:border-slate-700 hover:border-teal-500 shadow-sm hover:shadow-md transition-all text-left cursor-pointer"
                     >
-                      <div className="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
-                        <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
-                          <path d="M12 0C8.21 0 4.831 1.757 2.632 4.501l3.953 6.848A5.454 5.454 0 0 1 12 6.545h10.691A12 12 0 0 0 12 0zM1.931 5.499A11.943 11.943 0 0 0 0 12c0 6.012 4.42 10.991 10.189 11.864l3.953-6.847a5.45 5.45 0 0 1-6.883-2.316L1.931 5.499zm13.722 5.046a5.455 5.455 0 0 1 1.802 5.097L13.5 24c5.185-.726 9.35-4.542 10.155-9.673H13.653l2 3.818zM12 7.636a4.364 4.364 0 1 0 0 8.728 4.364 4.364 0 0 0 0-8.728z"/>
-                        </svg>
+                      <div className="w-10 h-10 rounded-xl bg-white dark:bg-slate-800 border border-slate-200/90 dark:border-slate-700 flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+                        <GoogleChromeIcon className="w-6 h-6" />
                       </div>
                       <div>
                         <div className="flex items-center gap-1.5 leading-tight">
-                          <span className="text-sm sm:text-base font-black text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">Detailed SEO &amp; AI</span>
+                          <span className="text-sm sm:text-base font-black text-slate-900 dark:text-white group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors">Detailed SEO &amp; AI</span>
                           <span className="text-[9px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-600 text-white shadow-xs">LIVE V2</span>
                         </div>
                         <div className="text-xs text-slate-700 dark:text-slate-300 font-semibold mt-0.5">Chrome Web Store &bull; 100% Free</div>
@@ -2718,8 +2752,8 @@ export default function App() {
                       onClick={() => setActiveTab('all-tools')}
                       className="group flex-1 min-w-[220px] flex items-center gap-3.5 px-4 sm:px-5 py-3 rounded-2xl bg-white/95 dark:bg-slate-900/90 border border-teal-200 dark:border-teal-500/40 hover:border-teal-500 shadow-sm hover:shadow-md transition-all text-left cursor-pointer"
                     >
-                      <div className="w-10 h-10 rounded-xl bg-teal-600 text-white flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
-                        <Terminal className="w-5 h-5" />
+                      <div className="w-10 h-10 rounded-xl bg-teal-50 dark:bg-teal-500/15 border border-teal-200 dark:border-teal-500/30 text-teal-600 dark:text-teal-400 flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+                        <Wrench className="w-5 h-5" />
                       </div>
                       <div>
                         <div className="flex items-center gap-1.5 leading-tight">
@@ -2834,14 +2868,14 @@ export default function App() {
                   {/* Partner Logos Strip */}
                   <div className="p-3 sm:p-4 rounded-2xl bg-white border border-slate-200 flex flex-wrap sm:flex-nowrap items-center justify-around gap-2 sm:gap-4 shadow-xs">
                     <div className="flex items-center gap-2 text-slate-700 font-bold tracking-wider text-xs">
-                      <div className="w-5 h-5 rounded-full bg-teal-600 flex items-center justify-center text-white font-black text-[9px]">S</div>
+                      <div className="w-5 h-5 rounded-full bg-[#FF642D] flex items-center justify-center text-white font-black text-[9px] shadow-xs">S</div>
                       <span>SEMRUSH</span>
                     </div>
-                    <div className="text-slate-700 font-extrabold tracking-tight text-sm">
-                      <span className="text-teal-600">a</span>hrefs
+                    <div className="text-slate-800 font-extrabold tracking-tight text-sm">
+                      <span className="text-[#FF8800]">a</span>hrefs
                     </div>
                     <div className="flex items-center gap-1.5 text-slate-700 font-semibold text-xs">
-                      <Search className="w-3.5 h-3.5 text-teal-600" />
+                      <GoogleSearchIcon className="w-4 h-4" />
                       <span>Google <span className="text-slate-500 font-normal">Console</span></span>
                     </div>
                   </div>
@@ -3023,10 +3057,10 @@ export default function App() {
                 </div>
 
                 {/* 3. Google Ads */}
-                <div className="p-7 rounded-3xl bg-slate-900/70 border border-slate-800 hover:border-indigo-500/40 transition-all flex flex-col justify-between space-y-5">
+                <div className="p-7 rounded-3xl bg-slate-900/70 border border-slate-800 hover:border-teal-500/40 transition-all flex flex-col justify-between space-y-5">
                   <div className="space-y-3">
-                    <div className="w-11 h-11 rounded-2xl bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-indigo-400">
-                      <Target className="w-5 h-5" />
+                    <div className="w-11 h-11 rounded-2xl bg-slate-950/90 border border-slate-700/80 flex items-center justify-center">
+                      <GoogleAdsIcon className="w-6 h-6" />
                     </div>
                     <h3 className="text-lg font-bold text-white">Google Ads (High-ROAS PPC)</h3>
                     <p className="text-xs text-slate-400 leading-relaxed">
@@ -7410,7 +7444,7 @@ export default function App() {
           >
             {/* Search Input Bar */}
             <div className="p-4 sm:p-5 border-b border-slate-800 flex items-center gap-3 bg-slate-950/80">
-              <Search className="w-5 h-5 text-cyan-400 shrink-0" />
+              <GoogleSearchIcon className="w-5 h-5 shrink-0" />
               <input 
                 type="text"
                 value={searchQuery}

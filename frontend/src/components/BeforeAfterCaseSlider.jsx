@@ -3,7 +3,7 @@ import {
   ChevronLeft, ChevronRight, ArrowRight, Plus, Pencil, Trash2, X, Upload, TrendingUp
 } from 'lucide-react';
 
-const STORAGE_KEY = 'wm_before_after_slides_v2';
+const STORAGE_KEY = 'wm_before_after_slides_v3';
 
 const DEFAULT_SLIDES = [
   {
@@ -23,6 +23,25 @@ const DEFAULT_SLIDES = [
       { label: 'Clicks/mo', before: '140', after: '518' },
       { label: 'Page 1 KWs', before: '46', after: '198+' },
       { label: 'Impressions', before: '2.26K', after: '74.3K' }
+    ]
+  },
+  {
+    id: 'google-ads-lead-gen-35d',
+    tag: 'Case 02 • Verified Google Ads',
+    shortTitle: 'Google Ads Lead Gen',
+    title: 'Google Ads Lead Generation — 40 Conversions in 35 Days',
+    growth: '$29.47 CPA',
+    category: 'googleads',
+    beforeDate: 'Pre-Optimization',
+    afterDate: '35-Day Campaign ($1.18K Spend)',
+    beforeImage: '',
+    afterImage: '/portfolio/Google-Ads-Lead-Generation-35d.jpg',
+    beforeNote: 'Problem: Unfiltered broad match clicks wasting ad budget with low lead volume.',
+    afterNote: 'Result: 40.00 conversions (10.00 Lead Form submissions) at $29.47 Cost/Conv.',
+    metrics: [
+      { label: 'Conversions', before: '0', after: '40.00' },
+      { label: 'Lead Forms', before: '0', after: '10.00' },
+      { label: 'Cost / Conv.', before: '—', after: '$29.47' }
     ]
   }
 ];
