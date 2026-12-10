@@ -37,7 +37,7 @@ export default function PrivacyView({ goToTab }) {
           </div>
           <h2 className="text-base font-bold text-white">Zero Tool Telemetry</h2>
           <p className="text-xs text-slate-400 leading-relaxed">
-            Our 32 in-house SEO tools, crawlers, and AI solvers parse pages live in memory. We never sell, log, or leak your target URLs or audit reports to third parties.
+            Our 35 in-house SEO tools, crawlers, and AI solvers parse pages live in memory. We never sell, log, or leak your target URLs or audit reports to third parties.
           </p>
         </div>
 
@@ -86,7 +86,7 @@ export default function PrivacyView({ goToTab }) {
             100% Zero-Telemetry Diagnostic Guarantee
           </h2>
           <p>
-            Unlike many commercial SaaS tools that capture and sell audited URLs, our 32 native SEO tools (including Website SEO Checker, Keyword Density Analyzer, Schema Validator, Broken Link Checkers, and Free AI Website Crawler) operate with strict privacy standards:
+            Unlike many commercial SaaS tools that capture and sell audited URLs, our 35 native SEO tools (including Website SEO Checker, Keyword Density Analyzer, Schema Validator, Broken Link Checkers, and Free AI Website Crawler) operate with strict privacy standards:
           </p>
           <ul className="list-disc list-inside space-y-1.5 text-slate-400 pl-2">
             <li><strong>Live Memory Execution:</strong> Diagnosed pages and crawl results are processed ephemerally in real-time.</li>
@@ -236,7 +236,7 @@ export default function PrivacyView({ goToTab }) {
             onClick={() => goToTab('all-tools')}
             className="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-xs font-semibold text-slate-300 hover:text-white transition-all cursor-pointer"
           >
-            Explore 32 Free SEO Tools
+            Explore 35 Free SEO Tools
           </button>
           <button
             onClick={() => goToTab('contact')}

@@ -744,11 +744,11 @@ export default function App() {
     }
   };
 
-  // Comprehensive Searchable Index across all 32 Tools, 5 Services, Cities & Key Pages
+  // Comprehensive Searchable Index across all 35 Tools, 5 Services, Cities & Key Pages
   const searchableItems = useMemo(() => {
     const list = [];
 
-    // 1. All 32 In-House Tools
+    // 1. All 35 In-House Tools
     allToolsList.forEach(tool => {
       list.push({
         id: `tool-${tool.slug}`,
@@ -1059,8 +1059,8 @@ export default function App() {
     } else if (cleanPath === '/all-tools' || cleanPath === '/tools' || cleanPath === '/digitaltools') {
       setActiveTab('all-tools');
       updateSeoMetadata(
-        '32 Free SEO Tools & Digital Analyzers | Waqas Mehmood',
-        'Run 32 free in-house SEO tools covering One Page SEO, Off Page SEO, Technical SEO, Local SEO, and AI Tools. Zero third-party API dependencies.',
+        '35 Free SEO Tools & Digital Analyzers | Waqas Mehmood',
+        'Run 35 free in-house SEO tools covering One Page SEO, Off Page SEO, Technical SEO, Local SEO, and AI Tools. Zero third-party API dependencies.',
         '/all-tools'
       );
     } else if (cleanPath === '/on-page-seo') {
@@ -2018,7 +2018,7 @@ export default function App() {
         extra: {
           title: 'Best SEO Expert & SEO Specialist in 2026 | Waqas Mehmood',
           title_pixels: 515,
-          meta: "Hire Waqas Mehmood, Pakistan's top SEO expert & specialist providing proven enterprise SEO services, technical audits, and 32 free tools. Get a free proposal today!",
+          meta: "Hire Waqas Mehmood, Pakistan's top SEO expert & specialist providing proven enterprise SEO services, technical audits, and 35 free tools. Get a free proposal today!",
           h1_count: 1,
           schema_count: 1,
           ai_citability_score: '94%',
@@ -2352,7 +2352,7 @@ export default function App() {
             <button 
               onClick={() => { setSearchQuery(''); setSearchOpen(true); }}
               className="px-3 py-1.5 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200 hover:border-teal-400 text-slate-600 hover:text-slate-900 transition-all flex items-center gap-2 cursor-pointer shadow-inner group ml-1"
-              title="Quick Search 32 Tools, Services & Locations (Ctrl+K)"
+              title="Quick Search 35 Tools, Services & Locations (Ctrl+K)"
             >
               <GoogleSearchIcon className="w-4 h-4 shrink-0 group-hover:scale-110 transition-transform" />
               <span className="hidden xl:inline text-slate-500 font-normal">Search tools...</span>
@@ -2746,7 +2746,7 @@ export default function App() {
                       </div>
                     </a>
 
-                    {/* Card 2: 32 In-House Tools Suite */}
+                    {/* Card 2: 35 In-House Tools Suite */}
                     <button
                       type="button"
                       onClick={() => setActiveTab('all-tools')}
@@ -2757,7 +2757,7 @@ export default function App() {
                       </div>
                       <div>
                         <div className="flex items-center gap-1.5 leading-tight">
-                          <span className="text-sm sm:text-base font-black text-slate-900 dark:text-white group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors">32 In-House Tools</span>
+                          <span className="text-sm sm:text-base font-black text-slate-900 dark:text-white group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors">35 In-House Tools</span>
                           <span className="text-[9px] font-extrabold px-2 py-0.5 rounded-full bg-amber-300 text-slate-950 border border-amber-400 shadow-xs">FREE</span>
                         </div>
                         <div className="text-xs text-slate-700 dark:text-slate-300 font-semibold mt-0.5">AEO, GEO &amp; Technical Suite</div>
@@ -2951,7 +2951,7 @@ export default function App() {
                   <div className="text-[11px] text-slate-600 mt-0.5">Website SEO Audits</div>
                 </div>
                 <div className="p-4 rounded-2xl bg-[#eefcf8] border border-teal-500/20 text-center shadow-xs">
-                  <div className="text-2xl font-black text-teal-800">32</div>
+                  <div className="text-2xl font-black text-teal-800">35</div>
                   <div className="text-[11px] text-slate-600 mt-0.5">Native SEO & AI Tools</div>
                 </div>
                 <div className="p-4 rounded-2xl bg-[#eefcf8] border border-teal-500/20 text-center shadow-xs">
@@ -3014,7 +3014,7 @@ export default function App() {
                       onClick={() => goToTab('all-tools')}
                       className="text-xs font-bold text-cyan-400 hover:text-cyan-300 flex items-center gap-1 cursor-pointer"
                     >
-                      <span>Test with 32 Tools</span>
+                      <span>Test with 35 Tools</span>
                       <ChevronRight className="w-3.5 h-3.5" />
                     </button>
                     <button 
@@ -3620,7 +3620,7 @@ export default function App() {
                 <span className="text-xs font-mono font-bold uppercase tracking-wider text-cyan-400 block">Direct Answer • AEO & Search Intent</span>
                 <h2 id="seo-services" className="text-2xl sm:text-3xl font-extrabold text-white scroll-mt-20">What SEO Services Does Waqas Mehmood Provide?</h2>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                  Waqas Mehmood provides end-to-end SEO services covering comprehensive technical SEO audits, Core Web Vitals optimization, on-page topical keyword siloing, high-intent Local SEO Google Maps 3-Pack rankings, and dedicated monthly SEO management. Every retainer is paired with 32 free proprietary in-house diagnostic tools built natively for deep DOM analysis.
+                  Waqas Mehmood provides end-to-end SEO services covering comprehensive technical SEO audits, Core Web Vitals optimization, on-page topical keyword siloing, high-intent Local SEO Google Maps 3-Pack rankings, and dedicated monthly SEO management. Every retainer is paired with 35 free proprietary in-house diagnostic tools built natively for deep DOM analysis.
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-2 text-xs">
                   <Link to="/technical-seo" onClick={() => goToTab('all-tools', '/technical-seo')} className="p-4 rounded-xl bg-slate-950 border border-slate-800 hover:border-cyan-500/50 text-slate-200 hover:text-white transition-all block">
@@ -3748,7 +3748,7 @@ export default function App() {
                 {[
                   {
                     q: 'What SEO services does Waqas Mehmood provide?',
-                    a: 'Waqas Mehmood provides end-to-end SEO services including comprehensive technical SEO audits, Core Web Vitals remediation, on-page topical siloing, Local SEO Google Maps 3-Pack rankings, and 32 proprietary in-house diagnostic tools.'
+                    a: 'Waqas Mehmood provides end-to-end SEO services including comprehensive technical SEO audits, Core Web Vitals remediation, on-page topical siloing, Local SEO Google Maps 3-Pack rankings, and 35 proprietary in-house diagnostic tools.'
                   },
                   {
                     q: 'What is a technical SEO audit and how often should it be conducted?',
@@ -3759,8 +3759,8 @@ export default function App() {
                     a: 'Technical SEO fixes and indexation corrections typically show initial diagnostic improvements within 2 to 4 weeks. However, ranking for competitive commercial keywords and compounding organic revenue typically matures over 3 to 6 months as domain authority and content topical siloing solidify.'
                   },
                   {
-                    q: 'What makes your 32 in-house SEO tools different from other online checkers?',
-                    a: 'Our 32 tools are written natively in PHP Laravel and perform live DOM parsing directly against the target website. Unlike third-party SaaS wrappers that enforce strict daily rate limits or require expensive API keys, our suite is 100% free, transparent, and built from scratch by Waqas Mehmood.'
+                    q: 'What makes your 35 in-house SEO tools different from other online checkers?',
+                    a: 'Our 35 tools are written natively in PHP Laravel and perform live DOM parsing directly against the target website. Unlike third-party SaaS wrappers that enforce strict daily rate limits or require expensive API keys, our suite is 100% free, transparent, and built from scratch by Waqas Mehmood.'
                   },
                   {
                     q: 'Can you manage both Google Ads and Organic SEO simultaneously?',
@@ -4006,7 +4006,7 @@ export default function App() {
                   onClick={() => goToTab('all-tools')}
                   className="py-3 px-6 rounded-xl bg-slate-950 hover:bg-slate-800 text-emerald-400 border border-emerald-500/30 font-bold text-xs transition-all flex items-center justify-center gap-2 cursor-pointer"
                 >
-                  <span>Test with 32 Free Tools</span>
+                  <span>Test with 35 Free Tools</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </button>
               </div>
@@ -4435,7 +4435,7 @@ export default function App() {
             {[
               { num: '$8K+', label: 'Client Ad Spend Scaled', sub: 'Google Ads & Meta' },
               { num: '20+', label: 'Website SEO Audits', sub: 'Technical & On-Page' },
-              { num: '32', label: 'In-House SEO & AI Tools', sub: 'Zero API Dependency' },
+              { num: '35', label: 'In-House SEO & AI Tools', sub: 'Zero API Dependency' },
               { num: '14+', label: 'Cities Ranked #1', sub: 'Google Local 3-Pack' },
               { num: '99.4%', label: 'Client Satisfaction', sub: 'Long-Term Retention' },
             ].map((st, i) => (
@@ -4462,7 +4462,7 @@ export default function App() {
                 },
                 {
                   title: '2. Zero-API Independence',
-                  desc: 'I write internal algorithms and scrapers (like my 32 in-house tools) that extract real DOM signals directly, saving thousands in recurring third-party API fees.'
+                  desc: 'I write internal algorithms and scrapers (like my 35 in-house tools) that extract real DOM signals directly, saving thousands in recurring third-party API fees.'
                 },
                 {
                   title: '3. Speed is Pure Conversion',
@@ -4534,7 +4534,7 @@ export default function App() {
                   period: '2024 – 2026',
                   badge: 'Autonomous Systems & In-House Suite',
                   title: 'Zero-API Tooling & Global Growth Advisory',
-                  desc: 'Engineered 32 proprietary in-house SEO tools with zero third-party API dependencies. Consulted with enterprise and fast-growing brands across the United States, United Kingdom, United Arab Emirates, and Pakistan.'
+                  desc: 'Engineered 35 proprietary in-house SEO tools with zero third-party API dependencies. Consulted with enterprise and fast-growing brands across the United States, United Kingdom, United Arab Emirates, and Pakistan.'
                 }
               ].map((milestone, idx) => (
                 <div key={idx} className="p-6 rounded-2xl bg-slate-900/70 border border-slate-800 space-y-3 relative hover:border-cyan-500/40 transition-all">
@@ -4635,8 +4635,8 @@ export default function App() {
                   a: "Yes. Waqas has partnered with businesses and growth-focused founders across the United States, United Kingdom, Canada, United Arab Emirates, Saudi Arabia, and Pakistan. He adapts to international time zones, provides transparent Slack/WhatsApp communication, and bills through secure international payment methods."
                 },
                 {
-                  q: "What is the philosophy behind waqasmehmood.com's 32 in-house SEO tools?",
-                  a: "Most commercial SEO tools charge hundreds of dollars per month while acting as simple rate-limited wrappers around external databases. Waqas engineered all 32 tools natively in PHP Laravel and modern React to run real-time DOM parsing directly against any target URL with zero API dependencies. They are 100% free and open for public use to demonstrate technical competency and give back to the webmaster community."
+                  q: "What is the philosophy behind waqasmehmood.com's 35 in-house SEO tools?",
+                  a: "Most commercial SEO tools charge hundreds of dollars per month while acting as simple rate-limited wrappers around external databases. Waqas engineered all 35 tools natively in PHP Laravel and modern React to run real-time DOM parsing directly against any target URL with zero API dependencies. They are 100% free and open for public use to demonstrate technical competency and give back to the webmaster community."
                 },
                 {
                   q: "What types of engagements does Waqas Mehmood accept?",
@@ -6875,7 +6875,7 @@ export default function App() {
                 onClick={() => goToTab('all-tools')}
                 className="px-6 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-semibold text-sm border border-slate-700 transition-all cursor-pointer"
               >
-                Explore 32 Free SEO Tools
+                Explore 35 Free SEO Tools
               </button>
             </div>
           </div>
@@ -7449,7 +7449,7 @@ export default function App() {
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search 32 tools, services, locations... (e.g. crawler, speed, hyderabad)"
+                placeholder="Search 35 tools, services, locations... (e.g. crawler, speed, hyderabad)"
                 className="w-full bg-transparent text-white placeholder-slate-500 text-sm sm:text-base focus:outline-none"
                 autoFocus
               />

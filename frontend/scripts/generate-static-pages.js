@@ -69,7 +69,7 @@ const renderFooter = () => `
           <span class="block text-[10px] text-teal-700 font-mono tracking-wider uppercase font-bold">Best SEO Expert & Senior Specialist</span>
         </div>
       </div>
-      <p class="leading-relaxed mb-3 text-slate-600">Senior SEO Specialist, Growth Engineer & Full-Stack Developer providing high-impact SEO management, technical audits, and 32 free in-house digital marketing tools.</p>
+      <p class="leading-relaxed mb-3 text-slate-600">Senior SEO Specialist, Growth Engineer & Full-Stack Developer providing high-impact SEO management, technical audits, and 35 free in-house digital marketing tools.</p>
       
       <div class="mb-3 text-xs text-slate-600 space-y-1">
         <div><strong>Location:</strong> Flat 53 3rd Floor, unit 10 5th Street, Bismillah City Latifabad, Hyderabad, Sindh 71000</div>
@@ -335,7 +335,7 @@ const homeHtml = `
           </div>
         </a>
 
-        <!-- Card 2: 32 In-House Tools Suite -->
+        <!-- Card 2: 35 In-House Tools Suite -->
         <a href="/all-tools" class="group flex items-center gap-3.5 px-4 sm:px-5 py-3 rounded-2xl bg-white border border-teal-500/25 hover:border-teal-500/60 shadow-sm hover:shadow-md transition-all text-left">
           <div class="w-10 h-10 rounded-xl bg-teal-50 border border-teal-200 flex items-center justify-center text-teal-700 shrink-0 group-hover:scale-105 transition-transform">
             <svg class="w-5 h-5 text-teal-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -344,7 +344,7 @@ const homeHtml = `
           </div>
           <div>
             <div class="flex items-center gap-1.5 leading-tight">
-              <span class="text-base sm:text-lg font-black text-slate-900 group-hover:text-teal-700 transition-colors">32 In-House Tools</span>
+              <span class="text-base sm:text-lg font-black text-slate-900 group-hover:text-teal-700 transition-colors">35 In-House Tools</span>
               <span class="text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-teal-100 text-teal-800 border border-teal-300">FREE</span>
             </div>
             <div class="text-xs text-slate-500 font-medium mt-0.5">AEO, GEO &amp; Technical Suite</div>
@@ -480,7 +480,7 @@ const homeHtml = `
     <div class="text-xs text-slate-600 font-medium">Digital Marketing & SEO Engineering</div>
   </div>
   <div class="p-6 rounded-2xl bg-white border border-teal-500/20 shadow-sm">
-    <div class="text-3xl font-black text-teal-700 mb-1">32 In-House</div>
+    <div class="text-3xl font-black text-teal-700 mb-1">35 In-House</div>
     <div class="text-xs text-slate-600 font-medium">Native Free On-Page & Technical SEO Tools</div>
   </div>
   <div class="p-6 rounded-2xl bg-white border border-teal-500/20 shadow-sm">
@@ -499,7 +499,7 @@ const homeHtml = `
     <span class="text-xs font-mono font-bold uppercase tracking-wider text-amber-400 mb-2 block">Direct Answer • AEO & Search Intent</span>
     <h2 id="seo-services" class="text-2xl md:text-3xl font-bold text-white mb-4 scroll-mt-20">What SEO Services Does Waqas Mehmood Provide?</h2>
     <p class="text-slate-300 text-sm md:text-base leading-relaxed mb-6">
-      Waqas Mehmood provides end-to-end SEO services covering comprehensive technical SEO audits, Core Web Vitals optimization, on-page topical keyword siloing, high-intent Local SEO Google Maps 3-Pack rankings, and dedicated monthly SEO management. Every retainer is paired with 32 free proprietary in-house diagnostic tools built natively for deep DOM analysis.
+      Waqas Mehmood provides end-to-end SEO services covering comprehensive technical SEO audits, Core Web Vitals optimization, on-page topical keyword siloing, high-intent Local SEO Google Maps 3-Pack rankings, and dedicated monthly SEO management. Every retainer is paired with 35 free proprietary in-house diagnostic tools built natively for deep DOM analysis.
     </p>
     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 text-xs">
       <a href="/technical-seo" class="p-4 rounded-xl bg-slate-950 border border-slate-800 hover:border-amber-500/50 text-slate-200 hover:text-white transition-all block">
@@ -641,7 +641,7 @@ const homeHtml = `
   <div class="space-y-4">
     <div class="p-6 rounded-2xl bg-slate-900/40 border border-slate-800">
       <h3 id="faq-services-provided" class="font-bold text-white text-base mb-2">What SEO services does Waqas Mehmood provide?</h3>
-      <p class="text-slate-300 text-sm leading-relaxed">Waqas Mehmood provides end-to-end SEO services including comprehensive technical SEO audits, Core Web Vitals remediation, on-page topical siloing, Local SEO Google Maps 3-Pack rankings, and 32 proprietary in-house diagnostic tools.</p>
+      <p class="text-slate-300 text-sm leading-relaxed">Waqas Mehmood provides end-to-end SEO services including comprehensive technical SEO audits, Core Web Vitals remediation, on-page topical siloing, Local SEO Google Maps 3-Pack rankings, and 35 proprietary in-house diagnostic tools.</p>
     </div>
     <div class="p-6 rounded-2xl bg-slate-900/40 border border-slate-800">
       <h3 id="faq-technical-audit-frequency" class="font-bold text-white text-base mb-2">What is a technical SEO audit and how often should it be conducted?</h3>
@@ -652,8 +652,8 @@ const homeHtml = `
       <p class="text-slate-300 text-sm leading-relaxed">Technical SEO fixes and indexation corrections show diagnostic improvements within 2 to 4 weeks. High-intent commercial rankings typically mature within 3 to 6 months as topical authority builds.</p>
     </div>
     <div class="p-6 rounded-2xl bg-slate-900/40 border border-slate-800">
-      <h3 id="faq-proprietary-tools" class="font-bold text-white text-base mb-2">What makes your 32 in-house SEO tools different from SaaS tools?</h3>
-      <p class="text-slate-300 text-sm leading-relaxed">Our 32 tools are custom written natively in PHP Laravel without third-party API dependencies or paywalls. They perform direct live DOM parsing, providing transparent and instant SEO insights without sign-up friction.</p>
+      <h3 id="faq-proprietary-tools" class="font-bold text-white text-base mb-2">What makes your 35 in-house SEO tools different from SaaS tools?</h3>
+      <p class="text-slate-300 text-sm leading-relaxed">Our 35 tools are custom written natively in PHP Laravel without third-party API dependencies or paywalls. They perform direct live DOM parsing, providing transparent and instant SEO insights without sign-up friction.</p>
     </div>
     <div class="p-6 rounded-2xl bg-slate-900/40 border border-slate-800">
       <h3 id="faq-combining-ads-seo" class="font-bold text-white text-base mb-2">Can you manage both Google Ads and Organic SEO simultaneously?</h3>
@@ -876,7 +876,7 @@ const aboutHtml = `
     <ul class="list-disc pl-5 space-y-2">
       <li><strong>Architectural Technical SEO:</strong> Solving JavaScript rendering bloat, canonical loops, 404 dead ends, and HTTP 410 permanent spam de-indexing.</li>
       <li><strong>Programmatic & Local SEO:</strong> Dominating Google Map Pack 3-Pack and geo-targeted keywords across Hyderabad, Karachi, Lahore, and Islamabad.</li>
-      <li><strong>Full-Stack Tool Development:</strong> Built the 32-tool native suite on waqasmehmood.com with zero third-party API dependencies.</li>
+      <li><strong>Full-Stack Tool Development:</strong> Built the 35-tool native suite on waqasmehmood.com with zero third-party API dependencies.</li>
     </ul>
     <div class="mt-8 pt-6 border-t border-slate-800">
       <a href="/contact" class="px-6 py-3 rounded-xl font-bold bg-cyan-500 hover:bg-cyan-400 text-slate-950 inline-block transition-all">Work with Waqas</a>
@@ -1085,14 +1085,14 @@ const privacyHtml = `
       Privacy Policy & Data Protection Architecture
     </h1>
     <p class="text-base text-slate-300 max-w-3xl leading-relaxed">
-      Transparent details on how Waqas Mehmood protects user data. 100% zero-telemetry guarantee for 32 native SEO diagnostic tools, GDPR & CCPA rights compliance, and safe client communication practices.
+      Transparent details on how Waqas Mehmood protects user data. 100% zero-telemetry guarantee for 35 native SEO diagnostic tools, GDPR & CCPA rights compliance, and safe client communication practices.
     </p>
   </section>
 
   <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
     <div class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800">
       <h2 class="text-base font-bold text-white mb-2">Zero Tool Telemetry</h2>
-      <p class="text-xs text-slate-400 leading-relaxed">All 32 in-house SEO tools, crawlers, and AI analyzers execute live in memory without recording, logging, or reselling your target domain data.</p>
+      <p class="text-xs text-slate-400 leading-relaxed">All 35 in-house SEO tools, crawlers, and AI analyzers execute live in memory without recording, logging, or reselling your target domain data.</p>
     </div>
     <div class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800">
       <h2 class="text-base font-bold text-white mb-2">No Tracking Cookies</h2>
@@ -1159,10 +1159,10 @@ const allToolsHtml = `
 </nav>
 <section class="mb-16">
   <h1 class="text-3xl md:text-5xl font-black text-white tracking-tight mb-6">
-    32 Free SEO Tools & Digital Analyzers
+    35 Free SEO Tools & Digital Analyzers
   </h1>
   <p class="text-base md:text-lg text-slate-300 max-w-3xl mb-8 leading-relaxed">
-    Explore 32 native, high-performance SEO and digital marketing tools developed by Waqas Mehmood. Free forever, zero third-party API dependencies, with instant live DOM parsing.
+    Explore 35 native, high-performance SEO and digital marketing tools developed by Waqas Mehmood. Free forever, zero third-party API dependencies, with instant live DOM parsing.
   </p>
   <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
     <a href="/on-page-seo" class="p-6 rounded-2xl bg-slate-900/70 border border-slate-800 hover:border-cyan-500/50 transition-all">
@@ -1187,8 +1187,8 @@ const allToolsHtml = `
 
 writeRouteFile('/all-tools', generatePageHtml({
   path: '/all-tools',
-  title: '32 Free SEO Tools & Digital Analyzers | Waqas Mehmood',
-  description: 'Run 32 free in-house SEO tools covering On Page SEO, Off Page SEO, Technical SEO, Local SEO, and AI Tools. 100% free with zero third-party dependencies!',
+  title: '35 Free SEO Tools & Digital Analyzers | Waqas Mehmood',
+  description: 'Run 35 free in-house SEO tools covering On Page SEO, Off Page SEO, Technical SEO, Local SEO, and AI Tools. 100% free with zero third-party dependencies!',
   contentHtml: allToolsHtml
 }));
 generatedRoutes.push('/all-tools');
@@ -1314,7 +1314,7 @@ for (const p of PILLARS_CONFIG) {
 }
 
 // =========================================================================
-// 11. ALL 32 TOOLS (/tools/:slug)
+// 11. ALL 35 TOOLS (/tools/:slug)
 // =========================================================================
 for (const [slug, data] of Object.entries(TOOLS_SEO_DATA)) {
   const toolRoute = `/tools/${slug}`;
@@ -1439,7 +1439,7 @@ for (const [slug, data] of Object.entries(TOOLS_SEO_DATA)) {
     <section class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800 mb-8 space-y-4">
       <div class="flex items-center justify-between">
         <h3 class="text-base font-bold text-white">Related In-House SEO Tools</h3>
-        <a href="/all-tools" class="text-xs text-cyan-400 hover:underline">Explore All 32 Tools &rarr;</a>
+        <a href="/all-tools" class="text-xs text-cyan-400 hover:underline">Explore All 35 Tools &rarr;</a>
       </div>
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
         ${data.relatedSlugs.map(rSlug => `
