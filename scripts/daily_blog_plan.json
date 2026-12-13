@@ -88,7 +88,7 @@
     },
     {
       "day": 3,
-      "status": "pending",
+      "status": "published",
       "topics": [
         {
           "prefix": "How",
@@ -125,7 +125,8 @@
           "category": "google-ads",
           "targetUrl": "/google-ads-management"
         }
-      ]
+      ],
+      "publishedAt": "2026-12-13"
     },
     {
       "day": 4,
