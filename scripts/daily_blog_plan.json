@@ -130,7 +130,7 @@
     },
     {
       "day": 4,
-      "status": "pending",
+      "status": "published",
       "topics": [
         {
           "prefix": "How",
@@ -167,7 +167,8 @@
           "category": "ai-search",
           "targetUrl": "https://ext.waqasmehmood.com/"
         }
-      ]
+      ],
+      "publishedAt": "2026-12-14"
     }
   ]
 }

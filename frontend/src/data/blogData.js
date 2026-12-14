@@ -27,6 +27,551 @@ export const BLOG_CATEGORIES = [
 
 export const BLOG_POSTS = [
   {
+    "slug": "how-to-check-ai-bot-permissions-open-seo-analyzer",
+    "focusKeyword": "open seo analyzer",
+    "title": "How to Check AI Bot Permissions & SERP Pixels with Open SEO Analyzer",
+    "seoTitle": "How to Check AI Bot Permissions with Open SEO Analyzer",
+    "seoDesc": "Use our free open seo analyzer to inspect GPTBot, PerplexityBot, and Google-Extended permissions plus pixel-accurate Google SERP snippets in seconds.",
+    "category": "ai-search",
+    "categoryLabel": "AI Search & GEO",
+    "readTime": "7 min read",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "coverImage": "/blog-thumbs/how-to-check-ai-bot-permissions-open-seo-analyzer.svg",
+    "excerpt": "Many websites accidentally block ChatGPT Search and Perplexity crawlers inside robots.txt or firewall rules. Learn how to run an open seo analyzer check to verify AI bot access and SERP pixel widths at once.",
+    "featured": false,
+    "toolCta": {
+      "toolSlug": "open-seo",
+      "toolTitle": "Open SEO AI & Bot Analyzer",
+      "buttonText": "Run Open SEO Analyzer Free"
+    },
+    "serviceCta": {
+      "serviceName": "AI Search Visibility & Technical Robots Audit",
+      "buttonText": "Fix AI Crawler Access Now"
+    },
+    "relatedResources": [
+      {
+        "type": "Native In-House Tool",
+        "title": "Open SEO AI & Bot Analyzer",
+        "url": "/tools/open-seo",
+        "desc": "Inspect On-Page SERP pixels and AI bot permissions in 1 click."
+      },
+      {
+        "type": "Native In-House Tool",
+        "title": "Robots.txt Tester",
+        "url": "/tools/robots-txt-tester",
+        "desc": "Review robots.txt rules for search and AI crawlers."
+      },
+      {
+        "type": "Chrome Extension",
+        "title": "SEO & AI Overview Auditor V2.0",
+        "url": "https://ext.waqasmehmood.com/",
+        "desc": "Free browser extension for Executive Overview, On-Page & Technical SEO."
+      }
+    ],
+    "sections": [
+      {
+        "id": "how-open-seo-analyzer-works",
+        "title": "How Does Open SEO Analyzer Audit AI Bot Permissions & SERP Pixels?",
+        "directAnswer": "Open SEO Analyzer fetches your live webpage and robots.txt directives simultaneously to report whether major AI crawlers (GPTBot, PerplexityBot, Google-Extended, ClaudeBot) are allowed while measuring exact desktop and mobile title/meta pixel widths.",
+        "content": "If your firewall or `robots.txt` blocks AI crawlers, your brand disappears from conversational answers even when your classic Google rankings look healthy. Running our free [open seo analyzer](/tools/open-seo) shows every bot status in one view.\n\nCross-check your crawler rules against [OpenAI GPTBot Documentation](https://platform.openai.com/docs/bots) and [Google Robots.txt Guidelines](https://developers.google.com/search/docs/crawling-indexing/robots/intro) before editing directives.",
+        "callout": {
+          "type": "important",
+          "title": "Never Block /assets/ JS or CSS",
+          "text": "Blocking CSS/JS folders in robots.txt prevents Googlebot and AI renderers from reading modern React and Tailwind layouts properly."
+        }
+      },
+      {
+        "id": "what-bots-to-allow-or-review",
+        "title": "What AI & Search Crawlers Should You Check in 2026?",
+        "directAnswer": "Check Googlebot, Google-Extended, OAI-SearchBot, GPTBot, and PerplexityBot so your commercial pages and guides remain eligible for both search snippets and AI citations.",
+        "content": "Verify these bots inside Open SEO Analyzer:",
+        "table": {
+          "headers": [
+            "Bot User-Agent",
+            "Platform",
+            "Recommended Status"
+          ],
+          "rows": [
+            [
+              "Googlebot / Google-Extended",
+              "Google Search & AI Overviews",
+              "Allowed on public pages"
+            ],
+            [
+              "OAI-SearchBot / GPTBot",
+              "ChatGPT Search & Citations",
+              "Allowed on blogs & services"
+            ],
+            [
+              "PerplexityBot",
+              "Perplexity Answer Engine",
+              "Allowed for citation traffic"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "where-to-verify-after-fixes",
+        "title": "Where Can You Re-Test After Updating Robots.txt?",
+        "directAnswer": "Re-test immediately with Open SEO Analyzer and our Robots.txt Tester, then inspect live SERP rendering in the SEO & AI Overview Auditor V2.0 extension.",
+        "content": "Run [Open SEO Analyzer](/tools/open-seo) or [Contact Waqas Mehmood](/contact) for a complete AI search technical setup."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is Open SEO Analyzer free to run on unlimited URLs?",
+        "a": "Yes, it is 100% free at waqasmehmood.com/tools/open-seo with no login required."
+      },
+      {
+        "q": "Does allowing AI bots hurt my Google rankings?",
+        "a": "No—allowing search-citation bots like OAI-SearchBot and PerplexityBot expands referral traffic without hurting Google Search."
+      },
+      {
+        "q": "What is the ideal title pixel width in SERP checks?",
+        "a": "Keep titles under ~580px (roughly 50–60 characters) so Google does not truncate key keywords."
+      }
+    ]
+  },
+  {
+    "slug": "what-is-best-way-to-audit-missing-image-alt-tags",
+    "focusKeyword": "image alt text checker",
+    "title": "What Is the Best Way to Audit Missing Image ALT Tags for SEO & Accessibility?",
+    "seoTitle": "What Is the Best Way to Audit Image ALT Tags? (Free Checker)",
+    "seoDesc": "Use a free image alt text checker to find missing or empty ALT attributes, improve WCAG accessibility, and rank higher in Google Image Search.",
+    "category": "technical-seo",
+    "categoryLabel": "Technical SEO",
+    "readTime": "6 min read",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "coverImage": "/blog-thumbs/what-is-best-way-to-audit-missing-image-alt-tags.svg",
+    "excerpt": "Missing image ALT attributes hurt screen-reader accessibility and leave Google Image Search traffic on the table. Learn how to scan any page with a free image alt text checker and write clean, descriptive ALT tags.",
+    "featured": false,
+    "toolCta": {
+      "toolSlug": "image-alt-checker",
+      "toolTitle": "Free Image ALT Text Checker",
+      "buttonText": "Scan Image ALT Tags Free"
+    },
+    "serviceCta": {
+      "serviceName": "On-Page & Accessibility SEO Optimization",
+      "buttonText": "Fix On-Page Image SEO"
+    },
+    "relatedResources": [
+      {
+        "type": "Native In-House Tool",
+        "title": "Image ALT Text Checker",
+        "url": "/tools/image-alt-checker",
+        "desc": "Detect missing image ALT attributes across any live URL."
+      },
+      {
+        "type": "Native In-House Tool",
+        "title": "Website Speed Checker",
+        "url": "/tools/website-speed-checker",
+        "desc": "Check image weight and Core Web Vitals load speed."
+      },
+      {
+        "type": "Chrome Extension",
+        "title": "SEO & AI Overview Auditor V2.0",
+        "url": "https://ext.waqasmehmood.com/",
+        "desc": "See missing ALT counts right inside the Executive Overview tab."
+      }
+    ],
+    "sections": [
+      {
+        "id": "what-makes-good-image-alt-text",
+        "title": "What Is the Best Way to Audit and Write SEO-Friendly Image ALT Tags?",
+        "directAnswer": "Scan your live URL with an image alt text checker to list every <img> missing an alt attribute, then write concise 5–12 word descriptions explaining what the image shows while naturally including the page topic when accurate.",
+        "content": "Search engines cannot interpret visual context reliably without descriptive metadata. Following [Google Image SEO Best Practices](https://developers.google.com/search/docs/appearance/google-images), descriptive `alt` text improves both Google Images discovery and screen-reader accessibility.\n\nRun our [image alt text checker](/tools/image-alt-checker) on your top landing pages and blogs to catch blank or `image1.png`-style attributes immediately.",
+        "callout": {
+          "type": "tip",
+          "title": "Describe, Do Not Keyword-Stuff",
+          "text": "Write `alt=\"Google Ads 35-day lead generation dashboard showing 40 conversions\"` instead of stuffing 10 comma-separated keywords."
+        }
+      },
+      {
+        "id": "how-alt-tags-affect-onpage-scores",
+        "title": "How Do Image ALT Tags & WebP Formats Impact Rankings?",
+        "directAnswer": "Clean ALT attributes satisfy accessibility and image relevance signals, while modern WebP/SVG formats with explicit width and height prevent CLS layout shifts.",
+        "content": "Follow this quick image audit checklist:",
+        "table": {
+          "headers": [
+            "Image Check",
+            "Best Practice",
+            "Tool"
+          ],
+          "rows": [
+            [
+              "ALT Attribute",
+              "Concise description on every meaningful image",
+              "[Image ALT Text Checker](/tools/image-alt-checker)"
+            ],
+            [
+              "File Format & Weight",
+              "Use WebP/SVG under 150 KB",
+              "[Website Speed Checker](/tools/website-speed-checker)"
+            ],
+            [
+              "Explicit Dimensions",
+              "Include width & height to avoid CLS",
+              "[Website SEO Checker](/tools/website-seo-checker)"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "where-to-check-all-images-fast",
+        "title": "Where Can You See Missing ALT Counts in One Click?",
+        "directAnswer": "Check missing ALT counts instantly on any tab using the Executive Overview card in SEO & AI Overview Auditor V2.0 or our web Image ALT Text Checker.",
+        "content": "Test your pages at [Image ALT Text Checker](/tools/image-alt-checker) or [Contact Waqas Mehmood](/contact) for a full sitewide audit."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should decorative icons have keyword ALT text?",
+        "a": "No. Purely decorative icons can use an empty `alt=\"\"` so screen readers skip them cleanly."
+      },
+      {
+        "q": "How long should an SEO image ALT tag be?",
+        "a": "Keep image ALT text concise—ideally under 125 characters (5–12 descriptive words)."
+      },
+      {
+        "q": "Is it possible to check all images on a page at once?",
+        "a": "Yes, paste any URL into our free Image ALT Text Checker to list every image and its ALT status."
+      }
+    ]
+  },
+  {
+    "slug": "is-it-possible-to-forecast-organic-revenue-seo-roi-calculator",
+    "focusKeyword": "seo roi calculator",
+    "title": "Is It Possible to Forecast Exact Organic Revenue Before Investing in SEO?",
+    "seoTitle": "Is It Possible to Forecast SEO Revenue? (SEO ROI Calculator)",
+    "seoDesc": "Use our free seo roi calculator to estimate monthly organic clicks, qualified leads, and net revenue growth before committing to an SEO retainer.",
+    "category": "google-ads",
+    "categoryLabel": "Google Ads & PPC",
+    "readTime": "7 min read",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "coverImage": "/blog-thumbs/is-it-possible-to-forecast-organic-revenue-seo-roi-calculator.svg",
+    "excerpt": "Smart founders never invest blindly. Learn how an seo roi calculator uses real keyword volume, SERP click-through rates, and your sales close rate to project realistic organic revenue.",
+    "featured": false,
+    "toolCta": {
+      "toolSlug": "seo-roi-calculator",
+      "toolTitle": "Free SEO ROI Calculator",
+      "buttonText": "Forecast Your SEO ROI Free"
+    },
+    "serviceCta": {
+      "serviceName": "ROI-Driven SEO & Lead Generation",
+      "buttonText": "Build My 90-Day ROI Plan"
+    },
+    "relatedResources": [
+      {
+        "type": "Native In-House Tool",
+        "title": "SEO ROI & Organic Revenue Calculator",
+        "url": "/tools/seo-roi-calculator",
+        "desc": "Forecast compounding organic traffic value and customer LTV."
+      },
+      {
+        "type": "Native In-House Tool",
+        "title": "Google Ads ROAS Calculator",
+        "url": "/tools/roas-calculator",
+        "desc": "Compare organic payback against Google Ads CPA."
+      },
+      {
+        "type": "Commercial Service",
+        "title": "SEO Services & Consulting",
+        "url": "/services",
+        "desc": "Engineering-led SEO focused on revenue, not vanity clicks."
+      }
+    ],
+    "sections": [
+      {
+        "id": "is-forecasting-seo-roi-possible",
+        "title": "Is It Possible to Forecast SEO Revenue Accurately Before Starting?",
+        "directAnswer": "Yes, an seo roi calculator forecasts conservative, realistic, and upside revenue ranges by multiplying target keyword search volume by expected position CTR, landing page conversion rate, sales close rate, and average customer value.",
+        "content": "While no ethical SEO guarantees exact algorithm dates, financial modeling turns SEO from guesswork into a predictable investment. Using our free [seo roi calculator](/tools/seo-roi-calculator), you can test conservative assumptions before spending a dollar.\n\nPair your model with real Search Console baseline data from [Google Search Console Performance Reports](https://support.google.com/webmasters/answer/7576553) to identify which Pos 4–15 queries will pay back fastest.",
+        "callout": {
+          "type": "tip",
+          "title": "Compare Paid CPC Equivalent Value",
+          "text": "If ranking #1 organically brings 500 clicks/month that would otherwise cost $2/click in Google Ads, that single cluster saves $1,000/month in ad spend forever."
+        }
+      },
+      {
+        "id": "what-inputs-go-into-seo-roi",
+        "title": "What 4 Inputs Drive Every SEO ROI Calculation?",
+        "directAnswer": "Monthly target search demand, realistic SERP CTR (typically 8%–25% for Top 3), website lead conversion rate (2%–5%), and average deal value drive every SEO ROI forecast.",
+        "content": "Plug these four numbers into the calculator:",
+        "table": {
+          "headers": [
+            "Input Metric",
+            "Conservative Benchmark",
+            "Where to Find It"
+          ],
+          "rows": [
+            [
+              "Target Monthly Impressions",
+              "From Search Console / Keyword Planner",
+              "GSC Performance Sheet"
+            ],
+            [
+              "Top 3 Expected CTR",
+              "10%–22% for commercial terms",
+              "[SEO ROI Calculator](/tools/seo-roi-calculator)"
+            ],
+            [
+              "Lead-to-Close Value",
+              "Your average sale / LTV",
+              "Compare with [ROAS Calculator](/tools/roas-calculator)"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "how-to-hit-roi-targets-faster",
+        "title": "How Can You Reach Positive SEO ROI Faster?",
+        "directAnswer": "Target high-intent bottom-of-funnel keywords already sitting on Page 1–2 in Search Console and clean up legacy spam URLs first.",
+        "content": "Run your numbers on [SEO ROI Calculator](/tools/seo-roi-calculator) or [Contact Waqas Mehmood](/contact) for a custom ROI teardown."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "When does SEO typically break even compared to Google Ads?",
+        "a": "Most service businesses break even between months 3 and 5, after which organic cost per lead drops well below paid ads."
+      },
+      {
+        "q": "Is the SEO ROI Calculator on waqasmehmood.com free?",
+        "a": "Yes, both the SEO ROI Calculator and Google Ads ROAS Calculator are 100% free."
+      },
+      {
+        "q": "What if I want leads while waiting for SEO to compound?",
+        "a": "Run a focused Google Ads Lead Generation campaign alongside SEO to fund immediate cash flow."
+      }
+    ]
+  },
+  {
+    "slug": "who-is-waqas-mehmood-inside-35-tool-seo-ai-suite",
+    "focusKeyword": "waqas mehmood seo",
+    "title": "Who Is Waqas Mehmood? Inside the 35-Tool SEO & AI Engineering Suite",
+    "seoTitle": "Who Is Waqas Mehmood? SEO & AI Engineering Suite (2026)",
+    "seoDesc": "Discover waqas mehmood seo engineering—combining full-stack web architecture, Google Ads ROI, 32+ free SEO tools, and the AuditPulse V2.0 Chrome extension.",
+    "category": "ai-search",
+    "categoryLabel": "AI Search & GEO",
+    "readTime": "7 min read",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "coverImage": "/blog-thumbs/who-is-waqas-mehmood-inside-35-tool-seo-ai-suite.svg",
+    "excerpt": "Most marketers only run third-party dashboards—Waqas Mehmood builds the diagnostic engines himself. Explore the full-stack waqas mehmood seo ecosystem spanning 32+ free web tools, Local Maps dominance, and the AuditPulse V2.0 Chrome extension.",
+    "featured": false,
+    "toolCta": {
+      "toolSlug": "ai-aeo-geo-analyzer",
+      "toolTitle": "Waqas Mehmood AI, AEO & GEO Analyzer",
+      "buttonText": "Try Flagship AI Analyzer Free"
+    },
+    "serviceCta": {
+      "serviceName": "Work Directly with Waqas Mehmood",
+      "buttonText": "Book 1-on-1 Consultation"
+    },
+    "relatedResources": [
+      {
+        "type": "About Creator",
+        "title": "About Waqas Mehmood",
+        "url": "/about",
+        "desc": "Full background, technical stack, and verified case studies."
+      },
+      {
+        "type": "Tools Directory",
+        "title": "All Free SEO & AI Tools",
+        "url": "/all-tools",
+        "desc": "Explore On-Page, Technical, Off-Page, Local, AI & ROI calculators."
+      },
+      {
+        "type": "Chrome Extension",
+        "title": "SEO & AI Overview Auditor V2.0",
+        "url": "https://ext.waqasmehmood.com/",
+        "desc": "Free 5-pillar Chrome extension + Live Google Maps Geo-Grid."
+      }
+    ],
+    "sections": [
+      {
+        "id": "who-is-waqas-mehmood",
+        "title": "Who Is Waqas Mehmood and What Makes His SEO Approach Different?",
+        "directAnswer": "Waqas Mehmood is a Senior Technical SEO Specialist, Full-Stack Developer (React, PHP Laravel), and Google Ads Strategist based in Hyderabad, Pakistan—known for building 32+ free diagnostic SEO/AI web tools and the AuditPulse V2.0 Chrome Extension.",
+        "content": "Rather than relying on generic checklists, [waqas mehmood seo](/about) engineering bridges code and search rankings directly—solving Core Web Vitals, pre-rendered static routing, JSON-LD entity graphs, and Local 3-Pack proximity gaps at the root level.\n\nExplore the complete toolkit at [All Free Tools](/all-tools) or check official [Google Search Central Standards](https://developers.google.com/search/docs) that guide every diagnostic built into the suite.",
+        "callout": {
+          "type": "tip",
+          "title": "Built for Agencies, Founders & Local Businesses",
+          "text": "Every tool on waqasmehmood.com and the V2.0 Chrome Extension is 100% free—no credit limits, no paywalls."
+        }
+      },
+      {
+        "id": "what-is-inside-the-suite",
+        "title": "What Pillars Are Inside the Waqas Mehmood SEO & AI Suite?",
+        "directAnswer": "The ecosystem spans 6 core pillars: On-Page SEO, Technical SEO, Off-Page Authority, Local SEO / GBP, AI Search (AEO/GEO) Tools, and Google Ads / SEO ROI Calculators.",
+        "content": "Browse the flagship capabilities:",
+        "table": {
+          "headers": [
+            "Suite Pillar",
+            "Flagship Tools",
+            "Where to Access"
+          ],
+          "rows": [
+            [
+              "On-Page & Technical",
+              "Website Crawler, SEO Analyzer, Schema Generator",
+              "[All Tools](/all-tools)"
+            ],
+            [
+              "Local SEO / GBP",
+              "GBP Checker, NAP Checker, GMB AI Generators",
+              "[Local SEO Hub](/local-seo)"
+            ],
+            [
+              "Chrome Extension V2.0",
+              "5-Pillar Audit + Live 9-Pin Maps Geo-Grid",
+              "[ext.waqasmehmood.com](https://ext.waqasmehmood.com/)"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "how-to-work-with-waqas",
+        "title": "How Can You Hire or Support Waqas Mehmood?",
+        "directAnswer": "Book a direct SEO or Google Ads audit via waqasmehmood.com/contact, or support free V3/V4 extension development on Patreon via waqasmehmood.com/support.",
+        "content": "Visit [About Waqas Mehmood](/about), [Support Project](/support), or [Contact](/contact) to connect directly."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Where is Waqas Mehmood based and does he work internationally?",
+        "a": "Waqas Mehmood is based in Hyderabad, Sindh, Pakistan and serves clients across Pakistan, the UAE, the UK, and the US."
+      },
+      {
+        "q": "Are the web tools and Chrome extension really free?",
+        "a": "Yes—all 32+ web tools and AuditPulse V2.0 Chrome Extension features are 100% free."
+      },
+      {
+        "q": "What services does Waqas Mehmood offer?",
+        "a": "Technical SEO, Local SEO (Google Maps 3-Pack), AEO/GEO AI Search Optimization, Google Ads Lead Generation, and Full-Stack Web Development."
+      }
+    ]
+  },
+  {
+    "slug": "where-to-download-free-seo-chrome-extension-v2",
+    "focusKeyword": "free seo chrome extension",
+    "title": "Where to Download a Free SEO Chrome Extension for On-Page, Technical & GBP Audits",
+    "seoTitle": "Where to Download a Free SEO Chrome Extension (V2.0 Live)",
+    "seoDesc": "Looking for a free seo chrome extension? Download SEO & AI Overview Auditor V2.0 for instant On-Page, Technical, Off-Page, Schema & Local GBP audits.",
+    "category": "ai-search",
+    "categoryLabel": "AI Search & GEO",
+    "readTime": "7 min read",
+    "publishedAt": "2026-12-14",
+    "updatedAt": "2026-12-14",
+    "coverImage": "/blog-thumbs/where-to-download-free-seo-chrome-extension-v2.svg",
+    "excerpt": "Stop juggling five separate browser extensions just to audit one webpage. Discover where to download a 100% free seo chrome extension covering Executive Overview, On-Page, Technical, Off-Page, and Local SEO / GBP.",
+    "featured": true,
+    "toolCta": {
+      "toolSlug": "website-seo-checker",
+      "toolTitle": "Web SEO Checker Alternative",
+      "buttonText": "Try Web SEO Checker Free"
+    },
+    "serviceCta": {
+      "serviceName": "SEO Extension & Custom Audit Solutions",
+      "buttonText": "Get Custom SEO Help"
+    },
+    "relatedResources": [
+      {
+        "type": "Official Extension Page",
+        "title": "SEO & AI Overview Auditor V2.0",
+        "url": "https://ext.waqasmehmood.com/",
+        "desc": "View live V2.0 screenshots, V3/V4 roadmap, and Chrome Web Store install link."
+      },
+      {
+        "type": "Chrome Web Store",
+        "title": "Add to Chrome — Free",
+        "url": "https://chromewebstore.google.com/detail/detailed-seo-ai-engine-wa/nfijchmapfphajphbbmlegmdkpbpdnbo",
+        "desc": "Install directly on Google Chrome, Brave, or Microsoft Edge."
+      },
+      {
+        "type": "Support Project",
+        "title": "Support V3.0 & V4.0 Roadmap",
+        "url": "/support",
+        "desc": "Help unlock Ads & Analytics, YouTube SEO & Local AEO."
+      }
+    ],
+    "sections": [
+      {
+        "id": "where-to-download-v2-extension",
+        "title": "Where Can You Download This Free SEO Chrome Extension Safely?",
+        "directAnswer": "You can download the 100% free seo chrome extension directly from the official Chrome Web Store listing or inspect all live V2.0 features and screenshots first at ext.waqasmehmood.com.",
+        "content": "Built on Google's strict Manifest V3 standard with zero remotely hosted scripts, the [free seo chrome extension](https://ext.waqasmehmood.com/) works across Google Chrome, Brave, and Microsoft Edge.\n\nInstall directly from the [Chrome Web Store](https://chromewebstore.google.com/detail/detailed-seo-ai-engine-wa/nfijchmapfphajphbbmlegmdkpbpdnbo) and review [Chrome Manifest V3 Security Standards](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3) to see why local-first extensions are safer for client audits.",
+        "callout": {
+          "type": "important",
+          "title": "V2.0 Live vs V3.0 / V4.0 Coming Soon",
+          "text": "V2.0 gives you all 5 core SEO pillars + Full Browser GBP Dashboard right now; V3.0 (Ads & Analytics, YouTube SEO, Local AEO) and V4.0 Studios are on the roadmap at [ext.waqasmehmood.com](https://ext.waqasmehmood.com/)."
+        }
+      },
+      {
+        "id": "what-features-are-live-in-v2",
+        "title": "What 5 Live Audit Pillars Are Included in V2.0?",
+        "directAnswer": "V2.0 includes Executive Overview, On-Page SEO, Technical SEO, Off-Page Links, and Local SEO / GBP + Full Browser Audit Dashboard.",
+        "content": "Every pillar runs in one click on any webpage:",
+        "table": {
+          "headers": [
+            "V2.0 Live Tab",
+            "What It Audits",
+            "Status"
+          ],
+          "rows": [
+            [
+              "1. Executive Overview",
+              "5-Pillar SEO/AEO/GEO score + Actionable Matrix + Export",
+              "LIVE V2.0"
+            ],
+            [
+              "2. On-Page SEO",
+              "Desktop/Mobile SERP Simulator, Title/Meta, H1–H6 tree",
+              "LIVE V2.0"
+            ],
+            [
+              "3. Technical SEO",
+              "Robots, HTTPS, Schema.org, OpenGraph, Canonical, DOM specs",
+              "LIVE V2.0"
+            ],
+            [
+              "4. Off-Page Links",
+              "Dofollow/Nofollow equity, Outbound domains, Top anchors",
+              "LIVE V2.0"
+            ],
+            [
+              "5. Local SEO / GBP",
+              "Categories, Place ID/CID, Full Dashboard & Live Geo-Grid",
+              "LIVE V2.0"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "how-to-support-v3-v4-roadmap",
+        "title": "How Can You Support Future V3.0 & V4.0 Releases?",
+        "directAnswer": "Leave a 5-star Chrome Web Store review or support development for $1/month on Patreon via waqasmehmood.com/support.",
+        "content": "Visit [Support AuditPulse](/support) or [ext.waqasmehmood.com](https://ext.waqasmehmood.com/) to explore the full roadmap."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does this free SEO Chrome extension require an API key or login?",
+        "a": "No. Install it from the Chrome Web Store and audit any live webpage immediately."
+      },
+      {
+        "q": "What browsers support this extension?",
+        "a": "Google Chrome, Brave, Microsoft Edge, and other Chromium-based desktop browsers."
+      },
+      {
+        "q": "Where can I report a bug or request a V3 feature?",
+        "a": "Reach out anytime at waqasmehmood.com/contact or support the roadmap at waqasmehmood.com/support."
+      }
+    ]
+  },
+  {
     "slug": "how-to-reply-to-google-reviews-fast-local-maps",
     "focusKeyword": "gmb review response generator",
     "title": "How to Reply to Google Reviews Fast to Boost Local Maps Rankings",
