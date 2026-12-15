@@ -39,8 +39,8 @@ const DEFAULT_CONFIG = {
   pkAccountNumber: '03033111126',
   pkIban: '',
   showAnnouncement: true,
-  announcementText: 'AuditPulse V2.0: YouTube SEO Studio & Executive PDF Reports are now live!',
-  latestVersion: '2.0.0',
+  announcementText: 'AuditPulse V2.0: 4-Pillar SEO, Local GBP Competitor Gap & Executive PDF Reports are now live!',
+  latestVersion: '2.0.2',
   remoteConfigUrl: 'https://waqasmehmood.com/auditpulse-config.json'
 };
 
@@ -365,12 +365,10 @@ export default function AdminPortalView({ apiBase }) {
     },
     {
       id: 'v3',
-      label: 'V3.0 — Next Release Modules',
+      label: 'V3.0 — Local Growth & GEO Pack',
       badge: 'V3 SWITCHES',
       badgeCls: 'bg-amber-500/15 text-amber-400 border-amber-500/30',
       items: [
-        { key: 'ads', title: 'Ads & Analytics + Dashboard', desc: 'Paid Ads & Pixel Audit + Meta/Google Ads Transparency', scope: 'V3 Popup + Dashboard' },
-        { key: 'youtube', title: 'YouTube SEO + Dashboard', desc: 'vidIQ-Style Hidden Tags, VPH Velocity & SERP Scanner', scope: 'V3 Popup + Dashboard' },
         { key: 'v3LocalRankCheck', title: 'Rank check [LIVE GEO]', desc: '9-Pin Live Google Maps Geo-Grid & Share of Voice', scope: 'V3 Dashboard' },
         { key: 'v3ServicePages', title: 'Service pages [LANDING GAP]', desc: 'Local service landing page & city gap analyzer', scope: 'V3 Dashboard' },
         { key: 'v3LocalAeo', title: 'Local AEO', desc: 'AI Answer Engine optimization for local businesses', scope: 'V3 Dashboard' }
@@ -378,13 +376,23 @@ export default function AdminPortalView({ apiBase }) {
     },
     {
       id: 'v4',
-      label: 'V4.0 — Future Studio Plan',
+      label: 'V4.0 — Paid Ads & Reviews Intelligence',
       badge: 'V4 SWITCHES',
       badgeCls: 'bg-indigo-500/15 text-indigo-400 border-indigo-500/30',
       items: [
-        { key: 'v4ReviewsHub', title: 'Reviews Intelligence Hub', desc: 'Review velocity, sentiment mining & competitor review gap', scope: 'V4 Studio' },
-        { key: 'v4AdsStudio', title: 'Ads & Creative Studio [META + GOOGLE]', desc: 'Full browser Meta Ad Library & Google Ads Creative Studio', scope: 'V4 Studio' },
-        { key: 'v4YoutubeStudio', title: 'YouTube SEO Studio [VIDIQ STYLE]', desc: 'Full browser YouTube channel, tags & keyword workspace', scope: 'V4 Studio' }
+        { key: 'ads', title: 'Ads & Pixels (Popup Pillar)', desc: 'Live Meta Pixel, GA4, GTM, Clarity & Funnel Tier in Popup', scope: 'V4 Popup' },
+        { key: 'v4AdsStudio', title: 'Ads & Creative Studio [META + GOOGLE]', desc: 'Full browser Meta Ad Library, Google Transparency & PNG Creator', scope: 'V4 Dashboard' },
+        { key: 'v4ReviewsHub', title: 'Reviews Intelligence Hub', desc: 'Review velocity, sentiment mining & competitor review gap', scope: 'V4 Dashboard' }
+      ]
+    },
+    {
+      id: 'v5',
+      label: 'V5.0 — YouTube SEO & Video Studio',
+      badge: 'V5 SWITCHES',
+      badgeCls: 'bg-rose-500/15 text-rose-400 border-rose-500/30',
+      items: [
+        { key: 'youtube', title: 'YouTube SEO Inspector (Popup)', desc: 'Live video SEO score, Hidden Tags, VPH velocity & checklist', scope: 'V5 Popup' },
+        { key: 'v4YoutubeStudio', title: 'YouTube SEO Studio [VIDIQ STYLE]', desc: 'Full browser YouTube channel, tags, SERP & keyword workspace', scope: 'V5 Dashboard' }
       ]
     },
     {
