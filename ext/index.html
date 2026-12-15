@@ -170,7 +170,7 @@
   }
   </script>
   <style>
-    /* Roadmap & V2/V3/V4 Feature Flags */
+    /* Roadmap & V2/V3/V4/V5 Feature Flags */
     .roadmap-section {
       padding: 80px 0;
       background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
@@ -234,6 +234,11 @@
       color: #4338ca;
       border: 1px solid #a5b4fc;
     }
+    .flag-v5 {
+      background: #ffe4e6;
+      color: #be123c;
+      border: 1px solid #fda4af;
+    }
     .roadmap-panel {
       display: none;
     }
@@ -264,6 +269,11 @@
       border-style: dashed;
       border-color: #818cf8;
       background: #eef2ff;
+    }
+    .roadmap-card.is-v5 {
+      border-style: dashed;
+      border-color: #fb7185;
+      background: #fff1f2;
     }
     .roadmap-card-head {
       display: flex;
@@ -370,8 +380,8 @@
   <div class="announcement-bar">
     <div class="container announcement-content">
       <span class="badge-pill">V2.0 LIVE NOW</span>
-      <span><strong>5 Live SEO Pillars + GBP Dashboard</strong> are live in V2.0! Check <strong>V3.0 &amp; V4.0 Coming Soon</strong> features.</span>
-      <a href="#roadmap" class="announcement-link">View V2 Live &amp; V3/V4 Roadmap &rarr;</a>
+      <span><strong>4 Live SEO Pillars + GBP Dashboard</strong> are live in V2.0! Check <strong>V3, V4 &amp; V5 Coming Soon</strong> features.</span>
+      <a href="#roadmap" class="announcement-link">View V2 Live &amp; V3–V5 Roadmap &rarr;</a>
     </div>
   </div>
 
@@ -387,11 +397,11 @@
       </a>
 
       <nav class="nav-links">
-        <a href="#roadmap" class="nav-link" style="color:#4f46e5; font-weight:800;">V2 / V3 / V4 Roadmap</a>
+        <a href="#roadmap" class="nav-link" style="color:#4f46e5; font-weight:800;">V2–V5 Roadmap</a>
         <a href="#feature-spotlights" class="nav-link">Live V2 Features</a>
         <a href="#interactive-demo" class="nav-link">Live Demo</a>
         <a href="#comparison" class="nav-link">vs Detailed.com</a>
-        <a href="https://waqasmehmood.com/support" target="_blank" class="nav-link" style="color:#e11d48; font-weight:700;">Support V3/V4 &hearts;</a>
+        <a href="https://waqasmehmood.com/support" target="_blank" class="nav-link" style="color:#e11d48; font-weight:700;">Support V3–V5 &hearts;</a>
         <a href="https://waqasmehmood.com/all-tools" target="_blank" class="nav-link" style="color:#0d9488; font-weight:700;">35 Free Tools &rarr;</a>
       </nav>
 
@@ -417,7 +427,7 @@
       <div class="hero-content">
         <div class="pill-badge-hero">
           <span class="pulse-dot"></span>
-          <span>V2.0 LIVE NOW &bull; V3.0 &amp; V4.0 Coming Soon &bull; 100% Free</span>
+          <span>V2.0 LIVE NOW &bull; V3, V4 &amp; V5 Roadmap &bull; 100% Free</span>
         </div>
 
         <h1 class="hero-title" id="main-heading">
@@ -426,7 +436,7 @@
         </h1>
 
         <p class="hero-lead">
-          Currently <strong>Live in V2.0</strong>: <strong class="seo-focus-keyword">Executive Overview</strong>, <strong class="seo-focus-keyword">On-Page SEO</strong>, <strong class="seo-focus-keyword">Technical SEO</strong>, <strong class="seo-focus-keyword">Off-Page Links</strong> &amp; <strong class="seo-focus-keyword">Local SEO / GBP + Full Browser Dashboard</strong>. Coming soon in <strong>V3 &amp; V4</strong> with your support: Ads &amp; Analytics, YouTube SEO &amp; Local AEO.
+          Currently <strong>Live in V2.0</strong>: <strong class="seo-focus-keyword">Executive Overview</strong>, <strong class="seo-focus-keyword">On-Page SEO</strong>, <strong class="seo-focus-keyword">Technical SEO</strong>, <strong class="seo-focus-keyword">Off-Page Links</strong> &amp; <strong class="seo-focus-keyword">Local SEO / GBP + Full Browser Dashboard</strong>. Coming soon with your support: <strong>V3 Local GEO</strong>, <strong>V4 Ads &amp; Reviews</strong>, aur <strong>V5 YouTube SEO Studio</strong>.
         </p>
 
         <div class="hero-cta-group" id="hero-desktop-cta">
@@ -443,7 +453,7 @@
           </a>
 
           <a href="#roadmap" class="btn btn-outline btn-lg">
-            <span>See Live V2 &amp; Coming Soon V3/V4 &darr;</span>
+            <span>See Live V2 &amp; V3–V5 Roadmap &darr;</span>
           </a>
         </div>
 
@@ -536,8 +546,8 @@
                 <button type="button" class="mock-tab-btn" data-mock-tab="tab-technical" style="font-size:12px; padding:7px 11px; border-radius:8px;">Technical SEO</button>
                 <button type="button" class="mock-tab-btn" data-mock-tab="tab-offpage" style="font-size:12px; padding:7px 11px; border-radius:8px;">Off-Page Links</button>
                 <button type="button" class="mock-tab-btn" data-mock-tab="tab-local" style="font-size:12px; padding:7px 11px; border-radius:8px;">Local SEO / GBP</button>
-                <button type="button" class="mock-tab-btn" data-mock-tab="tab-ads" style="font-size:12px; padding:7px 11px; border-radius:8px; opacity:0.85;">Ads &amp; Analytics <span style="font-size:9px; background:#fef3c7; color:#b45309; padding:1px 5px; border-radius:99px; margin-left:3px; font-weight:800;">V3</span></button>
-                <button type="button" class="mock-tab-btn" data-mock-tab="tab-youtube" style="font-size:12px; padding:7px 11px; border-radius:8px; opacity:0.85;">YouTube SEO <span style="font-size:9px; background:#fef3c7; color:#b45309; padding:1px 5px; border-radius:99px; margin-left:3px; font-weight:800;">V3</span></button>
+                <button type="button" class="mock-tab-btn" data-mock-tab="tab-ads" style="font-size:12px; padding:7px 11px; border-radius:8px; opacity:0.85;">Ads &amp; Pixels <span style="font-size:9px; background:#e0e7ff; color:#4338ca; padding:1px 5px; border-radius:99px; margin-left:3px; font-weight:800;">V4</span></button>
+                <button type="button" class="mock-tab-btn" data-mock-tab="tab-youtube" style="font-size:12px; padding:7px 11px; border-radius:8px; opacity:0.85;">YouTube SEO <span style="font-size:9px; background:#ffe4e6; color:#be123c; padding:1px 5px; border-radius:99px; margin-left:3px; font-weight:800;">V5</span></button>
               </div>
 
               <!-- Mockup Dynamic Pane Contents -->
@@ -564,20 +574,20 @@
                 </div>
 
                 <div class="mock-pane" id="mock-tab-ads">
-                  <div style="padding:28px 20px; text-align:center; background:#0f172a; border:1px dashed #fbbf24; border-radius:12px;">
-                    <span class="flag-soon" style="margin-bottom:10px;">⏳ COMING SOON IN V3.0</span>
-                    <h3 style="color:#ffffff; margin:8px 0; font-size:18px;">Ads &amp; Analytics + Dashboard</h3>
-                    <p style="color:#94a3b8; font-size:13.5px; max-width:460px; margin:0 auto 16px;">Live Paid Ads &amp; Pixel Audit (GA4, Meta Pixel, Microsoft Clarity) + Meta Ad Library &amp; Google Ads Transparency launcher will arrive in V3.0 with your support.</p>
-                    <a href="#roadmap" class="btn btn-primary btn-sm">See V3.0 Roadmap &darr;</a>
+                  <div style="padding:28px 20px; text-align:center; background:#0f172a; border:1px dashed #818cf8; border-radius:12px;">
+                    <span class="flag-v4" style="margin-bottom:10px;">🚀 COMING SOON IN V4.0</span>
+                    <h3 style="color:#ffffff; margin:8px 0; font-size:18px;">Ads &amp; Pixels + Ads &amp; Creative Studio</h3>
+                    <p style="color:#94a3b8; font-size:13.5px; max-width:460px; margin:0 auto 16px;">Live Paid Ads &amp; Pixel Audit (GA4, Meta Pixel, Microsoft Clarity) + Meta Ad Library &amp; Google Ads Creative Studio will arrive in V4.0 with your support.</p>
+                    <a href="#roadmap" class="btn btn-primary btn-sm">See V4.0 Roadmap &darr;</a>
                   </div>
                 </div>
 
                 <div class="mock-pane" id="mock-tab-youtube">
-                  <div style="padding:28px 20px; text-align:center; background:#0f172a; border:1px dashed #fbbf24; border-radius:12px;">
-                    <span class="flag-soon" style="margin-bottom:10px;">⏳ COMING SOON IN V3.0</span>
-                    <h3 style="color:#ffffff; margin:8px 0; font-size:18px;">YouTube SEO + Dashboard</h3>
-                    <p style="color:#94a3b8; font-size:13.5px; max-width:460px; margin:0 auto 16px;">vidIQ-Style Live Inspector, Hidden Tags, VPH Velocity, YouTube Suggest Keywords &amp; SERP Competition Scanner will launch in V3.0 with your support.</p>
-                    <a href="#roadmap" class="btn btn-primary btn-sm">See V3.0 Roadmap &darr;</a>
+                  <div style="padding:28px 20px; text-align:center; background:#0f172a; border:1px dashed #fb7185; border-radius:12px;">
+                    <span class="flag-v5" style="margin-bottom:10px;">▶ COMING SOON IN V5.0</span>
+                    <h3 style="color:#ffffff; margin:8px 0; font-size:18px;">YouTube SEO Inspector + YouTube Studio</h3>
+                    <p style="color:#94a3b8; font-size:13.5px; max-width:460px; margin:0 auto 16px;">vidIQ-Style Live Video Inspector, Hidden Tags, VPH Velocity, YouTube Suggest Keywords &amp; SERP Competition Studio will launch in V5.0 with your support.</p>
+                    <a href="#roadmap" class="btn btn-primary btn-sm">See V5.0 Roadmap &darr;</a>
                   </div>
                 </div>
 
@@ -615,14 +625,14 @@
     </div>
   </section>
 
-  <!-- ================= VERSION ROADMAP: LIVE V2.0 VS COMING SOON V3.0 & V4.0 ================= -->
+  <!-- ================= VERSION ROADMAP: LIVE V2.0 VS COMING SOON V3, V4 & V5 ================= -->
   <section class="roadmap-section" id="roadmap">
     <div class="container">
       <div class="section-header text-center">
         <span class="section-tag">LIVE VS COMING SOON ROADMAP</span>
-        <h2 class="section-title">Currently Live in V2.0 &mdash; Expected Features in V3 &amp; V4</h2>
+        <h2 class="section-title">Currently Live in V2.0 &mdash; Expected Features in V3, V4 &amp; V5</h2>
         <p class="section-subtitle">
-          Hamari Chrome Extension abhi <strong>V2.0 me 100% Free Live</strong> hai. Neeche clearly dekhein ke V2.0 me kya live mil raha hai aur aapki support ke sath <strong>V3.0</strong> aur <strong>V4.0</strong> me kaunse features aane wale hain.
+          Hamari Chrome Extension abhi <strong>V2.0 me 100% Free Live</strong> hai. Neeche clearly dekhein ke V2.0 me kya live mil raha hai aur aapki support ke sath <strong>V3.0</strong>, <strong>V4.0</strong> aur <strong>V5.0</strong> me kaunse features aane wale hain.
         </p>
       </div>
 
@@ -632,12 +642,16 @@
           <span class="flag-live">&#9679; LIVE NOW</span>
         </button>
         <button type="button" class="roadmap-tab-btn" data-roadmap-tab="v3">
-          <span>V3.0 Expansion</span>
+          <span>V3.0 Local GEO</span>
           <span class="flag-soon">&#9203; COMING SOON</span>
         </button>
         <button type="button" class="roadmap-tab-btn" data-roadmap-tab="v4">
-          <span>V4.0 Future Plan</span>
+          <span>V4.0 Ads &amp; Reviews</span>
           <span class="flag-v4">&#128640; COMING SOON</span>
+        </button>
+        <button type="button" class="roadmap-tab-btn" data-roadmap-tab="v5">
+          <span>V5.0 YouTube Studio</span>
+          <span class="flag-v5">&#9654; COMING SOON</span>
         </button>
       </div>
 
@@ -649,9 +663,9 @@
               <h3>1. Executive Overview</h3>
               <span class="flag-live">LIVE</span>
             </div>
-            <p>5-Pillar unified SEO, AEO &amp; GEO scoring with Actionable Audit Optimization Matrix.</p>
+            <p>4-Pillar unified SEO, AEO &amp; GEO scoring with Actionable Audit Optimization Matrix.</p>
             <ul>
-              <li>On-Page, Technical, Off-Page, Local SEO &amp; Ads/Pixel scores</li>
+              <li>On-Page, Technical, Off-Page &amp; Local SEO scores</li>
               <li>All / Critical / Warnings / Passed issue filter</li>
               <li>1-Click Copy Agency Report &amp; Export Data</li>
             </ul>
@@ -704,7 +718,7 @@
             <p>Google Maps rank, GBP categories, NAP audit &amp; Full Browser Audit Dashboard (up to Competitor Gap).</p>
             <ul>
               <li>Rank &amp; Competitors, Category Finder, Basic Audit, AI Strategy, Review Audit</li>
-              <li>PA, DA, SS, RD, BL, Words + Place ID &amp; CID</li>
+              <li>Live Extracted Metrics: SEO, TECH, SCHEMA, OUTBOUND, LINKS, WORDS + Place ID &amp; CID</li>
               <li>Full Browser Dashboard up to Competitor Gap</li>
             </ul>
           </div>
@@ -719,45 +733,45 @@
         </div>
       </div>
 
-      <!-- V3.0 COMING SOON PANEL -->
+      <!-- V3.0 COMING SOON PANEL: LOCAL GROWTH & GEO PACK -->
       <div class="roadmap-panel" id="roadmap-v3">
         <div class="roadmap-grid">
           <div class="roadmap-card is-soon">
             <div class="roadmap-card-head">
-              <h3>Ads &amp; Analytics + Dashboard</h3>
-              <span class="flag-soon">COMING SOON</span>
+              <h3>Rank check [LIVE GEO]</h3>
+              <span class="flag-soon">V3.0 PLAN</span>
             </div>
-            <p>Expected in V3.0: Live Paid Ads &amp; Pixel detection plus dedicated Ads Dashboard.</p>
+            <p>Expected in V3.0: 9-Pin Live Google Maps Geo-Grid &amp; Share of Voice across your city radius.</p>
             <ul>
-              <li>Meta Pixel, GA4, Microsoft Clarity &amp; Google Ads Tag audit</li>
-              <li>Funnel &amp; Tier Estimate (Organic vs Paid)</li>
-              <li>1-Click Meta Ad Library &amp; Google Ads Transparency lookup</li>
+              <li>Multi-pin walking &amp; city radius grid ranking</li>
+              <li>Competitor Share of Voice percentage breakdown</li>
+              <li>Live pin SERP snapshots inside Full Browser Dashboard</li>
             </ul>
           </div>
 
           <div class="roadmap-card is-soon">
             <div class="roadmap-card-head">
-              <h3>YouTube SEO + Dashboard</h3>
-              <span class="flag-soon">COMING SOON</span>
+              <h3>Service pages [LANDING GAP]</h3>
+              <span class="flag-soon">V3.0 PLAN</span>
             </div>
-            <p>Expected in V3.0: vidIQ-Style YouTube Video &amp; Search Live Inspector + Dashboard.</p>
+            <p>Expected in V3.0: Local service landing page &amp; city gap analyzer for multi-service ranking.</p>
             <ul>
-              <li>Live Hidden Tags, VPH Velocity &amp; Video SEO Score</li>
-              <li>YouTube Suggest Keyword Explorer</li>
-              <li>SERP Competition Scanner in Full Studio</li>
+              <li>Detects missing service + location landing pages</li>
+              <li>Internal anchor &amp; silo structure suggestions</li>
+              <li>H1, Schema &amp; local intent page blueprint</li>
             </ul>
           </div>
 
           <div class="roadmap-card is-soon">
             <div class="roadmap-card-head">
-              <h3>Local GBP Dashboard &rarr; Local AEO</h3>
-              <span class="flag-soon">COMING SOON</span>
+              <h3>Local AEO</h3>
+              <span class="flag-soon">V3.0 PLAN</span>
             </div>
-            <p>Expected in V3.0: Full Browser Dashboard expands beyond Competitor Gap up to Local AEO.</p>
+            <p>Expected in V3.0: Full Browser Dashboard expands beyond Competitor Gap up to Local AEO readiness.</p>
             <ul>
-              <li><strong>Rank check [LIVE GEO]</strong> &mdash; live geo-grid ranking</li>
-              <li><strong>Service pages [LANDING GAP]</strong> &mdash; local landing page gaps</li>
-              <li><strong>Local AEO</strong> &mdash; AI answer readiness for local businesses</li>
+              <li>AI Answer Engine &amp; Google AI Overview readiness checks</li>
+              <li>Entity facts, FAQ Schema &amp; NAP corroboration scoring</li>
+              <li>Actionable checklist to capture AI citation slots</li>
             </ul>
           </div>
         </div>
@@ -771,15 +785,15 @@
         </div>
       </div>
 
-      <!-- V4.0 COMING SOON PANEL -->
+      <!-- V4.0 COMING SOON PANEL: PAID ADS & REVIEWS INTELLIGENCE -->
       <div class="roadmap-panel" id="roadmap-v4">
         <div class="roadmap-grid">
           <div class="roadmap-card is-v4">
             <div class="roadmap-card-head">
-              <h3>Reviews Intelligence Hub</h3>
+              <h3>Ads &amp; Pixels (Popup Pillar)</h3>
               <span class="flag-v4">V4.0 PLAN</span>
             </div>
-            <p>Full-scale review velocity, sentiment mining &amp; competitor review gap benchmarking.</p>
+            <p>Live Meta Pixel, GA4, Google Tag Manager, Microsoft Clarity &amp; paid funnel tier detection directly inside Popup.</p>
           </div>
 
           <div class="roadmap-card is-v4">
@@ -787,31 +801,62 @@
               <h3>Ads &amp; Creative Studio</h3>
               <span class="flag-v4">META + GOOGLE</span>
             </div>
-            <p>Full browser Ads &amp; Creative Studio combining Meta Ad Library &amp; Google Ads Transparency.</p>
+            <p>Full browser Ads &amp; Creative Studio combining Meta Ad Library, Google Ads Transparency &amp; 1080&times;1080 PNG Creative Studio.</p>
           </div>
 
           <div class="roadmap-card is-v4">
             <div class="roadmap-card-head">
-              <h3>YouTube SEO Studio</h3>
-              <span class="flag-v4">VIDIQ STYLE</span>
+              <h3>Reviews Intelligence Hub</h3>
+              <span class="flag-v4">V4.0 STUDIO</span>
             </div>
-            <p>Complete YouTube channel, competitor video tags, thumbnail &amp; keyword studio in full view.</p>
+            <p>Full-scale review velocity, sentiment mining &amp; competitor review gap benchmarking in Full Dashboard.</p>
           </div>
         </div>
 
         <div class="roadmap-ss-box">
           <div class="roadmap-ss-caption">
-            <span>V4.0 Future Plan Dashboard Tabs (Reviews, Ads &amp; Creative Studio, YouTube SEO)</span>
+            <span>V4.0 Expected Dashboard Tabs (Reviews, Ads &amp; Creative Studio)</span>
             <span class="flag-v4">&#128640; COMING SOON &bull; V4 PLAN</span>
           </div>
-          <img src="assets/showcase/v4-dashboard-tabs.png" alt="AuditPulse V4.0 Future Plan Dashboard Tabs: Reviews, Ads and Creative Studio Meta + Google, YouTube SEO vidIQ Style" loading="lazy">
+          <img src="assets/showcase/v4-dashboard-tabs.png" alt="AuditPulse V4.0 Future Plan Dashboard Tabs: Reviews, Ads and Creative Studio Meta + Google" loading="lazy">
+        </div>
+      </div>
+
+      <!-- V5.0 COMING SOON PANEL: YOUTUBE SEO & VIDEO STUDIO -->
+      <div class="roadmap-panel" id="roadmap-v5">
+        <div class="roadmap-grid">
+          <div class="roadmap-card is-v5">
+            <div class="roadmap-card-head">
+              <h3>YouTube SEO Inspector (Popup)</h3>
+              <span class="flag-v5">V5.0 PLAN</span>
+            </div>
+            <p>vidIQ-style live YouTube video inspector directly in the extension popup whenever you watch or audit a video.</p>
+            <ul>
+              <li>Live Hidden Video Tags &amp; character count (x/500)</li>
+              <li>VPH Velocity, Engagement Rate &amp; Video SEO Score</li>
+              <li>Title-in-description &amp; tags-alignment checklist</li>
+            </ul>
+          </div>
+
+          <div class="roadmap-card is-v5">
+            <div class="roadmap-card-head">
+              <h3>YouTube SEO Studio</h3>
+              <span class="flag-v5">VIDIQ STYLE</span>
+            </div>
+            <p>Complete full-browser YouTube channel, competitor video tags, thumbnail preview &amp; SERP competition workspace.</p>
+            <ul>
+              <li>YouTube Suggest Keyword Explorer &amp; Search Competition</li>
+              <li>Title &amp; Thumbnail live preview workspace</li>
+              <li>Included in Executive Client HTML/PDF Reports</li>
+            </ul>
+          </div>
         </div>
       </div>
 
       <div class="roadmap-support-bar">
         <div>
-          <strong style="font-size:16px; display:block; margin-bottom:4px;">Support Development &amp; Help Unlock V3.0 + V4.0 Faster!</strong>
-          <span style="font-size:13.5px; color:#cbd5e1;">Abhi V2.0 100% Free Live hai. Aapki support se V3.0 (Ads, YouTube SEO &amp; Local AEO) aur V4.0 Studios jald live honge.</span>
+          <strong style="font-size:16px; display:block; margin-bottom:4px;">Support Development &amp; Help Unlock V3, V4 &amp; V5 Faster!</strong>
+          <span style="font-size:13.5px; color:#cbd5e1;">Abhi V2.0 100% Free Live hai. Aapki support se V3 (Local GEO), V4 (Ads &amp; Reviews) aur V5 (YouTube SEO Studio) jald live honge.</span>
         </div>
         <a href="https://waqasmehmood.com/support" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="background:#e11d48; border-color:#e11d48; white-space:nowrap;">
           Support Project &hearts;
@@ -829,14 +874,14 @@
         <div class="spotlight-row">
           <div class="spotlight-text">
             <span class="spotlight-badge badge-ai">&#9679; LIVE IN V2.0 &bull; 1. EXECUTIVE OVERVIEW</span>
-            <h2 class="spotlight-title">5-Pillar Audit Score &amp; Actionable Optimization Matrix</h2>
+            <h2 class="spotlight-title">4-Pillar Audit Score &amp; Actionable Optimization Matrix</h2>
             <p class="spotlight-desc">
               Extension open karte hi aapko ek nazar me website ki complete SEO, AEO &amp; GEO health milti hai. Har pillar ka live score aur prioritized fix list instant ready hoti hai.
             </p>
             <ul class="spotlight-checklist">
               <li>
                 <span class="spotlight-check-icon">&#10003;</span>
-                <div><strong>Unified SEO, AEO &amp; GEO Gauges:</strong> Instant pillar-by-pillar score cards (On-Page, Technical, Off-Page, Local SEO, Ads &amp; Pixels).</div>
+                <div><strong>Unified SEO, AEO &amp; GEO Gauges:</strong> Instant pillar-by-pillar score cards (On-Page, Technical, Off-Page, Local SEO).</div>
               </li>
               <li>
                 <span class="spotlight-check-icon">&#10003;</span>
@@ -981,7 +1026,7 @@
               </li>
               <li>
                 <span class="spotlight-check-icon">&#10003;</span>
-                <div><strong>Authority &amp; Maps Signals:</strong> PA, DA, SS, RD, BL, Word Count, Place ID, CID &amp; Live Google Maps Competitor Benchmark.</div>
+                <div><strong>Live Extracted Metrics:</strong> SEO, TECH, SCHEMA, OUTBOUND, LINKS, Word Count, Place ID, CID &amp; Live Google Maps Competitor Benchmark.</div>
               </li>
               <li>
                 <span class="spotlight-check-icon">&#10003;</span>
