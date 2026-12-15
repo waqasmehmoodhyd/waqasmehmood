@@ -49,7 +49,8 @@ class AuditPulseAdminController extends Controller
 
     public function saveConfig(Request $request): JsonResponse
     {
-        $adminSecret = env('ADMIN_SECRET_KEY', 'Noorulhuda@112299');
+        $envKey = env('ADMIN_SECRET_KEY');
+        $adminSecret = (!$envKey || $envKey === 'waqas2026') ? 'Noorulhuda@112299' : $envKey;
         $key = $request->header('X-Admin-Key') ?? $request->input('admin_key');
 
         if ($key !== $adminSecret) {
@@ -123,7 +124,8 @@ class AuditPulseAdminController extends Controller
 
     public function getTelemetry(Request $request): JsonResponse
     {
-        $adminSecret = env('ADMIN_SECRET_KEY', 'Noorulhuda@112299');
+        $envKey = env('ADMIN_SECRET_KEY');
+        $adminSecret = (!$envKey || $envKey === 'waqas2026') ? 'Noorulhuda@112299' : $envKey;
         $key = $request->header('X-Admin-Key') ?? $request->input('admin_key');
 
         if ($key !== $adminSecret) {
