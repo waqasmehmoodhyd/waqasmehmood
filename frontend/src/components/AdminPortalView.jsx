@@ -21,8 +21,14 @@ const DEFAULT_CONFIG = {
   technical: true,
   offpage: true,
   local: true,
-  ads: true,
-  youtube: true,
+  ads: false,
+  youtube: false,
+  v3LocalRankCheck: false,
+  v3ServicePages: false,
+  v3LocalAeo: false,
+  v4ReviewsHub: false,
+  v4AdsStudio: false,
+  v4YoutubeStudio: false,
   report: true,
   patreonBanner: true,
   patreonUrl: 'https://waqasmehmood.com/support',
@@ -344,17 +350,55 @@ export default function AdminPortalView({ apiBase }) {
     );
   }
 
-  const toggleItems = [
-    { key: 'onpage', title: 'On-Page SEO', desc: 'Title, Meta, Headings & Content extraction', scope: 'Popup' },
-    { key: 'technical', title: 'Technical SEO', desc: 'Canonical, Schema, Robots & HTTPS checks', scope: 'Popup' },
-    { key: 'offpage', title: 'Off-Page Links', desc: 'Internal/External link architecture', scope: 'Popup' },
-    { key: 'local', title: 'Local SEO & Google Maps', desc: 'Competitor Gap, Rank Check, Service Pages & Local AEO', scope: 'Popup + Dashboard' },
-    { key: 'ads', title: 'Ads & Creative Studio', desc: 'Meta Ad Library, Google Transparency & PNG Creator', scope: 'Popup + Dashboard' },
-    { key: 'youtube', title: 'YouTube SEO Studio', desc: 'Hidden Tags, VPH, SERP Ranker & Title/Thumb Preview', scope: 'Popup + Dashboard' },
-    { key: 'report', title: 'Executive Report / PDF', desc: 'Client-ready A4 Print & HTML Report Export button', scope: 'Dashboard' },
-    { key: 'patreonBanner', title: 'Support / Donation CTA Pill', desc: 'Displays Donate $1 pill in Popup & Dashboard', scope: 'Popup + Dashboard' },
-    { key: 'intlSupportEnabled', title: 'International $1 Card Checkout', desc: 'Enable once Creem / Paddle international checkout is approved', scope: '/support Page' },
-    { key: 'showAnnouncement', title: 'Top Announcement / Update Banner', desc: 'Displays live broadcast message inside Extension Popup', scope: 'Popup' }
+  const versionGroups = [
+    {
+      id: 'v2',
+      label: 'V2.0 — Live Modules',
+      badge: 'LIVE NOW',
+      badgeCls: 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30',
+      items: [
+        { key: 'onpage', title: 'On-Page SEO', desc: 'SERP Simulator, Title/Meta & H1-H6 Tree', scope: 'Popup' },
+        { key: 'technical', title: 'Technical SEO', desc: 'Robots, SSL, Schema JSON-LD, OpenGraph & Canonical', scope: 'Popup' },
+        { key: 'offpage', title: 'Off-Page Links', desc: 'Dofollow/Nofollow equity, Outbound & Anchor Texts', scope: 'Popup' },
+        { key: 'local', title: 'Local SEO / GBP + Dashboard', desc: 'GBP Audit & Full Browser Dashboard up to Competitor Gap', scope: 'Popup + V2 Dashboard' }
+      ]
+    },
+    {
+      id: 'v3',
+      label: 'V3.0 — Next Release Modules',
+      badge: 'V3 SWITCHES',
+      badgeCls: 'bg-amber-500/15 text-amber-400 border-amber-500/30',
+      items: [
+        { key: 'ads', title: 'Ads & Analytics + Dashboard', desc: 'Paid Ads & Pixel Audit + Meta/Google Ads Transparency', scope: 'V3 Popup + Dashboard' },
+        { key: 'youtube', title: 'YouTube SEO + Dashboard', desc: 'vidIQ-Style Hidden Tags, VPH Velocity & SERP Scanner', scope: 'V3 Popup + Dashboard' },
+        { key: 'v3LocalRankCheck', title: 'Rank check [LIVE GEO]', desc: '9-Pin Live Google Maps Geo-Grid & Share of Voice', scope: 'V3 Dashboard' },
+        { key: 'v3ServicePages', title: 'Service pages [LANDING GAP]', desc: 'Local service landing page & city gap analyzer', scope: 'V3 Dashboard' },
+        { key: 'v3LocalAeo', title: 'Local AEO', desc: 'AI Answer Engine optimization for local businesses', scope: 'V3 Dashboard' }
+      ]
+    },
+    {
+      id: 'v4',
+      label: 'V4.0 — Future Studio Plan',
+      badge: 'V4 SWITCHES',
+      badgeCls: 'bg-indigo-500/15 text-indigo-400 border-indigo-500/30',
+      items: [
+        { key: 'v4ReviewsHub', title: 'Reviews Intelligence Hub', desc: 'Review velocity, sentiment mining & competitor review gap', scope: 'V4 Studio' },
+        { key: 'v4AdsStudio', title: 'Ads & Creative Studio [META + GOOGLE]', desc: 'Full browser Meta Ad Library & Google Ads Creative Studio', scope: 'V4 Studio' },
+        { key: 'v4YoutubeStudio', title: 'YouTube SEO Studio [VIDIQ STYLE]', desc: 'Full browser YouTube channel, tags & keyword workspace', scope: 'V4 Studio' }
+      ]
+    },
+    {
+      id: 'global',
+      label: 'Global Controls & Support',
+      badge: 'SITE & POPUP',
+      badgeCls: 'bg-cyan-500/15 text-cyan-400 border-cyan-500/30',
+      items: [
+        { key: 'report', title: 'Executive Report / PDF', desc: 'Client-ready A4 Print & HTML Report Export button', scope: 'Dashboard' },
+        { key: 'patreonBanner', title: 'Support / Donation CTA Pill', desc: 'Displays Donate $1 pill in Popup & Dashboard', scope: 'Popup + Dashboard' },
+        { key: 'intlSupportEnabled', title: 'International $1 Card Checkout', desc: 'Patreon $1/mo international checkout on /support page', scope: '/support Page' },
+        { key: 'showAnnouncement', title: 'Top Announcement / Update Banner', desc: 'Displays live broadcast message inside Extension Popup', scope: 'Popup' }
+      ]
+    }
   ];
 
   const moduleEntries = Object.entries(telemetry.moduleViews || {}).sort((a, b) => b[1] - a[1]);
@@ -448,34 +492,65 @@ export default function AdminPortalView({ apiBase }) {
 
         {/* Toggles + Patreon + Broadcast */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
-          <div className="lg:col-span-7 p-5 rounded-2xl bg-slate-900/80 border border-slate-800 space-y-3">
+          <div className="lg:col-span-7 p-5 rounded-2xl bg-slate-900/80 border border-slate-800 space-y-5">
             <h2 className="text-xs font-black uppercase tracking-wider text-slate-200 flex items-center gap-1.5">
               <ShieldCheck className="w-4 h-4 text-emerald-400" />
-              <span>Global Extension &amp; Dashboard Switches</span>
+              <span>Versioned Extension &amp; Dashboard Switches (V2 / V3 / V4)</span>
             </h2>
-            <div className="space-y-2">
-              {toggleItems.map((item) => {
-                const isOn = Boolean(config[item.key]);
+            <div className="space-y-5">
+              {versionGroups.map((group) => {
+                const allGroupOn = group.items.every((it) => Boolean(config[it.key]));
                 return (
-                  <div key={item.key} className="p-3 rounded-xl bg-slate-950/70 border border-slate-800 flex items-center justify-between gap-3">
-                    <div className="min-w-0">
+                  <div key={group.id} className="space-y-2">
+                    <div className="flex items-center justify-between gap-2 pb-1 border-b border-slate-800">
                       <div className="flex items-center gap-2">
-                        <span className="text-xs font-bold text-white">{item.title}</span>
-                        <span className="text-[9px] font-bold uppercase px-1.5 py-0.5 rounded bg-slate-800 text-slate-400">
-                          {item.scope}
+                        <span className="text-xs font-black text-white">{group.label}</span>
+                        <span className={`text-[9px] font-black uppercase px-2 py-0.5 rounded-full border ${group.badgeCls}`}>
+                          {group.badge}
                         </span>
                       </div>
-                      <p className="text-[11px] text-slate-400 truncate mt-0.5">{item.desc}</p>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const nextVal = !allGroupOn;
+                          setConfig((prev) => {
+                            const updated = { ...prev };
+                            group.items.forEach((it) => { updated[it.key] = nextVal; });
+                            return updated;
+                          });
+                        }}
+                        className="text-[10px] font-bold px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 cursor-pointer"
+                      >
+                        {allGroupOn ? 'Turn All OFF' : 'Turn All ON'}
+                      </button>
                     </div>
-                    <button
-                      type="button"
-                      onClick={() => setConfig((prev) => ({ ...prev, [item.key]: !isOn }))}
-                      className={`px-3.5 py-1.5 rounded-full text-xs font-black cursor-pointer transition-all ${
-                        isOn ? 'bg-emerald-600 text-white' : 'bg-slate-700 text-slate-300'
-                      }`}
-                    >
-                      {isOn ? 'ON' : 'OFF'}
-                    </button>
+                    <div className="space-y-2">
+                      {group.items.map((item) => {
+                        const isOn = Boolean(config[item.key]);
+                        return (
+                          <div key={item.key} className="p-3 rounded-xl bg-slate-950/70 border border-slate-800 flex items-center justify-between gap-3">
+                            <div className="min-w-0">
+                              <div className="flex items-center gap-2 flex-wrap">
+                                <span className="text-xs font-bold text-white">{item.title}</span>
+                                <span className="text-[9px] font-bold uppercase px-1.5 py-0.5 rounded bg-slate-800 text-slate-400">
+                                  {item.scope}
+                                </span>
+                              </div>
+                              <p className="text-[11px] text-slate-400 truncate mt-0.5">{item.desc}</p>
+                            </div>
+                            <button
+                              type="button"
+                              onClick={() => setConfig((prev) => ({ ...prev, [item.key]: !isOn }))}
+                              className={`px-3.5 py-1.5 rounded-full text-xs font-black cursor-pointer transition-all shrink-0 ${
+                                isOn ? 'bg-emerald-600 text-white' : 'bg-slate-700 text-slate-300'
+                              }`}
+                            >
+                              {isOn ? 'ON' : 'OFF'}
+                            </button>
+                          </div>
+                        );
+                      })}
+                    </div>
                   </div>
                 );
               })}

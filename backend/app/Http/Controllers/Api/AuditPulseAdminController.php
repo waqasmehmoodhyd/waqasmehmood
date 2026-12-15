@@ -16,8 +16,14 @@ class AuditPulseAdminController extends Controller
             'technical' => true,
             'offpage' => true,
             'local' => true,
-            'ads' => true,
-            'youtube' => true,
+            'ads' => false,
+            'youtube' => false,
+            'v3LocalRankCheck' => false,
+            'v3ServicePages' => false,
+            'v3LocalAeo' => false,
+            'v4ReviewsHub' => false,
+            'v4AdsStudio' => false,
+            'v4YoutubeStudio' => false,
             'report' => true,
             'patreonBanner' => true,
             'patreonUrl' => 'https://waqasmehmood.com/support',
@@ -61,7 +67,10 @@ class AuditPulseAdminController extends Controller
         }
 
         $payload = array_merge($this->defaultConfig(), $request->only([
-            'onpage', 'technical', 'offpage', 'local', 'ads', 'youtube', 'report',
+            'onpage', 'technical', 'offpage', 'local', 'ads', 'youtube',
+            'v3LocalRankCheck', 'v3ServicePages', 'v3LocalAeo',
+            'v4ReviewsHub', 'v4AdsStudio', 'v4YoutubeStudio',
+            'report',
             'patreonBanner', 'patreonUrl', 'patreonCtaText',
             'intlSupportEnabled', 'intlSupportUrl', 'pkAccountLabel', 'pkAccountNumber', 'pkIban',
             'showAnnouncement', 'announcementText', 'latestVersion', 'remoteConfigUrl'
