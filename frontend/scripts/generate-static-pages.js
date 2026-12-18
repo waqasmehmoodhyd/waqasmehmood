@@ -129,17 +129,18 @@ const renderFooter = () => `
     <div>
       <h3 class="text-slate-900 font-semibold text-sm mb-2.5">Local Catchment (Hyderabad & Surrounding)</h3>
       <ul class="space-y-1.5 text-xs mb-4">
-        <li><a href="/seo-expert-in-hyderabad#latifabad" class="hover:text-teal-600 flex items-center gap-1.5"><span class="text-teal-600">📍</span> Internet Marketing in Latifabad</a></li>
-        <li><a href="/seo-expert-in-hyderabad#qasimabad" class="hover:text-teal-600 flex items-center gap-1.5"><span class="text-teal-600">📍</span> SEO Services in Qasimabad</a></li>
-        <li><a href="/seo-expert-in-hyderabad#autobahn-saddar" class="hover:text-teal-600 flex items-center gap-1.5"><span class="text-teal-600">📍</span> Digital Agency in Saddar & Auto Bahn</a></li>
-        <li><a href="/seo-expert-in-hyderabad#kotri-jamshoro" class="hover:text-teal-600 flex items-center gap-1.5"><span class="text-teal-600">📍</span> Local SEO in Kotri & Jamshoro</a></li>
-        <li><a href="/seo-expert-in-hyderabad" class="text-teal-700 font-bold hover:underline flex items-center gap-1.5"><span class="text-teal-600">⭐</span> SEO Expert in Hyderabad (HQ)</a></li>
+        <li><a href="/locations/hyderabad#services" class="hover:text-teal-600 flex items-center gap-1.5"><span class="text-teal-600">📍</span> Internet Marketing in Latifabad</a></li>
+        <li><a href="/locations/hyderabad#areas" class="hover:text-teal-600 flex items-center gap-1.5"><span class="text-teal-600">📍</span> SEO Services in Qasimabad</a></li>
+        <li><a href="/locations/hyderabad#areas" class="hover:text-teal-600 flex items-center gap-1.5"><span class="text-teal-600">📍</span> Digital Agency in Saddar & Auto Bahn</a></li>
+        <li><a href="/locations/hyderabad#areas" class="hover:text-teal-600 flex items-center gap-1.5"><span class="text-teal-600">📍</span> Local SEO in Kotri & Jamshoro</a></li>
+        <li><a href="/locations/hyderabad" class="text-teal-700 font-bold hover:underline flex items-center gap-1.5"><span class="text-teal-600">⭐</span> SEO Expert in Hyderabad (HQ)</a></li>
       </ul>
       <h3 class="text-slate-900 font-semibold text-sm mb-2">Nationwide Client Services (Organic)</h3>
       <ul class="space-y-1 text-xs">
-        <li><a href="/locations/karachi" class="hover:text-teal-600 flex items-center gap-1.5"><span>🌐</span> SEO Consultant in Karachi</a></li>
-        <li><a href="/locations/lahore" class="hover:text-teal-600 flex items-center gap-1.5"><span>🌐</span> SEO Specialist in Lahore</a></li>
-        <li><a href="/locations/islamabad" class="hover:text-teal-600 flex items-center gap-1.5"><span>🌐</span> SEO Consultant in Islamabad</a></li>
+        <li><a href="/locations/karachi" class="hover:text-teal-600 flex items-center gap-1.5"><span>🌐</span> SEO Expert in Karachi</a></li>
+        <li><a href="/locations/lahore" class="hover:text-teal-600 flex items-center gap-1.5"><span>🌐</span> SEO Services in Lahore</a></li>
+        <li><a href="/locations/islamabad" class="hover:text-teal-600 flex items-center gap-1.5"><span>🌐</span> SEO Services in Islamabad &amp; Rawalpindi</a></li>
+        <li><a href="/seo-services-dubai" class="hover:text-teal-600 flex items-center gap-1.5"><span>🌐</span> Dubai SEO Expert &amp; UAE Services</a></li>
         <li><a href="/contact" class="hover:text-teal-600 font-semibold text-teal-700">Request Custom SEO Audit &rarr;</a></li>
       </ul>
     </div>
@@ -190,18 +191,18 @@ function generatePageHtml(options) {
   html = html.replace(/<title>.*?<\/title>/s, () => `<title>${title}</title>`);
   html = html.replace(/<meta name="title" content=".*?" \/>/s, () => `<meta name="title" content="${title}" />`);
   html = html.replace(/<meta property="og:title" content=".*?" \/>/s, () => `<meta property="og:title" content="${title}" />`);
-  html = html.replace(/<meta property="twitter:title" content=".*?" \/>/s, () => `<meta property="twitter:title" content="${title}" />`);
+  html = html.replace(/<meta (name|property)="twitter:title" content=".*?" \/>/s, () => `<meta name="twitter:title" content="${title}" />`);
 
   // 2. Replace Description
   html = html.replace(/<meta name="description" content=".*?" \/>/s, () => `<meta name="description" content="${description}" />`);
   html = html.replace(/<meta property="og:description" content=".*?" \/>/s, () => `<meta property="og:description" content="${description}" />`);
-  html = html.replace(/<meta property="twitter:description" content=".*?" \/>/s, () => `<meta property="twitter:description" content="${description}" />`);
+  html = html.replace(/<meta (name|property)="twitter:description" content=".*?" \/>/s, () => `<meta name="twitter:description" content="${description}" />`);
 
   // 3. Replace Canonical & OG URL (Self-referencing!)
-  const fullCanonicalUrl = `https://waqasmehmood.com${canonicalPath === '/' ? '' : canonicalPath}`;
+  const fullCanonicalUrl = `https://waqasmehmood.com${canonicalPath === '/' ? '/' : canonicalPath}`;
   html = html.replace(/<link rel="canonical" href=".*?" \/>/s, () => `<link rel="canonical" href="${fullCanonicalUrl}" />`);
   html = html.replace(/<meta property="og:url" content=".*?" \/>/s, () => `<meta property="og:url" content="${fullCanonicalUrl}" />`);
-  html = html.replace(/<meta property="twitter:url" content=".*?" \/>/s, () => `<meta property="twitter:url" content="${fullCanonicalUrl}" />`);
+  html = html.replace(/<meta (name|property)="twitter:url" content=".*?" \/>/s, () => `<meta name="twitter:url" content="${fullCanonicalUrl}" />`);
 
   // 4. Replace Robots
   html = html.replace(/<meta name="robots" content=".*?" \/>/s, `<meta name="robots" content="${robots}" />`);
@@ -269,9 +270,6 @@ function writeRouteFile(routePath, htmlContent) {
   }
 
   fs.writeFileSync(targetPath, htmlContent, 'utf8');
-  if (routePath === '/privacy') {
-    fs.writeFileSync(path.join(DIST_DIR, 'privacy.html'), htmlContent, 'utf8');
-  }
 }
 
 console.log('--- Starting Waqas Mehmood SSG & Pre-Rendering Engine ---');
@@ -289,18 +287,18 @@ const homeHtml = `
     <div class="lg:col-span-7 space-y-6 text-left">
       <div class="inline-flex items-center gap-2 text-teal-700 font-semibold text-xs sm:text-sm tracking-wide">
         <span class="w-2 h-2 rounded-full bg-teal-500 animate-pulse"></span>
-        <span>SEO &amp; Internet Marketing Specialist</span>
+        <span>Best SEO Expert in Pakistan &amp; Growth Engineer</span>
         <span class="text-teal-500/60">•</span>
-        <span>Hyderabad, Sindh</span>
+        <span>Pakistan &amp; Global</span>
       </div>
 
       <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-[1.12]">
-        SEO &amp; Internet Marketing Expert in <br class="hidden sm:inline" />
-        <span class="bg-gradient-to-r from-teal-600 via-teal-700 to-emerald-700 bg-clip-text text-transparent">Hyderabad, Sindh</span>
+        Waqas Mehmood — Best SEO Expert in <br class="hidden sm:inline" />
+        <span class="bg-gradient-to-r from-teal-600 via-teal-700 to-emerald-700 bg-clip-text text-transparent">Pakistan &amp; Growth Engineer</span>
       </h1>
 
       <p class="text-sm sm:text-base text-slate-600 max-w-2xl leading-relaxed">
-        Waqas Mehmood is a premier internet marketing and SEO specialist based in Latifabad, Hyderabad, Sindh. Providing end-to-end <strong class="seo-focus-keyword">SEO Services</strong>, dedicated <strong class="seo-focus-keyword">Local SEO</strong> Google Maps 3-Pack domination, technical audits, and high-ROAS Google Ads (PPC) for businesses in Hyderabad, Karachi, and nationwide.
+        Hire <strong class="seo-focus-keyword">Waqas Mehmood</strong>, a senior <strong class="seo-focus-keyword">SEO expert in Pakistan</strong> and full-stack growth engineer. Delivering developer-led <a href="/seo-services" class="text-teal-700 font-semibold hover:underline">SEO services in Pakistan</a>, <a href="/local-seo-services" class="text-teal-700 font-semibold hover:underline">local SEO expert</a> Google Maps 3-Pack domination, <a href="/technical-seo-services" class="text-teal-700 font-semibold hover:underline">technical SEO audits</a>, and certified <a href="/google-ads-management" class="text-teal-700 font-semibold hover:underline">Google Ads management</a> across <a href="/locations/hyderabad" class="text-teal-700 font-semibold hover:underline">Hyderabad</a>, <a href="/locations/karachi" class="text-teal-700 font-semibold hover:underline">Karachi</a>, <a href="/locations/lahore" class="text-teal-700 font-semibold hover:underline">Lahore</a>, <a href="/locations/islamabad" class="text-teal-700 font-semibold hover:underline">Islamabad</a>, and <a href="/seo-services-dubai" class="text-teal-700 font-semibold hover:underline">Dubai/UAE</a>.
       </p>
 
       <div class="pt-1">
@@ -669,8 +667,8 @@ const homeHtml = `
 
 writeRouteFile('/', generatePageHtml({
   path: '/',
-  title: 'Waqas Mehmood - SEO & Internet Marketing Expert in Hyderabad',
-  description: 'Waqas Mehmood is a senior SEO specialist in Latifabad, Hyderabad. Dominating Google Maps 3-Pack rankings, technical audits, and high-ROAS PPC campaigns.',
+  title: 'Waqas Mehmood — Best SEO Expert in Pakistan & Growth Engineer',
+  description: 'Hire Waqas Mehmood, a top SEO expert in Pakistan & Growth Engineer. Proven SEO services, Local SEO Google Maps 3-Pack, technical audits & high-ROAS Google Ads.',
   contentHtml: homeHtml
 }));
 generatedRoutes.push('/');
@@ -791,6 +789,16 @@ for (const sp of SERVICE_PAGES_LIST) {
     <a href="https://wa.me/923033111126" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-full font-bold text-sm bg-slate-900 hover:bg-slate-800 text-white transition-all">WhatsApp: +92 303 3111126</a>
   </div>
 </section>
+<nav aria-label="Table of Contents" class="mb-10 p-5 rounded-2xl bg-slate-50 border border-slate-200">
+  <div class="text-xs font-mono font-bold uppercase tracking-wider text-teal-700 mb-2">Table of Contents — Quick Jump</div>
+  <ul class="flex flex-wrap gap-x-6 gap-y-2 text-xs font-semibold text-slate-700">
+    <li><a href="#deliverables" class="hover:text-teal-600 hover:underline">1. Core Deliverables</a></li>
+    <li><a href="#process" class="hover:text-teal-600 hover:underline">2. Execution Process</a></li>
+    <li><a href="#tools" class="hover:text-teal-600 hover:underline">3. Free Diagnostic Tools &amp; Guides</a></li>
+    <li><a href="#references" class="hover:text-teal-600 hover:underline">4. Official Standards &amp; City Coverage</a></li>
+    <li><a href="#faq" class="hover:text-teal-600 hover:underline">5. Frequently Asked Questions</a></li>
+  </ul>
+</nav>
 <section class="mb-12 space-y-6">
   <h2 id="deliverables" class="text-2xl sm:text-3xl font-black text-slate-900">${sp.focusKeyword}: Core Deliverables</h2>
   <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -814,19 +822,27 @@ for (const sp of SERVICE_PAGES_LIST) {
     `).join('')}
   </div>
 </section>
-<section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+<section id="tools" class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
   <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-3">
     <h3 class="text-sm font-bold text-slate-900">Free In-House Diagnostic Tools</h3>
     <ul class="space-y-2 text-xs font-bold text-teal-700">
       ${sp.relatedTools.map(t => `<li><a href="${t.url}" class="hover:underline">${t.title} &rarr;</a></li>`).join('')}
+      <li><a href="/detailed-seo-ai" class="hover:underline">Detailed SEO &amp; AI Engine — Free SEO Chrome Extension &rarr;</a></li>
     </ul>
   </div>
   <div class="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm space-y-3">
     <h3 class="text-sm font-bold text-slate-900">Related Engineering Playbooks</h3>
     <ul class="space-y-2 text-xs font-bold text-teal-700">
       ${sp.relatedBlogs.map(b => `<li><a href="${b.url}" class="hover:underline">${b.title} &rarr;</a></li>`).join('')}
+      <li><a href="/all-tools" class="hover:underline">Explore All 25+ Free SEO &amp; AI Audit Tools &rarr;</a></li>
     </ul>
   </div>
+</section>
+<section id="references" class="mb-12 p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
+  <h2 class="text-lg font-bold text-slate-900">Compliance Standards &amp; Regional Service Coverage</h2>
+  <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+    All ${sp.focusKeyword} strictly follow <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" target="_blank" rel="noopener noreferrer" class="text-teal-700 font-semibold hover:underline">Google Search Central SEO Starter Guidelines</a>, <a href="https://web.dev/articles/vitals" target="_blank" rel="noopener noreferrer" class="text-teal-700 font-semibold hover:underline">Web.dev Core Web Vitals</a>, and <a href="https://schema.org/" target="_blank" rel="noopener noreferrer" class="text-teal-700 font-semibold hover:underline">Schema.org structured data standards</a>. Available across <a href="/locations/hyderabad" class="text-teal-700 font-semibold hover:underline">Hyderabad</a>, <a href="/locations/karachi" class="text-teal-700 font-semibold hover:underline">Karachi</a>, <a href="/locations/lahore" class="text-teal-700 font-semibold hover:underline">Lahore</a>, <a href="/locations/islamabad" class="text-teal-700 font-semibold hover:underline">Islamabad &amp; Rawalpindi</a>, and <a href="/seo-services-dubai" class="text-teal-700 font-semibold hover:underline">Dubai/UAE</a>.
+  </p>
 </section>
 <section class="space-y-4 mb-12">
   <h2 id="faq" class="text-2xl font-black text-slate-900">Frequently Asked Questions — ${sp.focusKeyword}</h2>
@@ -1159,12 +1175,12 @@ const allToolsHtml = `
 </nav>
 <section class="mb-16">
   <h1 class="text-3xl md:text-5xl font-black text-white tracking-tight mb-6">
-    35 Free SEO Tools & Digital Analyzers
+    25+ Free SEO Tools &amp; AI Audit Analyzers Online
   </h1>
   <p class="text-base md:text-lg text-slate-300 max-w-3xl mb-8 leading-relaxed">
-    Explore 35 native, high-performance SEO and digital marketing tools developed by Waqas Mehmood. Free forever, zero third-party API dependencies, with instant live DOM parsing.
+    Explore 25+ native <strong class="seo-focus-keyword">free SEO tools online</strong> and AI search analyzers developed by Waqas Mehmood. Run instant <a href="/tools/ai-aeo-geo-analyzer" class="text-cyan-400 hover:underline">free AI AEO &amp; GEO analysis</a>, <a href="/tools/nap-consistency-checker" class="text-cyan-400 hover:underline">NAP consistency checks</a>, <a href="/tools/local-seo-audit-tool" class="text-cyan-400 hover:underline">local SEO audits</a>, <a href="/tools/website-crawler" class="text-cyan-400 hover:underline">website SEO crawling</a>, or install our <a href="/detailed-seo-ai" class="text-cyan-400 hover:underline">free SEO Chrome extension</a>.
   </p>
-  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
     <a href="/on-page-seo" class="p-6 rounded-2xl bg-slate-900/70 border border-slate-800 hover:border-cyan-500/50 transition-all">
       <h2 class="font-bold text-cyan-400 mb-1">One-Page SEO (11)</h2>
       <p class="text-xs text-slate-400">Keyword density, meta tags, SERP preview, headings, word counter, AI bot audit.</p>
@@ -1182,13 +1198,27 @@ const allToolsHtml = `
       <p class="text-xs text-slate-400">Local rank, Google Business Profile audit, NAP consistency checker.</p>
     </a>
   </div>
+  <div class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800">
+    <h2 class="text-lg font-bold text-white mb-3">Most Popular Free SEO &amp; AI Tools</h2>
+    <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 text-xs font-semibold text-cyan-400">
+      <li><a href="/detailed-seo-ai" class="hover:underline">Detailed SEO &amp; AI Engine — Free SEO Chrome Extension &rarr;</a></li>
+      <li><a href="/tools/ai-aeo-geo-analyzer" class="hover:underline">Free AI AEO &amp; GEO Analyzer &rarr;</a></li>
+      <li><a href="/tools/nap-consistency-checker" class="hover:underline">Free NAP Consistency Checker &rarr;</a></li>
+      <li><a href="/tools/local-seo-audit-tool" class="hover:underline">Free Local SEO Audit Tool &rarr;</a></li>
+      <li><a href="/tools/website-crawler" class="hover:underline">Free Website SEO Crawler &rarr;</a></li>
+      <li><a href="/tools/gmb-review-response-generator" class="hover:underline">Free AI GMB Review Response Generator &rarr;</a></li>
+      <li><a href="/tools/schema-generator" class="hover:underline">Free JSON-LD Schema Generator &rarr;</a></li>
+      <li><a href="/tools/schema-markup-validator" class="hover:underline">Free Schema Markup Validator &rarr;</a></li>
+      <li><a href="/tools/roas-calculator" class="hover:underline">Free Google Ads ROAS Calculator &rarr;</a></li>
+    </ul>
+  </div>
 </section>
 `;
 
 writeRouteFile('/all-tools', generatePageHtml({
   path: '/all-tools',
-  title: '35 Free SEO Tools & Digital Analyzers | Waqas Mehmood',
-  description: 'Run 35 free in-house SEO tools covering On Page SEO, Off Page SEO, Technical SEO, Local SEO, and AI Tools. 100% free with zero third-party dependencies!',
+  title: '25+ Free SEO & AI Audit Tools Online | Waqas Mehmood',
+  description: 'Use 25+ free SEO tools online: AI AEO/GEO analyzer, NAP consistency checker, local SEO audit, website crawler, JSON-LD schema & free SEO Chrome extension.',
   contentHtml: allToolsHtml
 }));
 generatedRoutes.push('/all-tools');
@@ -1564,7 +1594,17 @@ for (const [slug, city] of Object.entries(CITIES_DATA)) {
     </div>
   </div>
 
-  <section class="p-8 rounded-2xl bg-slate-900/80 border border-slate-800 mb-10">
+  <nav aria-label="Table of Contents" class="mb-8 p-5 rounded-2xl bg-slate-900/70 border border-slate-800">
+    <div class="text-xs font-mono font-bold uppercase tracking-wider text-cyan-400 mb-2">Table of Contents — ${city.cityName} SEO Guide</div>
+    <ul class="flex flex-wrap gap-x-6 gap-y-2 text-xs font-semibold text-slate-300">
+      <li><a href="#services" class="hover:text-cyan-400 hover:underline">1. SEO Services in ${city.cityName}</a></li>
+      <li><a href="#areas" class="hover:text-cyan-400 hover:underline">2. Commercial Hubs Covered</a></li>
+      <li><a href="#faq" class="hover:text-cyan-400 hover:underline">3. ${city.cityName} SEO FAQs</a></li>
+      <li><a href="/tools/local-seo-audit-tool" class="hover:text-cyan-400 hover:underline">4. Free Local SEO Audit Tool &rarr;</a></li>
+    </ul>
+  </nav>
+
+  <section id="services" class="p-8 rounded-2xl bg-slate-900/80 border border-slate-800 mb-10">
     <h2 class="text-xl md:text-2xl font-bold text-white mb-4">
       Local SEO Services in ${city.cityName}, ${city.province}
     </h2>
@@ -1577,15 +1617,19 @@ for (const [slug, city] of Object.entries(CITIES_DATA)) {
       `).join('')}
     </ul>
 
-    <h3 class="text-sm font-mono uppercase text-slate-400 font-bold mb-3 tracking-wider">Key Neighborhoods & Commercial Hubs Covered</h3>
+    <h3 id="areas" class="text-sm font-mono uppercase text-slate-400 font-bold mb-3 tracking-wider">Key Neighborhoods &amp; Commercial Hubs Covered</h3>
     <div class="flex flex-wrap gap-2 mb-8">
       ${city.localAreas.map(a => `
         <span class="px-3 py-1 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-300">${a}</span>
       `).join('')}
     </div>
 
+    <p class="text-xs text-slate-400 leading-relaxed mb-8">
+      Need broader coverage? Explore our nationwide <a href="/seo-services" class="text-cyan-400 hover:underline">SEO services in Pakistan</a>, <a href="/local-seo-services" class="text-cyan-400 hover:underline">local SEO expert services</a>, <a href="/google-ads-management" class="text-cyan-400 hover:underline">Google Ads management</a>, or test your listing against <a href="https://support.google.com/business/answer/3038177" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline">Google Business Profile guidelines</a> using our <a href="/tools/nap-consistency-checker" class="text-cyan-400 hover:underline">free NAP consistency checker</a>.
+    </p>
+
     ${city.faqs && city.faqs.length > 0 ? `
-      <h3 class="text-lg font-bold text-white mb-4">${city.cityName} Local SEO FAQs</h3>
+      <h3 id="faq" class="text-lg font-bold text-white mb-4">${city.cityName} Local SEO FAQs</h3>
       <div class="space-y-4">
         ${city.faqs.map(f => `
           <div class="p-4 rounded-xl bg-slate-950/60 border border-slate-800/80">
