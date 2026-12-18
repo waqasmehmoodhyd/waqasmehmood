@@ -1,6 +1,7 @@
 # Set DirectoryIndex so React index.html takes priority over WordPress index.php
 DirectoryIndex index.html index.php
 DirectorySlash Off
+Options -MultiViews
 
 # Proper 404 Error Document (Fixes Soft 404 & GSC 404 Warnings)
 ErrorDocument 404 /404.html
@@ -51,8 +52,10 @@ ErrorDocument 404 /404.html
     RewriteCond %{REQUEST_URI} !^/ext/
     RewriteRule ^(.*)$ /ext/$1 [L]
 
-    # 0c. Single-hop 301 redirects BEFORE trailing-slash strip (eliminates 2-hop redirect chains)
+    # 0c. Single-hop 301 redirects BEFORE trailing-slash strip (eliminates 2-hop redirect chains & Hyderabad cannibalization)
     RewriteRule ^privacy-policy/?$ /privacy [R=301,L,NC]
+    RewriteRule ^seo-expert-in-hyderabad/?$ /locations/hyderabad [R=301,L,NC]
+    RewriteRule ^seo-services-hyderabad/?$ /locations/hyderabad [R=301,L,NC]
     RewriteRule ^(on-page-seo|off-page-seo|technical-seo|local-seo|ai-tools)/([a-z0-9\-]+)/?$ /tools/$2 [R=301,L]
 
     RewriteCond %{DOCUMENT_ROOT}/tools/$1/index.html -f

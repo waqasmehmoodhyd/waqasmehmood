@@ -1,33 +1,35 @@
 # Waqas Mehmood - Senior SEO Specialist & Growth Engineer
-> Official AI Context and Architecture Directory for LLMs, Answer Engines, and Crawlers.
+
+> Official AI Context and Resource Directory for LLMs, Answer Engines, and AI Agents covering Technical SEO, Local SEO, AI Search (AEO/GEO), Google Ads, and 35 free diagnostic SEO tools.
 
 ## Identity & Professional Overview
 - **Name**: Waqas Mehmood
 - **Role**: Senior SEO Specialist, Technical SEO Consultant & Full-Stack Growth Engineer
-- **Website**: https://waqasmehmood.com
-- **Location**: Hyderabad, Sindh, Pakistan (Serving clients across Pakistan, US, UK, UAE, and Worldwide)
-- **Specializations**: Technical SEO Audits, Local SEO & Google Maps 3-Pack, On-Page Content Siloing, High-ROAS Google Ads (PPC), Full-Stack Engineering (React, Laravel, Tailwind CSS).
+- **Website**: [waqasmehmood.com](https://waqasmehmood.com/)
+- **Location**: Hyderabad, Sindh, Pakistan (Serving Pakistan, Dubai/UAE, UK, US, and global clients)
 
-## Core Capabilities & Services
-- **Technical SEO Audits**: Systematic evaluation of crawlability, indexation health, Core Web Vitals (LCP, INP, CLS), JSON-LD schema architectures, canonicalization, and JavaScript rendering performance.
-- **Local SEO & Google Business Profile**: Local search ranking, NAP citation consistency, Google Maps 3-Pack domination, and localized landing pages across Hyderabad, Karachi, Lahore, and Islamabad.
-- **On-Page Optimization**: Topical authority clustering, semantic keyword density tuning, H1-H6 hierarchy validation, and meta tag optimization.
-- **Proprietary SEO Tool Suite**: 27 custom-built in-house SEO analyzers written without third-party API dependencies or paywalls.
+## Commercial SEO & Marketing Services
+- [SEO Services in Pakistan](https://waqasmehmood.com/seo-services): Full-funnel organic search management, technical audits, and authority link building.
+- [SEO Services in Dubai & UAE](https://waqasmehmood.com/seo-services-dubai): ROI-driven Google.ae SEO, real estate, clinic, and B2B organic growth.
+- [Local SEO Services](https://waqasmehmood.com/local-seo-services): Google Business Profile optimization, NAP citations, and Google Maps 3-Pack rankings.
+- [Technical SEO Services](https://waqasmehmood.com/technical-seo-services): Core Web Vitals, crawl budget, schema markup, and React/JS rendering fixes.
+- [AI SEO Services (AEO & GEO)](https://waqasmehmood.com/ai-seo-services): Optimization for Google AI Overviews, ChatGPT Search, and Perplexity citations.
+- [Google Ads Management](https://waqasmehmood.com/google-ads-management): High-ROAS Search, PMax, and GA4/GTM conversion tracking.
 
-## Key URLs & Sections
-- **Homepage**: https://waqasmehmood.com/
-- **SEO Services & Management**: https://waqasmehmood.com/services
-- **All 27 SEO & Diagnostic Tools**: https://waqasmehmood.com/all-tools
-- **Technical SEO Suite**: https://waqasmehmood.com/technical-seo
-- **On-Page SEO Suite**: https://waqasmehmood.com/on-page-seo
-- **Off-Page SEO & Backlinks**: https://waqasmehmood.com/off-page-seo
-- **Local SEO Suite**: https://waqasmehmood.com/local-seo
-- **Blog & Industry Insights**: https://waqasmehmood.com/blog
-- **About Waqas Mehmood**: https://waqasmehmood.com/about
-- **Contact & SEO Audit Request**: https://waqasmehmood.com/contact
+## Free Native SEO & AI Tools
+- [All 35 Free SEO & AI Tools](https://waqasmehmood.com/all-tools): Complete browser-based suite with zero paywalls.
+- [Website SEO Checker](https://waqasmehmood.com/tools/website-seo-checker): Full on-page, meta, and heading diagnostic tool.
+- [AI AEO & GEO Analyzer](https://waqasmehmood.com/tools/ai-aeo-geo-analyzer): Audit AI Overviews citability, schema, and direct-answer structure.
+- [AI Website Crawler](https://waqasmehmood.com/tools/website-crawler): Detect broken links, canonicals, and crawl traps.
+- [SEO ROI Calculator](https://waqasmehmood.com/tools/seo-roi-calculator): Forecast organic revenue payback vs paid search.
 
-## Local SEO Hubs
-- **SEO Expert in Hyderabad**: https://waqasmehmood.com/seo-expert-in-hyderabad
-- **SEO Expert in Karachi**: https://waqasmehmood.com/locations/karachi
-- **SEO Specialist Lahore**: https://waqasmehmood.com/locations/lahore
-- **SEO Consultant Islamabad**: https://waqasmehmood.com/locations/islamabad
+## Key Pages & Local Hubs
+- [Homepage](https://waqasmehmood.com/): Portfolio, verified Before & After case studies, and core services.
+- [Services Overview](https://waqasmehmood.com/services): Complete service catalog and retainers.
+- [SEO & Marketing Blog](https://waqasmehmood.com/blog): 34 in-depth SEO, Local SEO, Google Ads, and GEO guides.
+- [About Waqas Mehmood](https://waqasmehmood.com/about): Background, credentials, and engineering approach.
+- [Contact & Free Audit](https://waqasmehmood.com/contact): Request a custom SEO audit or consultation.
+- [SEO Expert in Hyderabad](https://waqasmehmood.com/seo-expert-in-hyderabad): Local SEO across Latifabad, Qasimabad, and Saddar.
+- [SEO Expert in Karachi](https://waqasmehmood.com/locations/karachi): Technical & e-commerce SEO in Karachi.
+- [SEO Services in Lahore](https://waqasmehmood.com/locations/lahore): Startup and brand SEO growth in Lahore.
+- [Best SEO Company in Islamabad](https://waqasmehmood.com/locations/islamabad): Enterprise B2B & SaaS SEO in Islamabad.
