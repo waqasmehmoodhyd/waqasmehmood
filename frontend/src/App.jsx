@@ -61,7 +61,6 @@ const PrivacyView = lazy(() => import('./components/PrivacyView.jsx'));
 const GmbAiToolsSuite = lazy(() => import('./components/GmbAiToolsSuite.jsx'));
 const ServiceLandingView = lazy(() => import('./components/ServiceLandingView.jsx'));
 import BeforeAfterCaseSlider from './components/BeforeAfterCaseSlider.jsx';
-import { BLOG_POSTS, getMergedBlogPosts } from './data/blogData.js';
 import { SERVICE_PAGES_LIST, SERVICE_PAGES_MAP } from './data/servicePagesData.js';
 
 const API_BASE = (typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'))
@@ -180,16 +179,32 @@ export default function App() {
   const [openToolsFaq, setOpenToolsFaq] = useState(0);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeBlogPostSlug, setActiveBlogPostSlug] = useState('local-seo-hyderabad-sindh-google-maps');
+  const [blogPostsIndex, setBlogPostsIndex] = useState([]);
 
-  // Smart Geo-Personalization State (Option A: Client-Side Personalized Geo-Banner)
+  useEffect(() => {
+    if ((searchOpen || location.pathname.startsWith('/blog')) && blogPostsIndex.length === 0) {
+      import('./data/blogData.js').then((m) => setBlogPostsIndex(m.getMergedBlogPosts()));
+    }
+  }, [searchOpen, location.pathname, blogPostsIndex.length]);
+
+  // Smart Geo-Personalization State (Synchronous init -> Zero CLS layout shift)
   const [detectedCity, setDetectedCity] = useState(() => {
     if (typeof window !== 'undefined') {
       try {
         const cached = sessionStorage.getItem('wm_detected_city');
         if (cached) return JSON.parse(cached);
-      } catch (e) {}
+        const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+        let cityData = { name: 'Karachi', slug: 'karachi', country: 'Pakistan' };
+        if (tz.includes('Dubai') || tz.includes('Muscat')) {
+          cityData = { name: 'Dubai', slug: 'karachi', country: 'UAE' };
+        }
+        sessionStorage.setItem('wm_detected_city', JSON.stringify(cityData));
+        return cityData;
+      } catch {
+        return { name: 'Karachi', slug: 'karachi', country: 'Pakistan' };
+      }
     }
-    return null;
+    return { name: 'Karachi', slug: 'karachi', country: 'Pakistan' };
   });
   const [geoBannerDismissed, setGeoBannerDismissed] = useState(() => {
     if (typeof window !== 'undefined') {
@@ -624,7 +639,7 @@ export default function App() {
     const existingBlogSchema = document.getElementById('blog-post-schema');
     if (canonicalPath.startsWith('/blog/')) {
       const postSlug = canonicalPath.replace('/blog/', '');
-      const post = BLOG_POSTS.find(p => p.slug === postSlug);
+      const post = blogPostsIndex.find(p => p.slug === postSlug);
       if (post) {
         const blogSchemaData = {
           "@context": "https://schema.org",
@@ -919,7 +934,7 @@ export default function App() {
     });
 
     // 5. In-Depth Blog Articles & Case Studies
-    BLOG_POSTS.forEach(post => {
+    blogPostsIndex.forEach(post => {
       list.push({
         id: `blog-${post.slug}`,
         category: 'Blog Articles',
@@ -937,7 +952,7 @@ export default function App() {
     });
 
     return list;
-  }, [allToolsList]);
+  }, [allToolsList, blogPostsIndex]);
 
   // Filtered live search results
   const filteredSearchResults = useMemo(() => {
@@ -1191,25 +1206,26 @@ export default function App() {
       );
     } else if (cleanPath.startsWith('/blog/')) {
       const slug = cleanPath.replace('/blog/', '');
-      const allPosts = getMergedBlogPosts();
-      const matchedPost = allPosts.find(p => p.slug === slug);
-      if (matchedPost) {
-        setActiveBlogPostSlug(slug);
-        setActiveTab('blog-post');
-        updateSeoMetadata(
-          `${matchedPost.seoTitle || matchedPost.title} | Waqas Mehmood`,
-          matchedPost.seoDesc || matchedPost.excerpt,
-          `/blog/${matchedPost.slug}`
-        );
-      } else {
-        setActiveTab('not-found');
-        updateSeoMetadata(
-          '404: Article Not Found | Waqas Mehmood',
-          'The requested blog article could not be found.',
-          cleanPath,
-          true
-        );
-      }
+      setActiveBlogPostSlug(slug);
+      setActiveTab('blog-post');
+      import('./data/blogData.js').then((m) => {
+        const matchedPost = m.getMergedBlogPosts().find(p => p.slug === slug);
+        if (matchedPost) {
+          updateSeoMetadata(
+            `${matchedPost.seoTitle || matchedPost.title} | Waqas Mehmood`,
+            matchedPost.seoDesc || matchedPost.excerpt,
+            `/blog/${matchedPost.slug}`
+          );
+        } else {
+          setActiveTab('not-found');
+          updateSeoMetadata(
+            '404: Article Not Found | Waqas Mehmood',
+            'The requested blog article could not be found.',
+            cleanPath,
+            true
+          );
+        }
+      });
     } else {
       // Check if it's a legacy tool URL (either root /slug or old pillar-prefixed /local-seo/slug)
       const potentialToolSlug = cleanPath
@@ -1522,20 +1538,7 @@ export default function App() {
       }
     } catch (e) {}
 
-    // 3. Zero-network timezone-based regional detection (0ms, zero CORS errors)
-    try {
-      const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
-      let cityData = { name: 'Karachi', slug: 'karachi', country: 'Pakistan' };
-      if (tz.includes('Dubai') || tz.includes('Muscat')) {
-        cityData = { name: 'Dubai', slug: 'karachi', country: 'UAE' };
-      } else if (tz.includes('Karachi')) {
-        cityData = { name: 'Karachi', slug: 'karachi', country: 'Pakistan' };
-      }
-      setDetectedCity(cityData);
-      sessionStorage.setItem('wm_detected_city', JSON.stringify(cityData));
-    } catch {
-      // Ignore storage errors
-    }
+    // Geo detection already initialized synchronously in useState for zero CLS
   }, []);
 
   // Admin Login handler (Password: waqas2026)
@@ -2495,7 +2498,7 @@ export default function App() {
                   <BookOpen className="w-4 h-4 text-cyan-400" />
                   <span className="font-extrabold text-white text-sm">SEO &amp; AI Blog</span>
                 </div>
-                <span className="px-2 py-0.5 rounded-full bg-cyan-500/20 text-cyan-300 text-[10px] font-mono font-bold">{BLOG_POSTS.length} Articles</span>
+                <span className="px-2 py-0.5 rounded-full bg-cyan-500/20 text-cyan-300 text-[10px] font-mono font-bold">{blogPostsIndex.length || 34} Articles</span>
               </Link>
               <Link 
                 to="/services"
