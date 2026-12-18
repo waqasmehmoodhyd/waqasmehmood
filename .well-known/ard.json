@@ -1,71 +1,16 @@
 {
-  "version": "1.0",
-  "name": "Waqas Mehmood — SEO & Growth Engineering",
-  "description": "Agentic Resource Discovery manifest for Waqas Mehmood's SEO services, 35 free diagnostic tools, and technical SEO knowledge base.",
-  "url": "https://waqasmehmood.com",
-  "provider": {
-    "name": "Waqas Mehmood",
-    "url": "https://waqasmehmood.com/about",
-    "contact": "https://waqasmehmood.com/contact"
-  },
-  "documentation": "https://waqasmehmood.com/llms.txt",
-  "sitemap": "https://waqasmehmood.com/sitemap.xml",
-  "resources": [
+  "specVersion": "1.0",
+  "entries": [
     {
-      "id": "seo-services-pakistan",
-      "name": "SEO Services in Pakistan",
-      "type": "service",
-      "url": "https://waqasmehmood.com/seo-services",
-      "description": "Full-funnel organic search management, technical SEO audits, and authority link building."
-    },
-    {
-      "id": "seo-services-dubai",
-      "name": "SEO Services in Dubai & UAE",
-      "type": "service",
-      "url": "https://waqasmehmood.com/seo-services-dubai",
-      "description": "Commercial SEO, Google.ae rankings, and Local Map Pack growth for UAE businesses."
-    },
-    {
-      "id": "local-seo-services",
-      "name": "Local SEO Services",
-      "type": "service",
-      "url": "https://waqasmehmood.com/local-seo-services",
-      "description": "Google Business Profile optimization, NAP citations, and Google Maps 3-Pack rankings."
-    },
-    {
-      "id": "technical-seo-services",
-      "name": "Technical SEO Services",
-      "type": "service",
-      "url": "https://waqasmehmood.com/technical-seo-services",
-      "description": "Core Web Vitals, crawlability, schema markup, and JavaScript rendering optimization."
-    },
-    {
-      "id": "ai-seo-services",
-      "name": "AI SEO Services (AEO & GEO)",
-      "type": "service",
-      "url": "https://waqasmehmood.com/ai-seo-services",
-      "description": "Entity optimization for Google AI Overviews, ChatGPT Search, and Perplexity."
-    },
-    {
-      "id": "google-ads-management",
-      "name": "Google Ads Management",
-      "type": "service",
-      "url": "https://waqasmehmood.com/google-ads-management",
-      "description": "ROI-driven Google Search, Performance Max, and GA4/GTM conversion tracking."
-    },
-    {
-      "id": "seo-tools-directory",
-      "name": "35 Free SEO & AI Tools",
-      "type": "tool-catalog",
-      "url": "https://waqasmehmood.com/all-tools",
-      "description": "Free in-house browser tools for SEO audits, schema generation, AEO/GEO analysis, and speed checks."
-    },
-    {
-      "id": "blog-knowledge-base",
-      "name": "SEO & Growth Engineering Blog",
-      "type": "knowledge-base",
-      "url": "https://waqasmehmood.com/blog",
-      "description": "34 technical SEO, Local SEO, Google Ads, and AI Search guides."
+      "identifier": "urn:air:waqasmehmood.com:seo-knowledge-and-services:skill",
+      "displayName": "Waqas Mehmood SEO Services, Dubai/Pakistan & 35 Free SEO Tools",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://waqasmehmood.com/llms.txt",
+      "representativeQueries": [
+        "SEO Expert in Pakistan",
+        "SEO Services in Dubai",
+        "Free Technical SEO and AEO GEO Tools"
+      ]
     }
   ]
 }
