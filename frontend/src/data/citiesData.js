@@ -12,8 +12,8 @@ export const CITIES_DATA = {
     localAreas: ['Latifabad', 'Qasimabad', 'Saddar Hyderabad', 'Auto Bahn', 'Hyderabad', 'Kotri', 'Jamshoro', 'Bismillah City Unit 10'],
     heroBadge: 'SEO Expert in Hyderabad • Google Business Profile & Local SEO',
     headline: 'Top-Rated SEO Expert in Hyderabad & Local Growth Partner',
-    metaTitle: 'SEO Expert in Hyderabad & Local SEO Services Sindh | Waqas Mehmood',
-    metaDesc: 'Hire a proven SEO Expert in Hyderabad to dominate Google Maps 3-Pack across Latifabad, Qasimabad, Autobhan Road, and Saddar. Dedicated local SEO by Waqas Mehmood.',
+    metaTitle: 'SEO Expert in Hyderabad — Google Maps 3-Pack & Local SEO | Waqas Mehmood',
+    metaDesc: 'Rank #1 in Hyderabad with Waqas Mehmood. Proven Local SEO & Google Maps 3-Pack services across Latifabad, Qasimabad & Saddar. Book your free 5-min SEO audit today!',
     intro: "Looking for a results-driven SEO Expert in Hyderabad to capture high-intent local customer calls? Waqas Mehmood delivers full-scale Local SEO management for clinics, showrooms, professional firms, and stores throughout Latifabad, Qasimabad, Autobhan Road, and Saddar. From Google Business Profile optimization to hyper-local citations, we ensure your business ranks prominently whenever local customers search for your services.",
     stats: { clientsServed: '25+', avgRankingBoost: '340%', mapTop3Rate: '94%' },
     services: [
