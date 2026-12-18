@@ -39,33 +39,10 @@ ErrorDocument 404 /404.html
     RewriteEngine On
 
     # 0a. Block and permanently remove ALL legacy casino/gambling/spam URLs with HTTP 410 Gone BEFORE any 301 redirect
-    RewriteCond %{REQUEST_URI} (casino|gambling|online-gamble|slot-machines?|slots?|baccarat|blackjack|roulette|rummy|poker|bingo|keno|slingo|jackpot|betting|1x2gaming|bluberi|push-gaming|thunderkick|merkur|dragon-tiger|fruit-million|wild-spin|5-reel-drive|moon-princess|bonus-codes|free-chips|fire-strike|24k-casino|big-bass|neogames|red-rake|quickfire|playtech|gamesys|random-logic|best-online-game|mobile-phone-bill-new-zealand|no-deposit|minimum-deposit|real-money|neteller|mastercard|bank-cheque|boku|ethereum-casinos|asakabank|leprechaun-links|nottingham-top-valley|is-a-slingshot-automatic|cards-clubs-hearts|elvis-frog|super-fun-21|vegas-slots|riverbelle|knossi|win-british|top-real-money|top-100-online|best-10-casinos|best-100-uk|great-britain-casino|best-australia|best-uk-online|best-slots|top-slot-games|european-roulette) [NC]
+    RewriteCond %{REQUEST_URI} (casino|gambling|online-gamble|slot-machines?|slots?|baccarat|blackjack|roulette|rummy|poker|bingo|keno|slingo|jackpot|betting|sic-bo|free-spins|new-spins|pay-by-mobile|1x2gaming|bluberi|push-gaming|thunderkick|merkur|dragon-tiger|fruit-million|wild-spin|5-reel-drive|moon-princess|bonus-codes|free-chips|fire-strike|24k-casino|big-bass|neogames|red-rake|quickfire|playtech|gamesys|random-logic|best-online-game|mobile-phone-bill-new-zealand|no-deposit|minimum-deposit|real-money|neteller|mastercard|bank-cheque|boku|ethereum-casinos|asakabank|leprechaun-links|nottingham-top-valley|is-a-slingshot-automatic|cards-clubs-hearts|elvis-frog|super-fun-21|vegas-slots|riverbelle|knossi|win-british|top-real-money|top-100-online|best-10-casinos|best-100-uk|great-britain-casino|best-australia|best-uk-online|best-slots|top-slot-games|european-roulette|category/uncategorized) [NC]
     RewriteRule ^ - [G,L]
 
-    # 0. Enforce non-trailing-slash canonical URLs (301 redirect /page/ -> /page)
-    RewriteCond %{REQUEST_URI} !^/$
-    RewriteCond %{REQUEST_URI} !^/api/
-    RewriteCond %{REQUEST_URI} !^/ext/
-    RewriteRule ^(.+)/$ /$1 [R=301,L]
-
-    # 1. Block access to sensitive configuration, database and git files
-    <FilesMatch "(^\.env|\.git|\.sqlite|\.sqlite3|composer\.(json|lock)|package(-lock)?\.json)$">
-        Order allow,deny
-        Deny from all
-    </FilesMatch>
-
-    # 2b. 301 Permanent Redirect legacy pillar-prefixed tool URLs to canonical /tools/:slug
-    # e.g. /local-seo/google-business-profile-checker/ -> /tools/google-business-profile-checker
-    # e.g. /on-page-seo/broken-link-checker/ -> /tools/broken-link-checker
-    RewriteRule ^(on-page-seo|off-page-seo|technical-seo|local-seo|ai-tools)/([a-z0-9\-]+)/?$ /tools/$2 [R=301,L]
-
-    # 2c. 301 Permanent Redirect legacy direct root-level tool slugs to canonical /tools/:slug
-    # e.g. /website-seo-checker/ -> /tools/website-seo-checker
-    # e.g. /google-business-profile-checker/ -> /tools/google-business-profile-checker
-    RewriteCond %{DOCUMENT_ROOT}/tools/$1/index.html -f
-    RewriteRule ^([a-z0-9\-]+)/?$ /tools/$1 [R=301,L]
-
-    # 2d. Subdomain rewrite for ext.waqasmehmood.com
+    # 0b. Subdomain rewrite for ext.waqasmehmood.com (before trailing-slash redirects to avoid redirect errors)
     RewriteCond %{HTTP_HOST} ^ext\.waqasmehmood\.com$ [NC]
     RewriteCond %{REQUEST_URI} !^/ext/
     RewriteRule ^detailed-seo-ai/?$ /ext/index.html [L]
@@ -73,6 +50,26 @@ ErrorDocument 404 /404.html
     RewriteCond %{HTTP_HOST} ^ext\.waqasmehmood\.com$ [NC]
     RewriteCond %{REQUEST_URI} !^/ext/
     RewriteRule ^(.*)$ /ext/$1 [L]
+
+    # 0c. Single-hop 301 redirects BEFORE trailing-slash strip (eliminates 2-hop redirect chains)
+    RewriteRule ^privacy-policy/?$ /privacy [R=301,L,NC]
+    RewriteRule ^(on-page-seo|off-page-seo|technical-seo|local-seo|ai-tools)/([a-z0-9\-]+)/?$ /tools/$2 [R=301,L]
+
+    RewriteCond %{DOCUMENT_ROOT}/tools/$1/index.html -f
+    RewriteRule ^([a-z0-9\-]+)/?$ /tools/$1 [R=301,L]
+
+    # 0d. Enforce non-trailing-slash canonical URLs using THE_REQUEST (prevents internal rewrite / mod_dir redirect loops)
+    RewriteCond %{THE_REQUEST} \s/+(.+?)/(\?[^\s]*)?\s [NC]
+    RewriteCond %{REQUEST_URI} !^/$
+    RewriteCond %{REQUEST_URI} !^/api/
+    RewriteCond %{REQUEST_URI} !^/ext/
+    RewriteRule ^ /%1 [R=301,L]
+
+    # 1. Block access to sensitive configuration, database and git files
+    <FilesMatch "(^\.env|\.git|\.sqlite|\.sqlite3|composer\.(json|lock)|package(-lock)?\.json)$">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
 
     # 2e. Serve extension landing page directly on main domain
     RewriteRule ^detailed-seo-ai/?$ /detailed-seo-ai/index.html [L]

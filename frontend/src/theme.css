@@ -80,7 +80,7 @@ body[data-theme="light"],
 [data-theme="light"] header nav button.hover\:text-white:hover,
 [data-theme="light"] header nav button:hover .text-slate-300,
 [data-theme="light"] header nav a:hover .text-slate-300 {
-  color: #0d9488 !important; /* Ocean Teal-600 */
+  color: #0f766e !important; /* Ocean Teal-600 */
   background-color: #f0fdf4 !important; /* Soft Mint Pill */
 }
 
@@ -96,13 +96,13 @@ body[data-theme="light"],
 /* Tool Count Badge in Nav (e.g. 27 Free) */
 [data-theme="light"] header nav span[class*="bg-cyan-500/20"] {
   background-color: #f0fdf4 !important;
-  color: #0d9488 !important;
+  color: #0f766e !important;
   border: 1px solid #99f6e4 !important;
 }
 
 /* MapPin Location Icon in Header Nav */
 [data-theme="light"] header nav svg.text-cyan-400 {
-  color: #0d9488 !important;
+  color: #0f766e !important;
 }
 
 /* Quick Search Button in Header Nav */
@@ -116,8 +116,8 @@ body[data-theme="light"],
 [data-theme="light"] header nav button[title*="Search"]:hover,
 [data-theme="light"] header button[title*="Search"]:hover {
   background-color: #ffffff !important;
-  border-color: #0d9488 !important;
-  color: #0d9488 !important;
+  border-color: #0f766e !important;
+  color: #0f766e !important;
 }
 
 [data-theme="light"] header nav button[title*="Search"] span {
@@ -125,7 +125,7 @@ body[data-theme="light"],
 }
 
 [data-theme="light"] header nav button[title*="Search"] svg {
-  color: #0d9488 !important;
+  color: #0f766e !important;
 }
 
 [data-theme="light"] header nav button[title*="Search"] kbd {
@@ -143,7 +143,7 @@ body[data-theme="light"],
 }
 
 [data-theme="light"] header button[aria-label="Toggle Visual Theme"]:hover {
-  border-color: #0d9488 !important;
+  border-color: #0f766e !important;
   background-color: #f0fdf4 !important;
 }
 
@@ -315,12 +315,12 @@ body[data-theme="light"],
 /* ======================================================== */
 [data-theme="light"] [class*="text-cyan-400"],
 [data-theme="light"] [class*="text-cyan-300"] {
-  color: #0d9488 !important;
+  color: #0f766e !important;
 }
 
 [data-theme="light"] [class*="text-sky-400"],
 [data-theme="light"] [class*="text-sky-300"] {
-  color: #0d9488 !important;
+  color: #0f766e !important;
 }
 
 [data-theme="light"] [class*="text-indigo-400"],
@@ -330,12 +330,12 @@ body[data-theme="light"],
 
 [data-theme="light"] [class*="text-emerald-400"],
 [data-theme="light"] [class*="text-emerald-300"] {
-  color: #059669 !important;
+  color: #047857 !important;
 }
 
 [data-theme="light"] [class*="text-amber-400"],
 [data-theme="light"] [class*="text-amber-300"] {
-  color: #0d9488 !important;
+  color: #0f766e !important;
 }
 
 /* ======================================================== */
@@ -354,7 +354,7 @@ body[data-theme="light"],
 [data-theme="light"] .rounded-full[class*="bg-slate-"] {
   background-color: #ffffff !important;
   border-color: #99f6e4 !important;
-  color: #0d9488 !important;
+  color: #0f766e !important;
   box-shadow: 0 1px 3px rgba(13, 148, 136, 0.08) !important;
 }
 
@@ -367,13 +367,13 @@ body[data-theme="light"],
 [data-theme="light"] [class*="bg-pink-500/10"] {
   background-color: #f0fdf4 !important;
   border-color: #99f6e4 !important;
-  color: #0d9488 !important;
+  color: #0f766e !important;
 }
 
 [data-theme="light"] [class*="bg-cyan-500/10"] svg,
 [data-theme="light"] [class*="bg-indigo-500/10"] svg,
 [data-theme="light"] [class*="bg-amber-500/10"] svg {
-  color: #0d9488 !important;
+  color: #0f766e !important;
 }
 
 /* Active Theme Selection in Dropdown */
@@ -407,7 +407,7 @@ body[data-theme="light"],
 [data-theme="light"] a.bg-emerald-600,
 [data-theme="light"] button.bg-cyan-500,
 [data-theme="light"] a.bg-cyan-500 {
-  background-color: #0d9488 !important;
+  background-color: #0f766e !important;
   background-image: linear-gradient(135deg, #0d9488 0%, #0f766e 100%) !important;
   color: #ffffff !important;
   box-shadow: 0 4px 20px rgba(13, 148, 136, 0.35) !important;
@@ -442,8 +442,8 @@ body[data-theme="light"],
 [data-theme="light"] button[class*="bg-slate-900"]:hover,
 [data-theme="light"] a[class*="bg-slate-900"]:hover {
   background-color: #f0fdf4 !important;
-  border-color: #0d9488 !important;
-  color: #0d9488 !important;
+  border-color: #0f766e !important;
+  color: #0f766e !important;
 }
 
 [data-theme="light"] button[class*="bg-cyan-950"],
@@ -452,7 +452,7 @@ body[data-theme="light"],
 [data-theme="light"] a[class*="bg-amber-950"] {
   background-color: #f0fdf4 !important;
   border-color: #99f6e4 !important;
-  color: #0d9488 !important;
+  color: #0f766e !important;
 }
 
 /* ======================================================== */
@@ -625,7 +625,7 @@ body[data-theme="light"],
 [data-theme="light"] footer ul li button:hover,
 [data-theme="light"] footer ul li a:hover,
 [data-theme="light"] footer button.hover\:text-white:hover {
-  color: #0d9488 !important; /* Ocean Teal */
+  color: #0f766e !important; /* Ocean Teal */
   text-decoration: underline !important;
   text-underline-offset: 3px !important;
 }
@@ -634,7 +634,7 @@ body[data-theme="light"],
 [data-theme="light"] footer svg.text-cyan-400,
 [data-theme="light"] footer [class*="text-cyan-400"] svg,
 [data-theme="light"] footer [class*="text-teal-"] svg {
-  color: #0d9488 !important;
+  color: #0f766e !important;
 }
 
 /* Bottom Bar Divider & Copyright */
@@ -1573,7 +1573,7 @@ body[data-theme="dark"],
 [data-theme="light"] footer a:hover,
 [data-theme="light"] footer a.text-amber-400,
 [data-theme="light"] footer .text-amber-400 {
-  color: #0d9488 !important;
+  color: #0f766e !important;
 }
 
 /* Selection Highlight */
@@ -1583,7 +1583,7 @@ body[data-theme="dark"],
 }
 
 ::selection {
-  background-color: #0d9488 !important;
+  background-color: #0f766e !important;
   color: #ffffff !important;
 }
 

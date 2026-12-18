@@ -39,14 +39,20 @@
     <!-- Google Site Verification & Search Engine Directives -->
     <meta name="theme-color" content="#070b15" />
 
-    <!-- Google tag (gtag.js) - Google Analytics 4 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GJ5ZJKLLT0"></script>
+    <!-- Google tag (gtag.js) - Deferred after load for zero FCP/TBT impact -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-GJ5ZJKLLT0');
+      window.addEventListener('load', function () {
+        setTimeout(function () {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-GJ5ZJKLLT0';
+          document.head.appendChild(s);
+          gtag('js', new Date());
+          gtag('config', 'G-GJ5ZJKLLT0');
+        }, 1500);
+      });
     </script>
 
     <!-- Structured Data (JSON-LD) for Person, ProfessionalService & WebSite -->

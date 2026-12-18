@@ -1522,45 +1522,20 @@ export default function App() {
       }
     } catch (e) {}
 
-    // 3. Fast non-blocking IP Lookup (1.5s timeout, silent graceful fallback)
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 1500);
-
-    fetch('https://ipapi.co/json/', { signal: controller.signal })
-      .then(res => res.json())
-      .then(data => {
-        clearTimeout(timer);
-        if (data && data.city) {
-          const raw = data.city;
-          const norm = raw.toLowerCase();
-          let slug = 'karachi';
-          if (norm.includes('karachi')) slug = 'karachi';
-          else if (norm.includes('lahore')) slug = 'lahore';
-          else if (norm.includes('islamabad') || norm.includes('rawalpindi')) slug = 'islamabad';
-          else if (norm.includes('hyderabad') || norm.includes('latifabad')) slug = 'hyderabad';
-          else {
-            slug = 'karachi'; // default commercial hub
-          }
-
-          const cityData = {
-            name: raw,
-            slug,
-            country: data.country_name || 'Pakistan'
-          };
-          setDetectedCity(cityData);
-          try {
-            sessionStorage.setItem('wm_detected_city', JSON.stringify(cityData));
-          } catch (err) {}
-        }
-      })
-      .catch(() => {
-        // Silently handled: adblocker, timeout, or offline
-      });
-
-    return () => {
-      clearTimeout(timer);
-      controller.abort();
-    };
+    // 3. Zero-network timezone-based regional detection (0ms, zero CORS errors)
+    try {
+      const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+      let cityData = { name: 'Karachi', slug: 'karachi', country: 'Pakistan' };
+      if (tz.includes('Dubai') || tz.includes('Muscat')) {
+        cityData = { name: 'Dubai', slug: 'karachi', country: 'UAE' };
+      } else if (tz.includes('Karachi')) {
+        cityData = { name: 'Karachi', slug: 'karachi', country: 'Pakistan' };
+      }
+      setDetectedCity(cityData);
+      sessionStorage.setItem('wm_detected_city', JSON.stringify(cityData));
+    } catch {
+      // Ignore storage errors
+    }
   }, []);
 
   // Admin Login handler (Password: waqas2026)
@@ -2824,7 +2799,7 @@ export default function App() {
                       </p>
                     </div>
                     <Link to="/services" onClick={() => goToTab('services')} className="text-xs font-semibold text-teal-700 hover:text-teal-800 flex items-center gap-1 group-hover:gap-1.5 transition-all">
-                      <span>Learn More</span>
+                      <span>Explore Technical SEO Services</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -2841,7 +2816,7 @@ export default function App() {
                       </p>
                     </div>
                     <Link to="/services" onClick={() => goToTab('services')} className="text-xs font-semibold text-teal-700 hover:text-teal-800 flex items-center gap-1 group-hover:gap-1.5 transition-all">
-                      <span>Learn More</span>
+                      <span>Explore On-Page SEO Services</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -2858,7 +2833,7 @@ export default function App() {
                       </p>
                     </div>
                     <Link to="/services" onClick={() => goToTab('services')} className="text-xs font-semibold text-teal-700 hover:text-teal-800 flex items-center gap-1 group-hover:gap-1.5 transition-all">
-                      <span>Learn More</span>
+                      <span>Explore Local SEO &amp; Link Building</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
@@ -7645,7 +7620,7 @@ export default function App() {
 
             {/* Column 2: Navigation & Services */}
             <div className="space-y-3">
-              <h4 className="font-bold text-white text-xs uppercase tracking-wider font-mono text-teal-600">Core Navigation</h4>
+              <h3 className="font-bold text-white text-xs uppercase tracking-wider font-mono text-teal-600">Core Navigation</h3>
               <ul className="space-y-2">
                 <li><Link to="/" onClick={() => goToTab('home')} className="hover:text-white transition-colors">Best SEO Expert Home</Link></li>
                 <li><Link to="/services" onClick={() => goToTab('services')} className="hover:text-white transition-colors">Best SEO Services & Management</Link></li>
@@ -7666,24 +7641,24 @@ export default function App() {
 
             {/* Column 3: Local SEO Catchment & Nationwide Locations */}
             <div className="space-y-3">
-              <h4 className="font-bold text-white text-xs uppercase tracking-wider font-mono text-teal-400">Local Catchment (Hyderabad)</h4>
-              <ul className="space-y-1.5 text-xs text-slate-300">
-                <li><Link to="/seo-expert-in-hyderabad" onClick={() => handleSwitchCity('hyderabad')} className="hover:text-white transition-colors flex items-center gap-1.5"><MapPin className="w-3 h-3 text-teal-400 shrink-0" /> Internet Marketing in Latifabad</Link></li>
-                <li><Link to="/seo-expert-in-hyderabad" onClick={() => handleSwitchCity('hyderabad')} className="hover:text-white transition-colors flex items-center gap-1.5"><MapPin className="w-3 h-3 text-teal-400 shrink-0" /> SEO Services in Qasimabad</Link></li>
-                <li><Link to="/seo-expert-in-hyderabad" onClick={() => handleSwitchCity('hyderabad')} className="hover:text-white transition-colors flex items-center gap-1.5"><MapPin className="w-3 h-3 text-teal-400 shrink-0" /> Digital Agency in Saddar & Auto Bahn</Link></li>
-                <li><Link to="/seo-expert-in-hyderabad" onClick={() => handleSwitchCity('hyderabad')} className="hover:text-white transition-colors flex items-center gap-1.5"><MapPin className="w-3 h-3 text-teal-400 shrink-0" /> Local SEO in Kotri & Jamshoro</Link></li>
+              <h3 className="font-bold text-white text-xs uppercase tracking-wider font-mono text-teal-400">Local Catchment (Hyderabad)</h3>
+              <ul className="space-y-1 text-xs text-slate-300">
+                <li><Link to="/seo-expert-in-hyderabad" onClick={() => handleSwitchCity('hyderabad')} className="hover:text-white transition-colors inline-flex items-center gap-1.5 py-1"><MapPin className="w-3 h-3 text-teal-400 shrink-0" /> Internet Marketing in Latifabad</Link></li>
+                <li><Link to="/seo-expert-in-hyderabad" onClick={() => handleSwitchCity('hyderabad')} className="hover:text-white transition-colors inline-flex items-center gap-1.5 py-1"><MapPin className="w-3 h-3 text-teal-400 shrink-0" /> SEO Services in Qasimabad</Link></li>
+                <li><Link to="/seo-expert-in-hyderabad" onClick={() => handleSwitchCity('hyderabad')} className="hover:text-white transition-colors inline-flex items-center gap-1.5 py-1"><MapPin className="w-3 h-3 text-teal-400 shrink-0" /> Digital Agency in Saddar & Auto Bahn</Link></li>
+                <li><Link to="/seo-expert-in-hyderabad" onClick={() => handleSwitchCity('hyderabad')} className="hover:text-white transition-colors inline-flex items-center gap-1.5 py-1"><MapPin className="w-3 h-3 text-teal-400 shrink-0" /> Local SEO in Kotri & Jamshoro</Link></li>
               </ul>
-              <h4 className="font-bold text-white text-xs uppercase tracking-wider font-mono text-teal-400 pt-2">Nationwide Client Services</h4>
-              <ul className="space-y-1.5 text-xs text-slate-300">
-                <li><Link to="/locations/karachi" onClick={() => handleSwitchCity('karachi')} className="hover:text-white transition-colors flex items-center gap-1.5"><Globe className="w-3 h-3 text-cyan-400 shrink-0" /> SEO Consultant in Karachi</Link></li>
-                <li><Link to="/locations/lahore" onClick={() => handleSwitchCity('lahore')} className="hover:text-white transition-colors flex items-center gap-1.5"><Globe className="w-3 h-3 text-cyan-400 shrink-0" /> SEO Specialist in Lahore</Link></li>
-                <li><Link to="/locations/islamabad" onClick={() => handleSwitchCity('islamabad')} className="hover:text-white transition-colors flex items-center gap-1.5"><Globe className="w-3 h-3 text-cyan-400 shrink-0" /> SEO Consultant in Islamabad</Link></li>
+              <h3 className="font-bold text-white text-xs uppercase tracking-wider font-mono text-teal-400 pt-2">Nationwide Client Services</h3>
+              <ul className="space-y-1 text-xs text-slate-300">
+                <li><Link to="/locations/karachi" onClick={() => handleSwitchCity('karachi')} className="hover:text-white transition-colors inline-flex items-center gap-1.5 py-1"><Globe className="w-3 h-3 text-cyan-400 shrink-0" /> SEO Consultant in Karachi</Link></li>
+                <li><Link to="/locations/lahore" onClick={() => handleSwitchCity('lahore')} className="hover:text-white transition-colors inline-flex items-center gap-1.5 py-1"><Globe className="w-3 h-3 text-cyan-400 shrink-0" /> SEO Specialist in Lahore</Link></li>
+                <li><Link to="/locations/islamabad" onClick={() => handleSwitchCity('islamabad')} className="hover:text-white transition-colors inline-flex items-center gap-1.5 py-1"><Globe className="w-3 h-3 text-cyan-400 shrink-0" /> SEO Consultant in Islamabad</Link></li>
               </ul>
             </div>
 
             {/* Column 4: Free Diagnostic Tools */}
             <div className="space-y-3">
-              <h4 className="font-bold text-white text-xs uppercase tracking-wider font-mono text-teal-600">Featured SEO Tools</h4>
+              <h3 className="font-bold text-white text-xs uppercase tracking-wider font-mono text-teal-600">Featured SEO Tools</h3>
               <ul className="space-y-2">
                 <li><Link to="/local-seo" onClick={() => goToTab('all-tools', '/local-seo')} className="hover:text-white transition-colors">Local SEO Audit Tools</Link></li>
                 <li><Link to="/technical-seo" onClick={() => goToTab('all-tools', '/technical-seo')} className="hover:text-white transition-colors">Technical SEO Speed & Schema</Link></li>
@@ -7820,7 +7795,7 @@ export default function App() {
                   setV2QuoteDismissed(true);
                 }}
                 aria-label="Hide extension bubble"
-                className="absolute right-2 top-1/2 -translate-y-1/2 w-5 h-5 rounded-full bg-slate-800/90 hover:bg-slate-700 text-slate-300 hover:text-white flex items-center justify-center text-xs cursor-pointer"
+                className="absolute right-1.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-slate-800/90 hover:bg-slate-700 text-slate-200 hover:text-white flex items-center justify-center text-xs cursor-pointer"
               >
                 &times;
               </button>
@@ -7831,11 +7806,11 @@ export default function App() {
             href="https://ext.waqasmehmood.com/"
             target="_blank"
             rel="noopener noreferrer"
-            title="Version 2 is live ! SEO extension"
-            aria-label="Version 2 is live ! SEO extension"
-            className="relative w-14 h-14 rounded-full bg-gradient-to-br from-indigo-600 via-blue-600 to-cyan-500 text-white flex items-center justify-center shadow-[0_10px_28px_rgba(79,70,229,0.5)] border-2 border-white/25 hover:scale-110 hover:shadow-[0_14px_34px_rgba(6,182,212,0.6)] transition-all duration-200 cursor-pointer shrink-0"
+            title="V2 SEO Extension"
+            aria-label="V2 SEO Extension"
+            className="relative w-14 h-14 rounded-full bg-gradient-to-br from-indigo-600 via-blue-600 to-cyan-600 text-white flex items-center justify-center shadow-[0_10px_28px_rgba(79,70,229,0.5)] border-2 border-white/25 hover:scale-110 hover:shadow-[0_14px_34px_rgba(6,182,212,0.6)] transition-all duration-200 cursor-pointer shrink-0"
           >
-            <span className="absolute -top-1 -right-1 px-1.5 py-0.5 rounded-full bg-emerald-500 text-slate-950 font-black text-[9px] leading-none border border-white shadow">
+            <span className="absolute -top-1 -right-1 px-1.5 py-0.5 rounded-full bg-emerald-700 text-white font-black text-[9px] leading-none border border-white shadow">
               V2
             </span>
             <Shield className="w-7 h-7" />
