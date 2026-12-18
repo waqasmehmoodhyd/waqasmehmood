@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, lazy, Suspense } from 'react';
 import { useLocation, useNavigate, Link } from 'react-router-dom';
 import { 
   Search, Shield, CheckCircle, AlertTriangle, XCircle, ArrowRight, 
@@ -46,20 +46,20 @@ function GoogleSearchIcon({ className = 'w-4 h-4' }) {
 }
 import { TOOLS_SEO_DATA } from './data/toolsSeoData.js';
 import { CITIES_DATA } from './data/citiesData.js';
-import AiMathSolver from './components/AiMathSolver.jsx';
-import SiteAuditCrawler from './components/SiteAuditCrawler.jsx';
-import CityLocationView from './components/CityLocationView.jsx';
-import MarketingRoiCalculator from './components/MarketingRoiCalculator.jsx';
-import SchemaMarkupGenerator from './components/SchemaMarkupGenerator.jsx';
-import BlogHubView from './components/BlogHubView.jsx';
-import BlogPostView from './components/BlogPostView.jsx';
-import AeoGeoAnalyzer from './components/AeoGeoAnalyzer.jsx';
-import BlogAdminStudio from './components/BlogAdminStudio.jsx';
-import AdminPortalView from './components/AdminPortalView.jsx';
-import SupportPageView from './components/SupportPageView.jsx';
-import PrivacyView from './components/PrivacyView.jsx';
-import GmbAiToolsSuite from './components/GmbAiToolsSuite.jsx';
-import ServiceLandingView from './components/ServiceLandingView.jsx';
+const AiMathSolver = lazy(() => import('./components/AiMathSolver.jsx'));
+const SiteAuditCrawler = lazy(() => import('./components/SiteAuditCrawler.jsx'));
+const CityLocationView = lazy(() => import('./components/CityLocationView.jsx'));
+const MarketingRoiCalculator = lazy(() => import('./components/MarketingRoiCalculator.jsx'));
+const SchemaMarkupGenerator = lazy(() => import('./components/SchemaMarkupGenerator.jsx'));
+const BlogHubView = lazy(() => import('./components/BlogHubView.jsx'));
+const BlogPostView = lazy(() => import('./components/BlogPostView.jsx'));
+const AeoGeoAnalyzer = lazy(() => import('./components/AeoGeoAnalyzer.jsx'));
+const BlogAdminStudio = lazy(() => import('./components/BlogAdminStudio.jsx'));
+const AdminPortalView = lazy(() => import('./components/AdminPortalView.jsx'));
+const SupportPageView = lazy(() => import('./components/SupportPageView.jsx'));
+const PrivacyView = lazy(() => import('./components/PrivacyView.jsx'));
+const GmbAiToolsSuite = lazy(() => import('./components/GmbAiToolsSuite.jsx'));
+const ServiceLandingView = lazy(() => import('./components/ServiceLandingView.jsx'));
 import BeforeAfterCaseSlider from './components/BeforeAfterCaseSlider.jsx';
 import { BLOG_POSTS, getMergedBlogPosts } from './data/blogData.js';
 import { SERVICE_PAGES_LIST, SERVICE_PAGES_MAP } from './data/servicePagesData.js';
@@ -2622,6 +2622,7 @@ export default function App() {
         )}
       </header>
 
+      <Suspense fallback={<div className="min-h-[50vh] flex items-center justify-center text-sm text-slate-400 font-mono">Loading...</div>}>
       {/* ======================================================== */}
       {/* 1. HOME PAGE: AUTHORITY PORTFOLIO, SERVICES & SEO SUITE  */}
       {/* ======================================================== */}
@@ -2682,7 +2683,7 @@ export default function App() {
                               try { sessionStorage.setItem('wm_geo_banner_dismissed', 'true'); } catch (e) {}
                             }}
                             aria-label="Dismiss location banner"
-                            className="w-7 h-7 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-200/50 flex items-center justify-center transition-colors cursor-pointer"
+                            className="w-7 h-7 rounded-lg text-slate-600 hover:text-slate-800 hover:bg-slate-200/50 flex items-center justify-center transition-colors cursor-pointer"
                           >
                             <X className="w-3.5 h-3.5" />
                           </button>
@@ -2817,7 +2818,7 @@ export default function App() {
                       <div className="w-10 h-10 rounded-xl bg-teal-500/15 border border-teal-500/20 flex items-center justify-center text-teal-700">
                         <Search className="w-5 h-5 text-teal-700" />
                       </div>
-                      <h3 className="text-base font-bold text-slate-900 group-hover:text-teal-700 transition-colors">Technical SEO Strategy</h3>
+                      <h2 className="text-base font-bold text-slate-900 group-hover:text-teal-700 transition-colors">Technical SEO Strategy</h2>
                       <p className="text-xs text-slate-600 leading-relaxed">
                         Deep <strong className="seo-focus-keyword">Technical SEO</strong> architectures, crawl budget optimization, and Page 1 ranking strategies.
                       </p>
@@ -2834,7 +2835,7 @@ export default function App() {
                       <div className="w-10 h-10 rounded-xl bg-teal-500/15 border border-teal-500/20 flex items-center justify-center text-teal-700">
                         <FileText className="w-5 h-5 text-teal-700" />
                       </div>
-                      <h3 className="text-base font-bold text-slate-900 group-hover:text-teal-700 transition-colors">On-Page SEO Optimization</h3>
+                      <h2 className="text-base font-bold text-slate-900 group-hover:text-teal-700 transition-colors">On-Page SEO Optimization</h2>
                       <p className="text-xs text-slate-600 leading-relaxed">
                         Data-backed <strong className="seo-focus-keyword">On-Page SEO</strong>, search intent clustering, and conversion-focused content.
                       </p>
@@ -2851,7 +2852,7 @@ export default function App() {
                       <div className="w-10 h-10 rounded-xl bg-teal-500/15 border border-teal-500/20 flex items-center justify-center text-teal-700">
                         <Link2 className="w-5 h-5 text-teal-700" />
                       </div>
-                      <h3 className="text-base font-bold text-slate-900 group-hover:text-teal-700 transition-colors">Local SEO & Link Building</h3>
+                      <h2 className="text-base font-bold text-slate-900 group-hover:text-teal-700 transition-colors">Local SEO & Link Building</h2>
                       <p className="text-xs text-slate-600 leading-relaxed">
                         Top <strong className="seo-focus-keyword">Local SEO</strong> 3-Pack domination, high-DA backlink acquisition, and brand authority.
                       </p>
@@ -6846,6 +6847,7 @@ export default function App() {
           />
         </main>
       )}
+      </Suspense>
 
       {/* ======================================================== */}
       {/* 3.5. 404 NOT FOUND PAGE (PREVENTS SPAM / SOFT 404S)      */}
