@@ -7783,10 +7783,10 @@ export default function App() {
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0" />
                 <div className="text-left">
                   <div className="text-xs sm:text-sm font-extrabold tracking-tight text-white whitespace-nowrap">
-                    Version 2 is live ! SEO extension
+                    Version 3.0 is live ! SEO extension
                   </div>
                   <div className="text-[10.5px] text-cyan-300 font-semibold max-h-0 overflow-hidden opacity-0 group-hover:max-h-6 group-hover:opacity-100 transition-all duration-200 whitespace-nowrap">
-                    Click to explore V2.0 &amp; Roadmap &rarr;
+                    Click to explore V3.0 &amp; Roadmap &rarr;
                   </div>
                 </div>
               </a>
@@ -7809,12 +7809,12 @@ export default function App() {
             href="https://ext.waqasmehmood.com/"
             target="_blank"
             rel="noopener noreferrer"
-            title="V2 SEO Extension"
-            aria-label="V2 SEO Extension"
+            title="V3.0 SEO Extension"
+            aria-label="V3.0 SEO Extension"
             className="relative w-14 h-14 rounded-full bg-gradient-to-br from-indigo-600 via-blue-600 to-cyan-600 text-white flex items-center justify-center shadow-[0_10px_28px_rgba(79,70,229,0.5)] border-2 border-white/25 hover:scale-110 hover:shadow-[0_14px_34px_rgba(6,182,212,0.6)] transition-all duration-200 cursor-pointer shrink-0"
           >
             <span className="absolute -top-1 -right-1 px-1.5 py-0.5 rounded-full bg-emerald-700 text-white font-black text-[9px] leading-none border border-white shadow">
-              V2
+              V3
             </span>
             <Shield className="w-7 h-7" />
           </a>
