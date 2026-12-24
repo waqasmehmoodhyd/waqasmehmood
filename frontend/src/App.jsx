@@ -1053,15 +1053,15 @@ export default function App() {
     } else if (cleanPath === '/about') {
       setActiveTab('about');
       updateSeoMetadata(
-        'About Waqas Mehmood | Best SEO Expert & Specialist',
-        'Learn about Waqas Mehmood, senior SEO specialist & engineer delivering full-funnel SEO services, technical audits, and organic revenue scaling.',
+        'About Waqas Mehmood — Senior SEO Expert in Pakistan (2026)',
+        'Discover how Waqas Mehmood (SEO Expert & Growth Engineer) scales Google Page 1 rankings, Local Map Packs & AI Overviews. View case studies & 35 free SEO tools.',
         '/about'
       );
     } else if (cleanPath === '/contact') {
       setActiveTab('contact');
       updateSeoMetadata(
-        'Contact Waqas Mehmood | Hire Best SEO Expert',
-        'Get in touch with Waqas Mehmood for custom SEO audits, best SEO services, high-ROAS PPC ad campaigns, or full-stack web application development.',
+        'Contact Waqas Mehmood — Request Your Free 5-Min SEO Audit',
+        'Book a free Technical & Local SEO audit with Waqas Mehmood. Get an exact 90-day Page 1 roadmap for Pakistan, Dubai & global markets. Fast WhatsApp response.',
         '/contact'
       );
     } else if (cleanPath === '/privacy' || cleanPath === '/privacy-policy') {
