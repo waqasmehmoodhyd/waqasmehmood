@@ -33,8 +33,12 @@ export const CITIES_DATA = {
         a: 'For Google Business Profile (Map Pack) and low-to-medium competition local search queries, noticeable improvements typically occur within 30 to 60 days. Highly competitive commercial queries generally achieve top rankings in 3 to 6 months.'
       },
       {
-        q: 'Can you optimize both Google Maps and organic website rankings?',
-        a: 'Yes. Our 4-pillar local framework simultaneously optimizes your Google Business Profile (citations, NAP consistency, geo-tagged reviews) and your website DOM (LocalBusiness JSON-LD schema, local H1/H2 silos, mobile speed).'
+        q: 'Can you optimize both Google Maps and organic website rankings in Hyderabad?',
+        a: 'Yes. As a dedicated Local SEO Consultant in Hyderabad Pakistan, Waqas Mehmood simultaneously optimizes your Google Business Profile (citations, NAP consistency, geo-tagged reviews) and your website DOM (LocalBusiness JSON-LD schema, local H1/H2 silos, mobile speed) to improve Google Maps 3-Pack rankings.'
+      },
+      {
+        q: 'Who provides Technical SEO and AI SEO (AEO & GEO) services in Hyderabad Sindh?',
+        a: 'Waqas Mehmood (SEO Expert & Digital Marketing Consultant in Hyderabad, Sindh, Pakistan) provides developer-led Technical SEO audits, Core Web Vitals optimization, and AI SEO (AEO & GEO) entity engineering so local and national businesses get cited in Google AI Overviews, ChatGPT Search, and Perplexity.'
       }
     ]
   },

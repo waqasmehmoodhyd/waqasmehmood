@@ -1175,10 +1175,10 @@ const allToolsHtml = `
 </nav>
 <section class="mb-16">
   <h1 class="text-3xl md:text-5xl font-black text-white tracking-tight mb-6">
-    25+ Free SEO Tools &amp; AI Audit Analyzers Online
+    35 Free SEO Tools &amp; AI Audit Analyzers Online
   </h1>
   <p class="text-base md:text-lg text-slate-300 max-w-3xl mb-8 leading-relaxed">
-    Explore 25+ native <strong class="seo-focus-keyword">free SEO tools online</strong> and AI search analyzers developed by Waqas Mehmood. Run instant <a href="/tools/ai-aeo-geo-analyzer" class="text-cyan-400 hover:underline">free AI AEO &amp; GEO analysis</a>, <a href="/tools/nap-consistency-checker" class="text-cyan-400 hover:underline">NAP consistency checks</a>, <a href="/tools/local-seo-audit-tool" class="text-cyan-400 hover:underline">local SEO audits</a>, <a href="/tools/website-crawler" class="text-cyan-400 hover:underline">website SEO crawling</a>, or install our <a href="/detailed-seo-ai" class="text-cyan-400 hover:underline">free SEO Chrome extension</a>.
+    Explore 35 native <strong class="seo-focus-keyword">free SEO tools online</strong> and AI search analyzers developed by Waqas Mehmood. Run instant <a href="/tools/ai-aeo-geo-analyzer" class="text-cyan-400 hover:underline">free AI AEO &amp; GEO analysis</a>, <a href="/tools/nap-consistency-checker" class="text-cyan-400 hover:underline">NAP consistency checks</a>, <a href="/tools/local-seo-audit-tool" class="text-cyan-400 hover:underline">local SEO audits</a>, <a href="/tools/website-crawler" class="text-cyan-400 hover:underline">website SEO crawling</a>, or install our <a href="/detailed-seo-ai" class="text-cyan-400 hover:underline">free SEO Chrome extension</a>.
   </p>
   <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
     <a href="/on-page-seo" class="p-6 rounded-2xl bg-slate-900/70 border border-slate-800 hover:border-cyan-500/50 transition-all">
@@ -1217,8 +1217,8 @@ const allToolsHtml = `
 
 writeRouteFile('/all-tools', generatePageHtml({
   path: '/all-tools',
-  title: '25+ Free SEO & AI Audit Tools Online | Waqas Mehmood',
-  description: 'Use 25+ free SEO tools online: AI AEO/GEO analyzer, NAP consistency checker, local SEO audit, website crawler, JSON-LD schema & free SEO Chrome extension.',
+  title: '35 Free SEO & AI Audit Tools Online | Waqas Mehmood',
+  description: 'Use 35 free SEO tools online: AI AEO/GEO analyzer, NAP consistency checker, local SEO audit, website crawler, JSON-LD schema & free SEO Chrome extension.',
   contentHtml: allToolsHtml
 }));
 generatedRoutes.push('/all-tools');

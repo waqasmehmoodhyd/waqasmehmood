@@ -3160,7 +3160,7 @@ export default function App() {
                   <span>100% In-House PHP Scraping Engine • Zero Third-Party API Limits</span>
                 </div>
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
-                  25 Free SEO & Performance Diagnostics Tools
+                  35 Free SEO & Performance Diagnostics Tools
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
                   Search engines evaluate hundreds of algorithmic signals to rank web pages. Audit your website instantly across 4 dedicated pillars or explore individual tools with zero sign-up friction.
@@ -5220,7 +5220,7 @@ export default function App() {
               {[
                 {
                   q: "How fast will Waqas Mehmood respond to my inquiry?",
-                  a: "All direct form submissions, emails to waqas@waqasmehmood.com, and WhatsApp inquiries receive a personalized review and response within 12 hours on business days."
+                  a: "All direct form submissions, emails to waqasmehmoodhyd@gmail.com, and WhatsApp inquiries receive a personalized review and response within 12 hours on business days."
                 },
                 {
                   q: "Do you sign Non-Disclosure Agreements (NDAs)?",

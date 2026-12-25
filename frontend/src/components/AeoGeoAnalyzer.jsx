@@ -474,8 +474,8 @@ export default function AeoGeoAnalyzer({ onHireClick }) {
           <span>Leave a Message / Book Consultation</span>
           <span>&rarr;</span>
         </a>
-        <a href="mailto:contact@waqasmehmood.com" class="cta-btn cta-btn-sec">
-          <span>Email: contact@waqasmehmood.com</span>
+        <a href="mailto:waqasmehmoodhyd@gmail.com" class="cta-btn cta-btn-sec">
+          <span>Email: waqasmehmoodhyd@gmail.com</span>
         </a>
         <a href="https://waqasmehmood.com/services" target="_blank" class="cta-btn cta-btn-sec">
           <span>Explore All SEO Services</span>

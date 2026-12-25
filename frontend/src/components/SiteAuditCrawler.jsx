@@ -585,7 +585,7 @@ export default function SiteAuditCrawler({ onHireClick }) {
       <div>
         <div class="brand-title">WAQAS MEHMOOD</div>
         <div class="brand-sub">Senior SEO Specialist &amp; Technical Growth Architect</div>
-        <div class="brand-contact">WhatsApp: <strong>+92 303 3111126</strong> • Official Website: <strong>waqasmehmood.com</strong> • Email: <strong>contact@waqasmehmood.com</strong></div>
+        <div class="brand-contact">WhatsApp: <strong>+92 303 3111126</strong> • Official Website: <strong>waqasmehmood.com</strong> • Email: <strong>waqasmehmoodhyd@gmail.com</strong></div>
       </div>
       <div class="meta-box">
         <div class="meta-url">${escapeHtml(hostname)}</div>
