@@ -1,67 +1,85 @@
 import React, { useState, useEffect } from 'react';
 import {
-  ChevronLeft, ChevronRight, ArrowRight, Plus, Pencil, Trash2, X, Upload, TrendingUp
+  ChevronLeft, ChevronRight, ArrowRight, Plus, Pencil, Trash2, X, Upload, ShieldCheck, ZoomIn
 } from 'lucide-react';
 
-const STORAGE_KEY = 'wm_before_after_slides_v3';
+const STORAGE_KEY = 'wm_client_performance_slides_v2';
 
 const DEFAULT_SLIDES = [
   {
-    id: 'boomers-insurance-seo',
-    tag: 'Case 01 • Verified GSC',
-    shortTitle: 'Boomers Insurance SEO',
-    title: 'Boomers Insurance Services — Google Search SEO Growth',
-    growth: '+270% Clicks',
+    id: 'gsc-28-days-compare',
+    tag: 'Google Search Console • 28-Day Compare',
+    shortTitle: '1. 28-Day Compare',
+    badge: '+497% Impressions',
+    title: 'GSC Compare: Last 28 Days vs Previous 28 Days',
+    summary: 'Clicks grew from 442 to 631 (+43%) while Impressions surged 6x from 34.3K to 205K with improving average position (14.2 → 13).',
+    image: '/case-studies/gsc-28-days-compare.webp',
     category: 'seo',
-    beforeDate: 'Sep 2026',
-    afterDate: 'Nov 7 – Dec 4, 2026',
-    beforeImage: '',
-    afterImage: '',
-    beforeNote: 'Problem: Few pages for Google to show (107 search terms, ~75 imp/day).',
-    afterNote: 'Result: 41 leads from Google search in 28 days, up from 1 (GA4).',
     metrics: [
-      { label: 'Clicks/mo', before: '140', after: '518' },
-      { label: 'Page 1 KWs', before: '46', after: '198+' },
-      { label: 'Impressions', before: '2.26K', after: '74.3K' }
+      { label: 'Clicks (28d)', value: '442 → 631' },
+      { label: 'Impressions', value: '34.3K → 205K' },
+      { label: 'Avg Position', value: '14.2 → 13.0' }
     ]
   },
   {
-    id: 'google-ads-lead-gen-35d',
-    tag: 'Case 02 • Verified Google Ads',
-    shortTitle: 'Google Ads Lead Gen',
-    title: 'Google Ads Lead Generation — 40 Conversions in 35 Days',
-    growth: '$29.47 CPA',
-    category: 'googleads',
-    beforeDate: 'Pre-Optimization',
-    afterDate: '35-Day Campaign ($1.18K Spend)',
-    beforeImage: '',
-    afterImage: '/portfolio/Google-Ads-Lead-Generation-35d.jpg',
-    beforeNote: 'Problem: Unfiltered broad match clicks wasting ad budget with low lead volume.',
-    afterNote: 'Result: 40.00 conversions (10.00 Lead Form submissions) at $29.47 Cost/Conv.',
+    id: 'gsc-3-months-compare',
+    tag: 'Google Search Console • 3-Month Compare',
+    shortTitle: '2. 3-Month Compare',
+    badge: '+284% Clicks',
+    title: 'GSC Compare: Last 3 Months vs Previous 3 Months',
+    summary: 'Quarterly organic clicks scaled from 362 to 1.39K (+284%) and Impressions jumped from 6.67K to 256K across commercial & informational queries.',
+    image: '/case-studies/gsc-3-months-compare.webp',
+    category: 'seo',
     metrics: [
-      { label: 'Conversions', before: '0', after: '40.00' },
-      { label: 'Lead Forms', before: '0', after: '10.00' },
-      { label: 'Cost / Conv.', before: '—', after: '$29.47' }
+      { label: 'Clicks (3m)', value: '362 → 1.39K' },
+      { label: 'Impressions', value: '6.67K → 256K' },
+      { label: 'Growth Rate', value: '+284% Clicks' }
+    ]
+  },
+  {
+    id: 'semrush-6-months-traffic',
+    tag: 'Semrush • 6-Month Organic Trend',
+    shortTitle: '3. 6-Month Traffic',
+    badge: '6-Month Growth',
+    title: 'Sustained Organic Traffic Growth — Last 6 Months (Jul–Dec 2026)',
+    summary: 'Consistent month-over-month non-paid traffic compounding from baseline launch to 545+ monthly organic visits with zero paid ad spend.',
+    image: '/case-studies/semrush-6-months-traffic.webp',
+    category: 'seo',
+    metrics: [
+      { label: 'Timeframe', value: 'Jul – Dec 2026' },
+      { label: 'Peak Traffic', value: '545 / mo' },
+      { label: 'Paid Spend', value: '$0 (100% Organic)' }
+    ]
+  },
+  {
+    id: 'semrush-keywords-ai-visibility',
+    tag: 'Semrush • Keywords & AI Search Overview',
+    shortTitle: '4. Keywords & AI',
+    badge: '+318% Keywords',
+    title: 'Organic Keywords (+318%) & AI Search Visibility Overview',
+    summary: '1.3K ranking organic keywords (+318%), 16.3K backlinks, and 16 referenced pages across Google AI Overviews, ChatGPT, and Gemini.',
+    image: '/case-studies/semrush-keywords-ai-visibility.webp',
+    category: 'seo',
+    metrics: [
+      { label: 'Organic KWs', value: '1.3K (+318%)' },
+      { label: 'AI Citations', value: '16 Pages' },
+      { label: 'Backlinks', value: '16.3K' }
     ]
   }
 ];
 
 const EMPTY_FORM = {
   id: '',
-  tag: 'Case Study • 90 Days',
+  tag: 'Google Search Console • Verified Proof',
   shortTitle: '',
+  badge: '+200% Growth',
   title: '',
-  growth: '+300% Clicks',
+  summary: '',
+  image: '',
   category: 'seo',
-  beforeDate: 'Month 0',
-  afterDate: 'Month 3',
-  beforeImage: '',
-  afterImage: '',
-  beforeNote: '',
-  afterNote: '',
-  m1Label: 'Clicks/mo', m1Before: '120', m1After: '1,800',
-  m2Label: 'Page 1 KWs', m2Before: '3', m2After: '35',
-  m3Label: 'Leads/mo', m3Before: '5', m3After: '42'
+  m1Label: 'Clicks', m1Value: '',
+  m2Label: 'Impressions', m2Value: '',
+  m3Label: 'Avg Position', m3Value: ''
 };
 
 function compressImageToDataUrl(file, callback) {
@@ -69,51 +87,21 @@ function compressImageToDataUrl(file, callback) {
   reader.onload = (ev) => {
     const img = new Image();
     img.onload = () => {
-      const maxW = 720;
+      const maxW = 1280;
       const scale = img.width > maxW ? maxW / img.width : 1;
       const canvas = document.createElement('canvas');
       canvas.width = Math.round(img.width * scale);
       canvas.height = Math.round(img.height * scale);
       const ctx = canvas.getContext('2d');
       ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-      callback(canvas.toDataURL('image/webp', 0.8));
+      callback(canvas.toDataURL('image/webp', 0.88));
     };
     img.src = ev.target.result;
   };
   reader.readAsDataURL(file);
 }
 
-function GscFallbackChart({ variant }) {
-  const isAfter = variant === 'after';
-  const pts = isAfter ? '0,34 44,27 88,20 132,12 176,6 220,3' : '0,30 44,29 88,31 132,28 176,30 220,29';
-  return (
-    <svg viewBox="0 0 220 38" className="w-full h-11 overflow-visible">
-      <line x1="0" y1="35" x2="220" y2="35" stroke="#1e293b" strokeWidth="1" />
-      <polyline
-        fill="none"
-        stroke={isAfter ? '#22d3ee' : '#64748b'}
-        strokeWidth="2.5"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        points={pts}
-      />
-      {pts.split(' ').map((pair, idx) => {
-        const [cx, cy] = pair.split(',');
-        return (
-          <circle
-            key={idx}
-            cx={cx}
-            cy={cy}
-            r="2.5"
-            fill={isAfter ? '#34d399' : '#64748b'}
-          />
-        );
-      })}
-    </svg>
-  );
-}
-
-export default function BeforeAfterCaseSlider({ isAdmin, onViewPortfolio, onContact }) {
+export default function BeforeAfterCaseSlider({ isAdmin, onViewPortfolio }) {
   const [slides, setSlides] = useState(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
@@ -122,12 +110,13 @@ export default function BeforeAfterCaseSlider({ isAdmin, onViewPortfolio, onCont
         if (Array.isArray(parsed) && parsed.length > 0) return parsed;
       }
     } catch {
-      // Fallback to defaults
+      // Fallback to verified defaults
     }
     return DEFAULT_SLIDES;
   });
 
   const [activeIdx, setActiveIdx] = useState(0);
+  const [zoomOpen, setZoomOpen] = useState(false);
   const [modalOpen, setModalOpen] = useState(false);
   const [editingId, setEditingId] = useState(null);
   const [form, setForm] = useState(EMPTY_FORM);
@@ -136,7 +125,7 @@ export default function BeforeAfterCaseSlider({ isAdmin, onViewPortfolio, onCont
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(slides));
     } catch {
-      // Ignore quota issues
+      // Ignore storage quota errors
     }
   }, [slides]);
 
@@ -159,48 +148,39 @@ export default function BeforeAfterCaseSlider({ isAdmin, onViewPortfolio, onCont
       id: slide.id,
       tag: slide.tag || '',
       shortTitle: slide.shortTitle || '',
+      badge: slide.badge || '',
       title: slide.title || '',
-      growth: slide.growth || '',
+      summary: slide.summary || '',
+      image: slide.image || '',
       category: slide.category || 'seo',
-      beforeDate: slide.beforeDate || 'Month 0',
-      afterDate: slide.afterDate || 'Month 3',
-      beforeImage: slide.beforeImage || '',
-      afterImage: slide.afterImage || '',
-      beforeNote: slide.beforeNote || '',
-      afterNote: slide.afterNote || '',
-      m1Label: m[0]?.label || 'Clicks/mo', m1Before: m[0]?.before || '', m1After: m[0]?.after || '',
-      m2Label: m[1]?.label || 'Page 1 KWs', m2Before: m[1]?.before || '', m2After: m[1]?.after || '',
-      m3Label: m[2]?.label || 'Leads/mo', m3Before: m[2]?.before || '', m3After: m[2]?.after || ''
+      m1Label: m[0]?.label || 'Metric 1', m1Value: m[0]?.value || '',
+      m2Label: m[1]?.label || 'Metric 2', m2Value: m[1]?.value || '',
+      m3Label: m[2]?.label || 'Metric 3', m3Value: m[2]?.value || ''
     });
     setModalOpen(true);
   };
 
   const handleDeleteSlide = (id) => {
     if (slides.length <= 1) return;
-    const next = slides.filter((s) => s.id !== id);
-    setSlides(next);
+    setSlides((prev) => prev.filter((s) => s.id !== id));
     setActiveIdx(0);
   };
 
   const handleSaveSlide = (e) => {
     e.preventDefault();
     const newItem = {
-      id: editingId || `case-${Date.now()}`,
-      tag: form.tag.trim() || 'Case Study',
-      shortTitle: form.shortTitle.trim() || form.title.trim().slice(0, 26),
-      title: form.title.trim() || 'SEO Case Study',
-      growth: form.growth.trim() || '+250% Growth',
+      id: editingId || `proof-${Date.now()}`,
+      tag: form.tag.trim() || 'Verified Proof',
+      shortTitle: form.shortTitle.trim() || form.title.trim().slice(0, 22),
+      badge: form.badge.trim() || 'Verified',
+      title: form.title.trim() || 'Client SEO Performance',
+      summary: form.summary.trim(),
+      image: form.image.trim(),
       category: form.category || 'seo',
-      beforeDate: form.beforeDate.trim() || 'Before',
-      afterDate: form.afterDate.trim() || 'After',
-      beforeImage: form.beforeImage.trim(),
-      afterImage: form.afterImage.trim(),
-      beforeNote: form.beforeNote.trim(),
-      afterNote: form.afterNote.trim(),
       metrics: [
-        { label: form.m1Label.trim() || 'Metric 1', before: form.m1Before.trim() || '-', after: form.m1After.trim() || '-' },
-        { label: form.m2Label.trim() || 'Metric 2', before: form.m2Before.trim() || '-', after: form.m2After.trim() || '-' },
-        { label: form.m3Label.trim() || 'Metric 3', before: form.m3Before.trim() || '-', after: form.m3After.trim() || '-' }
+        { label: form.m1Label.trim() || 'Metric 1', value: form.m1Value.trim() || '-' },
+        { label: form.m2Label.trim() || 'Metric 2', value: form.m2Value.trim() || '-' },
+        { label: form.m3Label.trim() || 'Metric 3', value: form.m3Value.trim() || '-' }
       ]
     };
 
@@ -217,17 +197,19 @@ export default function BeforeAfterCaseSlider({ isAdmin, onViewPortfolio, onCont
     <section className="py-8 px-4 sm:px-6 bg-[#070b14] border-b border-slate-800/80">
       <div className="max-w-6xl mx-auto space-y-3">
 
-        {/* Main Compact Slide Card */}
-        <div className="rounded-2xl bg-slate-900/90 border border-slate-800 p-3.5 sm:p-4 space-y-3 shadow-lg">
+        {/* Main Featured Screenshot Card */}
+        <div className="rounded-2xl bg-slate-900/95 border border-slate-800 p-3.5 sm:p-4 space-y-3 shadow-lg">
 
-          {/* Compact Header Row */}
+          {/* Header Row */}
           <div className="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-slate-800">
             <div className="min-w-0">
-              <div className="flex items-center gap-2 text-[11px] font-mono">
-                <span className="font-bold uppercase tracking-wider text-cyan-400">{activeSlide.tag}</span>
-                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 font-bold">
-                  <TrendingUp className="w-3 h-3" />
-                  {activeSlide.growth}
+              <div className="flex flex-wrap items-center gap-2 text-[11px] font-mono">
+                <span className="inline-flex items-center gap-1 font-bold uppercase tracking-wider text-cyan-300">
+                  <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
+                  {activeSlide.tag}
+                </span>
+                <span className="px-2 py-0.5 rounded-full bg-emerald-950 border border-emerald-500/40 text-emerald-300 font-bold">
+                  {activeSlide.badge}
                 </span>
               </div>
               <h2 className="text-base sm:text-lg font-extrabold text-white truncate mt-0.5">
@@ -244,7 +226,7 @@ export default function BeforeAfterCaseSlider({ isAdmin, onViewPortfolio, onCont
                     className="px-2.5 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/40 text-[11px] font-bold flex items-center gap-1 cursor-pointer"
                   >
                     <Plus className="w-3.5 h-3.5" />
-                    <span>Add Slide</span>
+                    <span>Add Proof</span>
                   </button>
                   <button
                     type="button"
@@ -259,7 +241,7 @@ export default function BeforeAfterCaseSlider({ isAdmin, onViewPortfolio, onCont
                       type="button"
                       onClick={() => handleDeleteSlide(activeSlide.id)}
                       className="px-2 py-1.5 rounded-lg bg-rose-500/15 hover:bg-rose-500/30 text-rose-300 border border-rose-500/30 text-[11px] font-bold flex items-center cursor-pointer"
-                      title="Delete Slide"
+                      aria-label="Delete slide"
                     >
                       <Trash2 className="w-3.5 h-3.5" />
                     </button>
@@ -270,137 +252,101 @@ export default function BeforeAfterCaseSlider({ isAdmin, onViewPortfolio, onCont
               <button
                 type="button"
                 onClick={handlePrev}
-                aria-label="Previous case study"
+                aria-label="Previous screenshot"
                 className="w-7 h-7 rounded-lg bg-slate-950 border border-slate-700 hover:border-cyan-400 text-slate-200 flex items-center justify-center cursor-pointer"
               >
                 <ChevronLeft className="w-4 h-4" />
               </button>
+              <span className="text-xs font-mono text-slate-300 px-1">
+                {safeIdx + 1} / {slides.length}
+              </span>
               <button
                 type="button"
                 onClick={handleNext}
-                aria-label="Next case study"
+                aria-label="Next screenshot"
                 className="w-7 h-7 rounded-lg bg-slate-950 border border-slate-700 hover:border-cyan-400 text-slate-200 flex items-center justify-center cursor-pointer"
               >
                 <ChevronRight className="w-4 h-4" />
               </button>
               <button
                 type="button"
-                onClick={() => (onContact ? onContact() : onViewPortfolio && onViewPortfolio(activeSlide.category))}
+                onClick={() => onViewPortfolio && onViewPortfolio(activeSlide.category)}
                 className="px-3 py-1.5 rounded-lg bg-teal-600 hover:bg-teal-500 text-white text-xs font-bold flex items-center gap-1.5 transition-all cursor-pointer"
               >
-                <span>Contact for SEO</span>
+                <span>Full Portfolio</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </div>
           </div>
 
-          {/* 2-Column Before vs After (Top: Reference Image, Bottom: Related Details) */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-            {/* BEFORE COLUMN */}
-            <div className="rounded-xl border border-slate-800 bg-slate-950/80 overflow-hidden flex flex-col">
-              <div className="h-24 px-3 py-2 border-b border-slate-800/90 flex flex-col justify-between bg-slate-900/50 relative overflow-hidden">
-                {activeSlide.beforeImage ? (
-                  <>
-                    <img
-                      src={activeSlide.beforeImage}
-                      alt={`${activeSlide.shortTitle} Before SEO Reference`}
-                      className="absolute inset-0 w-full h-full object-cover opacity-80"
-                    />
-                    <div className="relative z-10 flex items-center justify-between text-[10px] font-mono">
-                      <span className="px-2 py-0.5 rounded bg-slate-950/90 border border-slate-700 text-slate-300 font-bold">BEFORE SEO</span>
-                      <span className="px-1.5 py-0.5 rounded bg-slate-950/90 text-slate-300">{activeSlide.beforeDate}</span>
-                    </div>
-                  </>
-                ) : (
-                  <>
-                    <div className="flex items-center justify-between text-[10px] font-mono">
-                      <span className="px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-bold">BEFORE SEO (Ref)</span>
-                      <span className="text-slate-400">{activeSlide.beforeDate}</span>
-                    </div>
-                    <GscFallbackChart variant="before" />
-                  </>
-                )}
-              </div>
-              <div className="p-2.5 space-y-1.5">
-                <div className="grid grid-cols-3 gap-1.5">
-                  {(activeSlide.metrics || []).map((m, i) => (
-                    <div key={i} className="rounded-lg bg-slate-900 border border-slate-800 px-2 py-1">
-                      <div className="text-[10px] text-slate-400 truncate">{m.label}</div>
-                      <div className="text-xs font-mono font-bold text-slate-300">{m.before}</div>
-                    </div>
-                  ))}
-                </div>
-                <p className="text-[11px] text-slate-400 truncate">{activeSlide.beforeNote}</p>
-              </div>
-            </div>
+          {/* Top Large Original Screenshot Viewer (Click to Zoom) */}
+          <div className="relative rounded-xl border border-slate-800 bg-white overflow-hidden">
+            <button
+              type="button"
+              onClick={() => setZoomOpen(true)}
+              className="w-full block text-left cursor-zoom-in group relative"
+              aria-label={`Zoom ${activeSlide.title}`}
+            >
+              <img
+                src={activeSlide.image}
+                alt={activeSlide.title}
+                loading="lazy"
+                decoding="async"
+                className="w-full max-h-[260px] sm:max-h-[300px] object-contain mx-auto bg-white"
+              />
+              <span className="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-lg bg-slate-900/90 text-white text-[11px] font-semibold inline-flex items-center gap-1 shadow">
+                <ZoomIn className="w-3.5 h-3.5 text-cyan-300" />
+                <span>Click to Zoom</span>
+              </span>
+            </button>
+          </div>
 
-            {/* AFTER COLUMN */}
-            <div className="rounded-xl border border-cyan-500/40 bg-slate-950/80 overflow-hidden flex flex-col">
-              <div className="h-24 px-3 py-2 border-b border-slate-800/90 flex flex-col justify-between bg-slate-900/50 relative overflow-hidden">
-                {activeSlide.afterImage ? (
-                  <>
-                    <img
-                      src={activeSlide.afterImage}
-                      alt={`${activeSlide.shortTitle} After SEO Reference`}
-                      className="absolute inset-0 w-full h-full object-cover opacity-90"
-                    />
-                    <div className="relative z-10 flex items-center justify-between text-[10px] font-mono">
-                      <span className="px-2 py-0.5 rounded bg-teal-600 text-white font-bold">AFTER SEO</span>
-                      <span className="px-1.5 py-0.5 rounded bg-slate-950/90 text-emerald-300 font-bold">{activeSlide.afterDate}</span>
-                    </div>
-                  </>
-                ) : (
-                  <>
-                    <div className="flex items-center justify-between text-[10px] font-mono">
-                      <span className="px-2 py-0.5 rounded bg-teal-600 text-white font-bold">AFTER SEO (Ref)</span>
-                      <span className="text-emerald-400 font-bold">{activeSlide.afterDate}</span>
-                    </div>
-                    <GscFallbackChart variant="after" />
-                  </>
-                )}
-              </div>
-              <div className="p-2.5 space-y-1.5">
-                <div className="grid grid-cols-3 gap-1.5">
-                  {(activeSlide.metrics || []).map((m, i) => (
-                    <div key={i} className="rounded-lg bg-slate-900 border border-slate-800 px-2 py-1">
-                      <div className="text-[10px] text-slate-400 truncate">{m.label}</div>
-                      <div className="text-xs font-mono font-bold text-emerald-400">{m.after}</div>
-                    </div>
-                  ))}
+          {/* Verified KPIs + Summary Strip */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-2.5 items-center pt-0.5">
+            <div className="lg:col-span-6 grid grid-cols-3 gap-2">
+              {(activeSlide.metrics || []).map((m, i) => (
+                <div key={i} className="rounded-lg bg-slate-950 border border-slate-800 px-2.5 py-1.5">
+                  <div className="text-[11px] text-slate-400 truncate">{m.label}</div>
+                  <div className="text-xs sm:text-sm font-mono font-bold text-emerald-300 truncate">{m.value}</div>
                 </div>
-                <p className="text-[11px] text-slate-200 font-medium truncate">{activeSlide.afterNote}</p>
-              </div>
+              ))}
             </div>
+            <p className="lg:col-span-6 text-xs text-slate-300 leading-relaxed">
+              {activeSlide.summary}
+            </p>
           </div>
         </div>
 
-        {/* 3 Preview Thumbnails Strip Underneath */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
-          {slides.slice(0, 3).map((item, idx) => {
+        {/* Bottom 4-Thumbnail Carousel Strip */}
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+          {slides.map((item, idx) => {
             const isCurrent = idx === safeIdx;
-            const m0 = item.metrics?.[0];
             return (
               <button
                 key={item.id}
                 type="button"
                 onClick={() => setActiveIdx(idx)}
-                className={`text-left rounded-xl border px-3 py-2 transition-all cursor-pointer ${
+                className={`text-left rounded-xl border overflow-hidden transition-all cursor-pointer ${
                   isCurrent
-                    ? 'bg-slate-900 border-cyan-400 ring-1 ring-cyan-400/50'
-                    : 'bg-slate-900/60 border-slate-800 hover:border-slate-700 opacity-80 hover:opacity-100'
+                    ? 'bg-slate-900 border-cyan-400 ring-1 ring-cyan-400/60'
+                    : 'bg-slate-900/70 border-slate-800 hover:border-slate-700 opacity-80 hover:opacity-100'
                 }`}
               >
-                <div className="flex items-center justify-between gap-2 text-xs">
+                <div className="h-14 bg-white overflow-hidden border-b border-slate-800">
+                  <img
+                    src={item.image}
+                    alt={item.shortTitle}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-cover object-top"
+                  />
+                </div>
+                <div className="px-2.5 py-1.5 flex items-center justify-between gap-1 text-xs">
                   <span className="font-bold text-white truncate">{item.shortTitle}</span>
-                  <span className="font-mono text-[11px] font-bold text-emerald-400 shrink-0">
-                    {item.growth.split(' ')[0]}
+                  <span className="font-mono text-[10px] font-bold text-emerald-300 shrink-0">
+                    {item.badge.split(' ')[0]}
                   </span>
                 </div>
-                {m0 && (
-                  <div className="text-[11px] font-mono text-slate-400 truncate mt-0.5">
-                    {m0.label}: {m0.before} → <span className="text-cyan-300 font-semibold">{m0.after}</span>
-                  </div>
-                )}
               </button>
             );
           })}
@@ -408,45 +354,71 @@ export default function BeforeAfterCaseSlider({ isAdmin, onViewPortfolio, onCont
 
       </div>
 
-      {/* Owner Portal Modal: Add / Edit Case Study Slide */}
+      {/* Full-Size Screenshot Lightbox Zoom Modal */}
+      {zoomOpen && (
+        <div
+          className="fixed inset-0 z-50 bg-slate-950/90 backdrop-blur-sm flex items-center justify-center p-4"
+          onClick={() => setZoomOpen(false)}
+        >
+          <div
+            className="max-w-5xl w-full rounded-2xl bg-slate-900 border border-slate-700 p-4 space-y-3"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-center justify-between gap-2">
+              <div className="text-sm font-bold text-white">{activeSlide.title}</div>
+              <button
+                type="button"
+                onClick={() => setZoomOpen(false)}
+                className="p-1.5 rounded-lg bg-slate-800 text-slate-200 hover:text-white cursor-pointer"
+                aria-label="Close zoom modal"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+            <div className="rounded-xl bg-white overflow-hidden border border-slate-700">
+              <img src={activeSlide.image} alt={activeSlide.title} className="w-full max-h-[75vh] object-contain mx-auto" />
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Owner Portal Modal: Add / Edit Verified Performance Slide */}
       {isAdmin && modalOpen && (
         <div className="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
           <form
             onSubmit={handleSaveSlide}
-            className="w-full max-w-2xl rounded-2xl bg-slate-900 border border-slate-700 p-5 space-y-4 text-xs text-slate-200 shadow-2xl my-8"
+            className="w-full max-w-xl rounded-2xl bg-slate-900 border border-slate-700 p-5 space-y-4 text-xs text-slate-200 shadow-2xl my-8"
           >
             <div className="flex items-center justify-between border-b border-slate-800 pb-3">
               <h3 className="text-base font-extrabold text-white">
-                {editingId ? 'Edit Case Study Slide (Owner Portal)' : 'Add New Case Study Slide (Owner Portal)'}
+                {editingId ? 'Edit Performance Screenshot (Owner Portal)' : 'Add Performance Screenshot (Owner Portal)'}
               </h3>
-              <button type="button" onClick={() => setModalOpen(false)} className="text-slate-400 hover:text-white cursor-pointer">
+              <button type="button" onClick={() => setModalOpen(false)} className="text-slate-400 hover:text-white cursor-pointer" aria-label="Close modal">
                 <X className="w-4 h-4" />
               </button>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
-                <label className="block text-slate-400 mb-1">Full Case Title *</label>
+                <label className="block text-slate-400 mb-1">Slide Title *</label>
                 <input
                   required
                   value={form.title}
                   onChange={(e) => setForm({ ...form, title: e.target.value })}
                   className="w-full rounded-lg bg-slate-950 border border-slate-700 px-3 py-2 text-white"
-                  placeholder="Dubai Real Estate — SEO Services in Dubai"
                 />
               </div>
               <div>
-                <label className="block text-slate-400 mb-1">Short Thumbnail Title *</label>
+                <label className="block text-slate-400 mb-1">Thumbnail Label *</label>
                 <input
                   required
                   value={form.shortTitle}
                   onChange={(e) => setForm({ ...form, shortTitle: e.target.value })}
                   className="w-full rounded-lg bg-slate-950 border border-slate-700 px-3 py-2 text-white"
-                  placeholder="Dubai Real Estate SEO"
                 />
               </div>
               <div>
-                <label className="block text-slate-400 mb-1">Tag / Timeframe</label>
+                <label className="block text-slate-400 mb-1">Source / Timeframe Tag</label>
                 <input
                   value={form.tag}
                   onChange={(e) => setForm({ ...form, tag: e.target.value })}
@@ -456,110 +428,61 @@ export default function BeforeAfterCaseSlider({ isAdmin, onViewPortfolio, onCont
               <div>
                 <label className="block text-slate-400 mb-1">Growth Badge</label>
                 <input
-                  value={form.growth}
-                  onChange={(e) => setForm({ ...form, growth: e.target.value })}
+                  value={form.badge}
+                  onChange={(e) => setForm({ ...form, badge: e.target.value })}
                   className="w-full rounded-lg bg-slate-950 border border-slate-700 px-3 py-2 text-white"
                 />
               </div>
             </div>
 
-            {/* Before & After Reference Image Upload / URL */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-              <div className="p-3 rounded-xl bg-slate-950 border border-slate-800 space-y-2">
-                <div className="font-bold text-slate-300">Before Reference Image</div>
+            <div className="p-3 rounded-xl bg-slate-950 border border-slate-800 space-y-2">
+              <div className="font-bold text-slate-300">Original GSC / Semrush Screenshot *</div>
+              <input
+                required
+                value={form.image}
+                onChange={(e) => setForm({ ...form, image: e.target.value })}
+                placeholder="Paste Image URL or upload screenshot file below"
+                className="w-full rounded-lg bg-slate-900 border border-slate-700 px-2.5 py-1.5 text-white"
+              />
+              <label className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-cyan-300 cursor-pointer">
+                <Upload className="w-3.5 h-3.5" />
+                <span>Upload Screenshot Image</span>
                 <input
-                  value={form.beforeImage}
-                  onChange={(e) => setForm({ ...form, beforeImage: e.target.value })}
-                  placeholder="Paste Image URL or upload below"
-                  className="w-full rounded-lg bg-slate-900 border border-slate-700 px-2.5 py-1.5 text-white"
+                  type="file"
+                  accept="image/*"
+                  className="hidden"
+                  onChange={(e) => {
+                    const f = e.target.files?.[0];
+                    if (f) compressImageToDataUrl(f, (url) => setForm((p) => ({ ...p, image: url })));
+                  }}
                 />
-                <label className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-cyan-300 cursor-pointer">
-                  <Upload className="w-3.5 h-3.5" />
-                  <span>Upload Before Image</span>
-                  <input
-                    type="file"
-                    accept="image/*"
-                    className="hidden"
-                    onChange={(e) => {
-                      const f = e.target.files?.[0];
-                      if (f) compressImageToDataUrl(f, (url) => setForm((p) => ({ ...p, beforeImage: url })));
-                    }}
-                  />
-                </label>
-                <input
-                  value={form.beforeDate}
-                  onChange={(e) => setForm({ ...form, beforeDate: e.target.value })}
-                  placeholder="Before Date (e.g. Sep 2026)"
-                  className="w-full rounded-lg bg-slate-900 border border-slate-700 px-2.5 py-1.5 text-white"
-                />
-                <input
-                  value={form.beforeNote}
-                  onChange={(e) => setForm({ ...form, beforeNote: e.target.value })}
-                  placeholder="Before Problem (1-line summary)"
-                  className="w-full rounded-lg bg-slate-900 border border-slate-700 px-2.5 py-1.5 text-white"
-                />
-              </div>
-
-              <div className="p-3 rounded-xl bg-slate-950 border border-cyan-500/30 space-y-2">
-                <div className="font-bold text-emerald-300">After Reference Image</div>
-                <input
-                  value={form.afterImage}
-                  onChange={(e) => setForm({ ...form, afterImage: e.target.value })}
-                  placeholder="Paste Image URL or upload below"
-                  className="w-full rounded-lg bg-slate-900 border border-slate-700 px-2.5 py-1.5 text-white"
-                />
-                <label className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-emerald-300 cursor-pointer">
-                  <Upload className="w-3.5 h-3.5" />
-                  <span>Upload After Image</span>
-                  <input
-                    type="file"
-                    accept="image/*"
-                    className="hidden"
-                    onChange={(e) => {
-                      const f = e.target.files?.[0];
-                      if (f) compressImageToDataUrl(f, (url) => setForm((p) => ({ ...p, afterImage: url })));
-                    }}
-                  />
-                </label>
-                <input
-                  value={form.afterDate}
-                  onChange={(e) => setForm({ ...form, afterDate: e.target.value })}
-                  placeholder="After Date (e.g. Dec 2026)"
-                  className="w-full rounded-lg bg-slate-900 border border-slate-700 px-2.5 py-1.5 text-white"
-                />
-                <input
-                  value={form.afterNote}
-                  onChange={(e) => setForm({ ...form, afterNote: e.target.value })}
-                  placeholder="After Result (1-line summary)"
-                  className="w-full rounded-lg bg-slate-900 border border-slate-700 px-2.5 py-1.5 text-white"
-                />
-              </div>
+              </label>
             </div>
 
-            {/* 3 Metrics Row */}
+            <div>
+              <label className="block text-slate-400 mb-1">Short Result Summary</label>
+              <input
+                value={form.summary}
+                onChange={(e) => setForm({ ...form, summary: e.target.value })}
+                className="w-full rounded-lg bg-slate-950 border border-slate-700 px-3 py-2 text-white"
+              />
+            </div>
+
             <div className="grid grid-cols-3 gap-2">
               {[1, 2, 3].map((n) => (
-                <div key={n} className="p-2.5 rounded-lg bg-slate-950 border border-slate-800 space-y-1.5">
+                <div key={n} className="p-2 rounded-lg bg-slate-950 border border-slate-800 space-y-1">
                   <input
                     value={form[`m${n}Label`]}
                     onChange={(e) => setForm({ ...form, [`m${n}Label`]: e.target.value })}
-                    placeholder={`Metric ${n} Label`}
+                    placeholder={`KPI ${n} Label`}
                     className="w-full rounded bg-slate-900 border border-slate-700 px-2 py-1 text-white"
                   />
-                  <div className="grid grid-cols-2 gap-1">
-                    <input
-                      value={form[`m${n}Before`]}
-                      onChange={(e) => setForm({ ...form, [`m${n}Before`]: e.target.value })}
-                      placeholder="Before"
-                      className="w-full rounded bg-slate-900 border border-slate-700 px-2 py-1 text-slate-300"
-                    />
-                    <input
-                      value={form[`m${n}After`]}
-                      onChange={(e) => setForm({ ...form, [`m${n}After`]: e.target.value })}
-                      placeholder="After"
-                      className="w-full rounded bg-slate-900 border border-slate-700 px-2 py-1 text-emerald-300"
-                    />
-                  </div>
+                  <input
+                    value={form[`m${n}Value`]}
+                    onChange={(e) => setForm({ ...form, [`m${n}Value`]: e.target.value })}
+                    placeholder="Value"
+                    className="w-full rounded bg-slate-900 border border-slate-700 px-2 py-1 text-emerald-300"
+                  />
                 </div>
               ))}
             </div>
