@@ -2719,7 +2719,7 @@ export default function App() {
                       <div>
                         <div className="flex items-center gap-1.5 leading-tight">
                           <span className="text-sm sm:text-base font-black text-slate-900 dark:text-white group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors">Detailed SEO &amp; AI</span>
-                          <span className="text-[9px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-600 text-white shadow-xs">LIVE V2</span>
+                          <span className="text-[9px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-600 text-white shadow-xs">LIVE V4</span>
                         </div>
                         <div className="text-xs text-slate-700 dark:text-slate-300 font-semibold mt-0.5">Chrome Web Store &bull; 100% Free</div>
                       </div>
