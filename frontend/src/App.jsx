@@ -1423,7 +1423,7 @@ export default function App() {
       projectUrl: 'https://waqasmehmood.com/google-ads-management',
     },
 
-    // 5. SEO Services (4 Projects)
+    // 5. SEO Services (2 Verified GSC Projects)
     {
       id: 100,
       title: 'GSC Verified 3-Month SEO Growth (6.73K Impressions)',
@@ -1445,28 +1445,6 @@ export default function App() {
       tags: ['GSC Live 24h', 'Page 1 Avg Pos 8.9', 'Organic Search', 'Verified Proof'],
       image: '/portfolio/gsc-24-hours-performance.webp',
       projectUrl: 'https://waqasmehmood.com/seo-services',
-    },
-    {
-      id: 13,
-      title: 'E-Commerce Organic Traffic Scaling (+380%)',
-      category: 'seo',
-      categoryLabel: 'SEO Services',
-      desc: 'Executed deep technical schema siloing, Core Web Vitals fixes, and On-Page keyword architecture to dominate high-intent commercial keywords.',
-      metrics: '+380% Organic Revenue',
-      tags: ['Technical SEO', 'On-Page', 'Schema JSON-LD', 'Keyword Silos'],
-      image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80',
-      projectUrl: 'https://waqasmehmood.com',
-    },
-    {
-      id: 14,
-      title: 'Local SEO & Google Business Profile 3-Pack Takeover',
-      category: 'seo',
-      categoryLabel: 'SEO Services',
-      desc: 'Dominated regional search terms for multi-location clinics with NAP citation cleanup, review velocity systems, and geotargeted landing pages.',
-      metrics: '#1 Local Map Pack',
-      tags: ['Local SEO', 'GBP Optimization', 'NAP Audits', 'Local Citations'],
-      image: 'https://images.unsplash.com/photo-1572021335469-31706a17aaef?auto=format&fit=crop&w=800&q=80',
-      projectUrl: 'https://waqasmehmood.com',
     }
   ];
 
@@ -1482,9 +1460,11 @@ export default function App() {
     try {
       const parsed = JSON.parse(saved);
       if (!Array.isArray(parsed) || parsed.length === 0) return defaultProjects;
-      const existingIds = new Set(parsed.map(p => p.id));
+      const hiddenDummy = new Set(['e-commerce organic traffic scaling (+380%)', 'local seo & google business profile 3-pack takeover']);
+      const cleaned = parsed.filter(p => !hiddenDummy.has((p.title || '').toLowerCase().trim()));
+      const existingIds = new Set(cleaned.map(p => p.id));
       const missingDefaults = defaultProjects.filter(p => !existingIds.has(p.id));
-      return missingDefaults.length > 0 ? [...missingDefaults, ...parsed] : parsed;
+      return missingDefaults.length > 0 ? [...missingDefaults, ...cleaned] : cleaned;
     } catch (e) {
       return defaultProjects;
     }
@@ -1525,9 +1505,11 @@ export default function App() {
             image: item.image || 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80',
             projectUrl: item.project_url || 'https://waqasmehmood.com'
           }));
-          const existingTitles = new Set(formatted.map(p => (p.title || '').toLowerCase().trim()));
+          const hiddenDummy = new Set(['e-commerce organic traffic scaling (+380%)', 'local seo & google business profile 3-pack takeover']);
+          const cleanedFormatted = formatted.filter(p => !hiddenDummy.has((p.title || '').toLowerCase().trim()));
+          const existingTitles = new Set(cleanedFormatted.map(p => (p.title || '').toLowerCase().trim()));
           const missingDefaults = defaultProjects.filter(p => !existingTitles.has((p.title || '').toLowerCase().trim()));
-          const merged = [...missingDefaults, ...formatted];
+          const merged = [...missingDefaults, ...cleanedFormatted];
           setProjects(merged);
           localStorage.setItem('wm_portfolio_v6', JSON.stringify(merged));
         }
