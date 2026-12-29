@@ -2823,7 +2823,7 @@ export default function App() {
                         Deep <strong className="seo-focus-keyword">Technical SEO</strong> architectures, crawl budget optimization, and Page 1 ranking strategies.
                       </p>
                     </div>
-                    <Link to="/services" onClick={() => goToTab('services')} className="text-xs font-semibold text-teal-700 hover:text-teal-800 flex items-center gap-1 group-hover:gap-1.5 transition-all">
+                    <Link to="/technical-seo-services" onClick={() => { setActiveServiceSlug('technical-seo-services'); goToTab('service-page', '/technical-seo-services'); }} className="text-xs font-semibold text-teal-700 hover:text-teal-800 flex items-center gap-1 group-hover:gap-1.5 transition-all">
                       <span>Explore Technical SEO Services</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
@@ -2840,7 +2840,7 @@ export default function App() {
                         Data-backed <strong className="seo-focus-keyword">On-Page SEO</strong>, search intent clustering, and conversion-focused content.
                       </p>
                     </div>
-                    <Link to="/services" onClick={() => goToTab('services')} className="text-xs font-semibold text-teal-700 hover:text-teal-800 flex items-center gap-1 group-hover:gap-1.5 transition-all">
+                    <Link to="/seo-services" onClick={() => { setActiveServiceSlug('seo-services'); goToTab('service-page', '/seo-services'); }} className="text-xs font-semibold text-teal-700 hover:text-teal-800 flex items-center gap-1 group-hover:gap-1.5 transition-all">
                       <span>Explore On-Page SEO Services</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
@@ -2857,7 +2857,7 @@ export default function App() {
                         Top <strong className="seo-focus-keyword">Local SEO</strong> 3-Pack domination, high-DA backlink acquisition, and brand authority.
                       </p>
                     </div>
-                    <Link to="/services" onClick={() => goToTab('services')} className="text-xs font-semibold text-teal-700 hover:text-teal-800 flex items-center gap-1 group-hover:gap-1.5 transition-all">
+                    <Link to="/local-seo-services" onClick={() => { setActiveServiceSlug('local-seo-services'); goToTab('service-page', '/local-seo-services'); }} className="text-xs font-semibold text-teal-700 hover:text-teal-800 flex items-center gap-1 group-hover:gap-1.5 transition-all">
                       <span>Explore Local SEO &amp; Link Building</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
@@ -3795,6 +3795,49 @@ export default function App() {
                 })}
               </div>
 
+            </div>
+          </section>
+
+          {/* ======================================================== */}
+          {/* FEATURED SEO PLAYBOOKS & GROWTH HUBS (INTERNAL EQUITY)   */}
+          {/* ======================================================== */}
+          <section className="py-10 px-4 sm:px-6 border-t border-slate-800/80 bg-[#060912]">
+            <div className="max-w-6xl mx-auto space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h2 className="text-lg sm:text-xl font-extrabold text-white">
+                  Featured SEO Playbooks &amp; Specialized Growth Hubs
+                </h2>
+                <Link to="/blog" onClick={() => goToTab('blog')} className="text-xs font-bold text-cyan-400 hover:underline flex items-center gap-1">
+                  <span>View All 34 SEO Guides</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
+                <Link to="/blog/how-to-improve-google-rankings" onClick={() => handleOpenBlogPost('how-to-improve-google-rankings')} className="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-cyan-500/40 transition-all flex items-center justify-between gap-2">
+                  <span className="font-bold text-slate-200">How to Improve Google Rankings (2026)</span>
+                  <ArrowRight className="w-3.5 h-3.5 text-cyan-400 shrink-0" />
+                </Link>
+                <Link to="/blog/what-is-local-seo-complete-guide" onClick={() => handleOpenBlogPost('what-is-local-seo-complete-guide')} className="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-cyan-500/40 transition-all flex items-center justify-between gap-2">
+                  <span className="font-bold text-slate-200">What Is Local SEO? Map Pack Guide</span>
+                  <ArrowRight className="w-3.5 h-3.5 text-cyan-400 shrink-0" />
+                </Link>
+                <Link to="/blog/what-is-seo-and-how-does-it-work" onClick={() => handleOpenBlogPost('what-is-seo-and-how-does-it-work')} className="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-cyan-500/40 transition-all flex items-center justify-between gap-2">
+                  <span className="font-bold text-slate-200">What Is SEO &amp; How Does It Work?</span>
+                  <ArrowRight className="w-3.5 h-3.5 text-cyan-400 shrink-0" />
+                </Link>
+                <Link to="/blog/top-10-seo-experts-in-pakistan" onClick={() => handleOpenBlogPost('top-10-seo-experts-in-pakistan')} className="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-cyan-500/40 transition-all flex items-center justify-between gap-2">
+                  <span className="font-bold text-slate-200">Top 10 SEO Experts in Pakistan</span>
+                  <ArrowRight className="w-3.5 h-3.5 text-cyan-400 shrink-0" />
+                </Link>
+                <Link to="/ai-seo-services" onClick={() => { setActiveServiceSlug('ai-seo-services'); goToTab('service-page', '/ai-seo-services'); }} className="p-3.5 rounded-xl bg-slate-900/80 border border-teal-500/30 hover:border-teal-400 transition-all flex items-center justify-between gap-2">
+                  <span className="font-bold text-emerald-300">AI SEO Services (AEO &amp; GEO)</span>
+                  <ArrowRight className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                </Link>
+                <Link to="/seo-services-dubai" onClick={() => { setActiveServiceSlug('seo-services-dubai'); goToTab('service-page', '/seo-services-dubai'); }} className="p-3.5 rounded-xl bg-slate-900/80 border border-teal-500/30 hover:border-teal-400 transition-all flex items-center justify-between gap-2">
+                  <span className="font-bold text-emerald-300">SEO Services in Dubai &amp; UAE</span>
+                  <ArrowRight className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                </Link>
+              </div>
             </div>
           </section>
 
