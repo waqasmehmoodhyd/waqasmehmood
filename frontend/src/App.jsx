@@ -1423,7 +1423,29 @@ export default function App() {
       projectUrl: 'https://waqasmehmood.com/google-ads-management',
     },
 
-    // 5. SEO Services (2 Projects)
+    // 5. SEO Services (4 Projects)
+    {
+      id: 100,
+      title: 'GSC Verified 3-Month SEO Growth (6.73K Impressions)',
+      category: 'seo',
+      categoryLabel: 'SEO Services',
+      desc: 'Live Google Search Console 3-month performance (Sep–Dec 2026): achieved 61 organic clicks, 6.73K impressions, 0.9% CTR, and 13.6 average position through technical SEO, schema markup, and topical cluster publishing.',
+      metrics: '61 Clicks • 6.73K Impr.',
+      tags: ['Google Search Console', '3-Month Proof', 'Avg Pos 13.6', 'Technical SEO'],
+      image: '/portfolio/gsc-3-months-performance.webp',
+      projectUrl: 'https://waqasmehmood.com/seo-services',
+    },
+    {
+      id: 101,
+      title: 'GSC Last 24 Hours Snapshot — Page 1 Avg Position (8.9)',
+      category: 'seo',
+      categoryLabel: 'SEO Services',
+      desc: 'Real-time 24-hour Google Search Console performance proof showing 499 daily impressions, 3 organic clicks, and an 8.9 average ranking position across Page 1 commercial and informational queries.',
+      metrics: '499 Impr./24h • Pos 8.9',
+      tags: ['GSC Live 24h', 'Page 1 Avg Pos 8.9', 'Organic Search', 'Verified Proof'],
+      image: '/portfolio/gsc-24-hours-performance.webp',
+      projectUrl: 'https://waqasmehmood.com/seo-services',
+    },
     {
       id: 13,
       title: 'E-Commerce Organic Traffic Scaling (+380%)',
