@@ -1307,6 +1307,18 @@ export default function App() {
     },
 
     // 2. Website Development (2 Projects)
+    // 2. Website Development (3 Projects)
+    {
+      id: 99,
+      title: 'Khadija Online Academy — Cambridge EdTech Platform',
+      category: 'webdev',
+      categoryLabel: 'Website Development',
+      desc: 'Full-stack Next.js & Tailwind CSS EdTech platform for Cambridge O Level, IGCSE & A Level 1-on-1 tuition. Built with a Past Paper Finder, AI Answer Checker, Grade Calculator, AI Study Tutor, multi-timezone scheduling (PK/UAE/KSA/UK), and instant WhatsApp demo booking.',
+      metrics: 'Next.js • Live Production',
+      tags: ['Next.js', 'Tailwind CSS', 'EdTech Platform', 'AI Study Tools', 'WhatsApp Booking'],
+      image: '/portfolio/khadija-online-academy.webp',
+      projectUrl: 'https://khadijaonlineacademy.com/',
+    },
     {
       id: 5,
       title: 'FIGMA design to Responsive WordPress Site',
@@ -1447,7 +1459,10 @@ export default function App() {
     if (!saved) return defaultProjects;
     try {
       const parsed = JSON.parse(saved);
-      return Array.isArray(parsed) && parsed.length > 0 ? parsed : defaultProjects;
+      if (!Array.isArray(parsed) || parsed.length === 0) return defaultProjects;
+      const existingIds = new Set(parsed.map(p => p.id));
+      const missingDefaults = defaultProjects.filter(p => !existingIds.has(p.id));
+      return missingDefaults.length > 0 ? [...missingDefaults, ...parsed] : parsed;
     } catch (e) {
       return defaultProjects;
     }
