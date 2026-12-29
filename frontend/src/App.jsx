@@ -1525,8 +1525,11 @@ export default function App() {
             image: item.image || 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80',
             projectUrl: item.project_url || 'https://waqasmehmood.com'
           }));
-          setProjects(formatted);
-          localStorage.setItem('wm_portfolio_v6', JSON.stringify(formatted));
+          const existingTitles = new Set(formatted.map(p => (p.title || '').toLowerCase().trim()));
+          const missingDefaults = defaultProjects.filter(p => !existingTitles.has((p.title || '').toLowerCase().trim()));
+          const merged = [...missingDefaults, ...formatted];
+          setProjects(merged);
+          localStorage.setItem('wm_portfolio_v6', JSON.stringify(merged));
         }
       }
     } catch (e) {
