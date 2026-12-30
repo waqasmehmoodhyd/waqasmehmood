@@ -933,7 +933,7 @@ const contactHtml = `
       <div class="space-y-4 text-sm text-slate-300">
         <div>
           <span class="block text-xs text-slate-500 font-mono uppercase">Direct Email</span>
-          <a href="mailto:waqasmehmoodhyd@gmail.com" class="text-cyan-400 font-semibold hover:underline">waqasmehmoodhyd@gmail.com</a>
+          <a href="mailto:contact@waqasmehmood.com" class="text-cyan-400 font-semibold hover:underline">contact@waqasmehmood.com</a>
         </div>
         <div>
           <span class="block text-xs text-slate-500 font-mono uppercase">Click-to-Call Phone & WhatsApp</span>
@@ -1025,7 +1025,7 @@ const contactHtml = `
       <div class="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 space-y-1">
         <span class="text-[10px] uppercase font-mono text-slate-500 font-bold block">Direct Phone</span>
         <strong class="text-white block font-semibold">0303 3111126</strong>
-        <span class="text-cyan-400 block text-[11px] font-mono">waqasmehmoodhyd@gmail.com</span>
+        <span class="text-cyan-400 block text-[11px] font-mono">contact@waqasmehmood.com</span>
       </div>
     </div>
   </div>
@@ -1123,7 +1123,7 @@ const privacyHtml = `
   <section class="p-8 sm:p-10 rounded-2xl bg-slate-900/40 border border-slate-800 space-y-8 text-sm text-slate-300 leading-relaxed">
     <div class="space-y-3">
       <h2 class="text-xl font-bold text-white">1. Identity & Data Controller</h2>
-      <p>This website (waqasmehmood.com) and the official subdomain (ext.waqasmehmood.com) are operated by <strong>Waqas Mehmood</strong>, Senior SEO Specialist & Growth Engineer located at Flat 53 3rd Floor, unit 10 5th Street, Bismillah City Latifabad, Hyderabad, Sindh 71000, Pakistan. Contact email: <a href="mailto:waqasmehmoodhyd@gmail.com" class="text-cyan-400 hover:underline">waqasmehmoodhyd@gmail.com</a>.</p>
+      <p>This website (waqasmehmood.com) and the official subdomain (ext.waqasmehmood.com) are operated by <strong>Waqas Mehmood</strong>, Senior SEO Specialist & Growth Engineer located at Flat 53 3rd Floor, unit 10 5th Street, Bismillah City Latifabad, Hyderabad, Sindh 71000, Pakistan. Contact email: <a href="mailto:contact@waqasmehmood.com" class="text-cyan-400 hover:underline">contact@waqasmehmood.com</a>.</p>
     </div>
 
     <div class="space-y-3">
@@ -1148,7 +1148,7 @@ const privacyHtml = `
 
     <div class="space-y-3">
       <h2 class="text-xl font-bold text-white">6. Contact & Data Deletion Requests</h2>
-      <p>To request permanent deletion of your inquiry data under GDPR or CCPA, email <a href="mailto:waqasmehmoodhyd@gmail.com" class="text-cyan-400 hover:underline font-mono">waqasmehmoodhyd@gmail.com</a> or message via WhatsApp at <a href="https://wa.me/923033111126" class="text-emerald-400 hover:underline font-mono">+92 303 3111126</a>.</p>
+      <p>To request permanent deletion of your inquiry data under GDPR or CCPA, email <a href="mailto:contact@waqasmehmood.com" class="text-cyan-400 hover:underline font-mono">contact@waqasmehmood.com</a> or message via WhatsApp at <a href="https://wa.me/923033111126" class="text-emerald-400 hover:underline font-mono">+92 303 3111126</a>.</p>
     </div>
   </section>
 </article>

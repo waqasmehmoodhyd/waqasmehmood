@@ -4805,8 +4805,8 @@ export default function App() {
                     </div>
                     <div>
                       <span className="text-[10px] text-slate-400 uppercase font-mono block">Official Email</span>
-                      <a href="mailto:waqasmehmoodhyd@gmail.com" className="text-white hover:text-cyan-400 font-semibold transition-colors">
-                        waqasmehmoodhyd@gmail.com
+                      <a href="mailto:contact@waqasmehmood.com" className="text-white hover:text-cyan-400 font-semibold transition-colors">
+                        contact@waqasmehmood.com
                       </a>
                     </div>
                   </div>
@@ -4885,7 +4885,7 @@ export default function App() {
                   <div className="flex items-center gap-2">
                     <span className={`w-2.5 h-2.5 rounded-full ${web3FormsKey ? 'bg-emerald-400 animate-pulse' : 'bg-amber-400'}`}></span>
                     <span className="text-[11px] text-slate-300 font-medium">
-                      Direct Email Forwarding: <strong className="text-cyan-400">waqasmehmoodhyd@gmail.com</strong>
+                      Direct Email Forwarding: <strong className="text-cyan-400">contact@waqasmehmood.com</strong>
                     </span>
                   </div>
                   <button
@@ -4918,7 +4918,7 @@ export default function App() {
                       </span>
                       {lastSubmittedLead?.web3Status === 'sent' ? (
                         <span className="px-2.5 py-1 rounded-full bg-cyan-500/15 text-cyan-300 border border-cyan-500/30 flex items-center gap-1.5 font-medium">
-                          <Send className="w-3 h-3 text-cyan-400" /> Dispatched to waqasmehmoodhyd@gmail.com
+                          <Send className="w-3 h-3 text-cyan-400" /> Dispatched to contact@waqasmehmood.com
                         </span>
                       ) : (
                         <span className="px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 flex items-center gap-1.5 font-medium">
@@ -5158,7 +5158,7 @@ export default function App() {
               <div className="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 space-y-1">
                 <span className="text-[10px] uppercase font-mono text-slate-500 font-bold block">Direct Phone</span>
                 <strong className="text-white block font-semibold">0303 3111126</strong>
-                <span className="text-cyan-400 block text-[11px] font-mono">waqasmehmoodhyd@gmail.com</span>
+                <span className="text-cyan-400 block text-[11px] font-mono">contact@waqasmehmood.com</span>
               </div>
             </div>
           </section>
@@ -5285,7 +5285,7 @@ export default function App() {
               {[
                 {
                   q: "How fast will Waqas Mehmood respond to my inquiry?",
-                  a: "All direct form submissions, emails to waqasmehmoodhyd@gmail.com, and WhatsApp inquiries receive a personalized review and response within 12 hours on business days."
+                  a: "All direct form submissions, emails to contact@waqasmehmood.com, and WhatsApp inquiries receive a personalized review and response within 12 hours on business days."
                 },
                 {
                   q: "Do you sign Non-Disclosure Agreements (NDAs)?",
@@ -7075,7 +7075,7 @@ export default function App() {
                   </span>
                   {lastHireLead?.web3Status === 'sent' ? (
                     <span className="px-2 py-0.5 rounded-full bg-cyan-500/15 text-cyan-300 border border-cyan-500/30 flex items-center gap-1 font-medium">
-                      <Send className="w-3 h-3 text-cyan-400" /> Dispatched to waqasmehmoodhyd@gmail.com
+                      <Send className="w-3 h-3 text-cyan-400" /> Dispatched to contact@waqasmehmood.com
                     </span>
                   ) : (
                     <span className="px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 flex items-center gap-1 font-medium">
@@ -7220,7 +7220,7 @@ export default function App() {
             <div className="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 space-y-2 text-xs">
               <div className="flex items-center justify-between text-slate-300">
                 <span>Forwarding Target:</span>
-                <strong className="text-cyan-400 font-mono">waqasmehmoodhyd@gmail.com</strong>
+                <strong className="text-cyan-400 font-mono">contact@waqasmehmood.com</strong>
               </div>
               <div className="flex items-center justify-between text-slate-300">
                 <span>Backup WhatsApp:</span>
@@ -7239,7 +7239,7 @@ export default function App() {
               <p className="font-bold text-cyan-300 text-[11px] uppercase tracking-wider">How to get your free key in 10 seconds:</p>
               <ol className="list-decimal list-inside space-y-1 text-slate-400 text-[11px]">
                 <li>Open <a href="https://web3forms.com" target="_blank" rel="noopener noreferrer" className="text-cyan-400 underline font-semibold">web3forms.com</a> in your browser.</li>
-                <li>Enter <strong className="text-white">waqasmehmoodhyd@gmail.com</strong> and click "Create Access Key".</li>
+                <li>Enter <strong className="text-white">contact@waqasmehmood.com</strong> and click "Create Access Key".</li>
                 <li>Check your Gmail inbox, copy the key, and paste it below.</li>
               </ol>
             </div>
@@ -7658,9 +7658,9 @@ export default function App() {
                     <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
                   </a>
                   <a 
-                    href="mailto:waqasmehmoodhyd@gmail.com" 
+                    href="mailto:contact@waqasmehmood.com" 
                     className="w-8 h-8 rounded-xl bg-slate-900 border border-slate-800 hover:border-cyan-400 text-slate-400 hover:text-cyan-400 flex items-center justify-center transition-all hover:scale-105"
-                    title="Direct Email - waqasmehmoodhyd@gmail.com"
+                    title="Direct Email - contact@waqasmehmood.com"
                   >
                     <Mail className="w-3.5 h-3.5" />
                   </a>
