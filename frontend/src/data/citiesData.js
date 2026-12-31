@@ -151,5 +151,98 @@ export const CITIES_DATA = {
         a: 'Yes. We optimize your Google Business Profile with Blue Area & Rawalpindi geo-targeting, build local citations, and implement verified LocalBusiness JSON-LD markup.'
       }
     ]
+  },
+  'qasimabad-hyderabad': {
+    slug: 'qasimabad-hyderabad',
+    cityName: 'Qasimabad, Hyderabad',
+    province: 'Sindh',
+    country: 'Pakistan',
+    postalCode: '71100',
+    geo: { lat: 25.3960, lng: 68.3320 },
+    primaryKeyword: 'SEO Expert in Qasimabad Hyderabad',
+    secondaryKeyword: 'Internet Marketing Service Qasimabad',
+    localAreas: ['Qasimabad Phase 1', 'Qasimabad Phase 2', 'Naseem Nagar', 'Wadhu Wah Road', 'Citizen Colony', 'Hyderabad'],
+    heroBadge: 'Qasimabad, Hyderabad • Google Maps 3-Pack & Local SEO',
+    headline: 'SEO & Internet Marketing Service in Qasimabad, Hyderabad',
+    metaTitle: 'SEO Expert in Qasimabad Hyderabad — Local SEO & Maps Growth | Waqas Mehmood',
+    metaDesc: 'Grow your Qasimabad, Hyderabad business on Google Maps & Search. Local SEO, GBP optimization, and Internet Marketing by Waqas Mehmood (Latifabad Unit 10).',
+    intro: "Serving businesses, clinics, real estate agencies, and retail brands across Qasimabad Phase 1, Phase 2, Naseem Nagar, and Wadhu Wah Road. Waqas Mehmood delivers policy-safe Google Business Profile optimization, local areaServed Schema, and high-converting SEO architectures tailored for Qasimabad searchers.",
+    stats: { clientsServed: '15+', avgRankingBoost: '310%', mapTop3Rate: '92%' },
+    services: [
+      'Qasimabad Google Business Profile 3-Pack Optimization',
+      'LocalBusiness & areaServed JSON-LD Schema Engineering',
+      'Hyper-Local Landing Pages for Qasimabad & Wadhu Wah',
+      'Policy-Safe Customer Review & Citation Velocity',
+      'Geo-Targeted Google & Meta Ads Funnel Setup'
+    ],
+    faqs: [
+      {
+        q: 'Do you provide SEO and Internet Marketing services in Qasimabad, Hyderabad?',
+        a: 'Yes! Based nearby in Latifabad Unit 10, Waqas Mehmood serves clients across Qasimabad Phase 1, Phase 2, Naseem Nagar, and Wadhu Wah Road with on-site and remote Local SEO.'
+      },
+      {
+        q: 'How can my Qasimabad business rank higher on Google Maps?',
+        a: 'By matching your predefined GBP services, building Qasimabad-focused service pages with areaServed Schema, and collecting steady policy-safe customer reviews.'
+      }
+    ]
+  },
+  'autobahn-hyderabad': {
+    slug: 'autobahn-hyderabad',
+    cityName: 'Autobahn Road, Hyderabad',
+    province: 'Sindh',
+    country: 'Pakistan',
+    postalCode: '71000',
+    geo: { lat: 25.3740, lng: 68.3480 },
+    primaryKeyword: 'SEO Expert in Autobahn Road Hyderabad',
+    secondaryKeyword: 'Digital Marketing Consultant Autobahn Hyderabad',
+    localAreas: ['Autobahn Road', 'Latifabad Unit 2', 'Latifabad Unit 6', 'Latifabad Unit 7', 'Latifabad Unit 10', 'Hyderabad'],
+    heroBadge: 'Autobahn Road, Hyderabad • Local SEO & Paid Ads',
+    headline: 'SEO & Digital Marketing Service on Autobahn Road, Hyderabad',
+    metaTitle: 'SEO Expert on Autobahn Road Hyderabad — Maps & Search Growth | Waqas Mehmood',
+    metaDesc: 'Rank your Autobahn Road showroom, clinic, or brand #1 on Google Maps. Local SEO, Technical Audits & Google Ads by Waqas Mehmood.',
+    intro: "Helping restaurants, medical clinics, IT companies, and retail outlets along Autobahn Road and Latifabad dominate Google Maps and local search results. Full technical SEO, schema markup, and Google Business Profile management.",
+    stats: { clientsServed: '12+', avgRankingBoost: '290%', mapTop3Rate: '95%' },
+    services: [
+      'Autobahn Road Google Maps 3-Pack Ranking Strategy',
+      'Technical SEO & Core Web Vitals Optimization',
+      'Predefined GBP Services & Category Alignment',
+      'Local Citation & NAP Consistency Cleanup',
+      'High-ROAS Local Search & Meta Ads'
+    ],
+    faqs: [
+      {
+        q: 'Who offers Local SEO and Google Ads on Autobahn Road, Hyderabad?',
+        a: 'Waqas Mehmood (Latifabad Unit 10, Hyderabad) provides full-stack Local SEO, Technical SEO, and Google Ads management for businesses on Autobahn Road.'
+      }
+    ]
+  },
+  'saddar-hyderabad': {
+    slug: 'saddar-hyderabad',
+    cityName: 'Saddar, Hyderabad',
+    province: 'Sindh',
+    country: 'Pakistan',
+    postalCode: '71000',
+    geo: { lat: 25.3945, lng: 68.3665 },
+    primaryKeyword: 'SEO Expert in Saddar Hyderabad',
+    secondaryKeyword: 'Internet Marketing Service Saddar Hyderabad',
+    localAreas: ['Saddar Hyderabad', 'Cantonment', 'Thandi Sarak', 'Civil Lines', 'Hirabad', 'Hyderabad'],
+    heroBadge: 'Saddar & Thandi Sarak, Hyderabad • Local SEO',
+    headline: 'SEO & Internet Marketing Service in Saddar, Hyderabad',
+    metaTitle: 'SEO Expert in Saddar Hyderabad — Google Maps & Organic SEO | Waqas Mehmood',
+    metaDesc: 'Capture high-intent commercial searches in Saddar, Thandi Sarak & Cantonment Hyderabad with Waqas Mehmood SEO & Internet Marketing.',
+    intro: "Empowering commercial hubs, clinics, law firms, and agencies in Saddar, Thandi Sarak, Civil Lines, and Cantonment Hyderabad to rank higher on Google Maps and organic Search.",
+    stats: { clientsServed: '10+', avgRankingBoost: '280%', mapTop3Rate: '90%' },
+    services: [
+      'Saddar & Thandi Sarak Local SEO & Maps Growth',
+      'Commercial Keyword Silos & Schema Markup',
+      'Competitor Gap & Review Velocity Audits',
+      'Technical SEO & Mobile Speed Optimization'
+    ],
+    faqs: [
+      {
+        q: 'Can you help a Saddar Hyderabad business outrank competitors on Google Maps?',
+        a: 'Yes. We audit your competitor review gap, optimize your GBP categories and predefined services, and deploy Saddar-specific LocalBusiness Schema.'
+      }
+    ]
   }
 };
