@@ -1022,8 +1022,8 @@ export default function App() {
     if (cleanPath === '/' || cleanPath === '') {
       setActiveTab('home');
       updateSeoMetadata(
-        'Waqas Mehmood | Best SEO Expert & SEO Specialist',
-        'Hire Waqas Mehmood - Best SEO expert & specialist offering top SEO services, local SEO management, technical audits & web development.',
+        'Waqas Mehmood — Best SEO Expert in Pakistan & Local SEO Specialist',
+        'Hire Waqas Mehmood — Top SEO Expert in Pakistan & Hyderabad. Proven Google Maps 3-Pack, Technical SEO audits, AI Search (GEO) & 35 free SEO tools. Get a free audit!',
         '/'
       );
     } else if (cleanPath === '/services') {
@@ -1053,15 +1053,15 @@ export default function App() {
     } else if (cleanPath === '/about') {
       setActiveTab('about');
       updateSeoMetadata(
-        'About Waqas Mehmood — Senior SEO Expert in Pakistan (2026)',
-        'Discover how Waqas Mehmood (SEO Expert & Growth Engineer) scales Google Page 1 rankings, Local Map Packs & AI Overviews. View case studies & 35 free SEO tools.',
+        'About Waqas Mehmood — Senior SEO Expert & Growth Engineer',
+        'Meet Waqas Mehmood, Senior SEO Expert in Pakistan. See verified GSC growth case studies, 35 free SEO & AI tools, and how we rank businesses on Page 1.',
         '/about'
       );
     } else if (cleanPath === '/contact') {
       setActiveTab('contact');
       updateSeoMetadata(
-        'Contact Waqas Mehmood — Request Your Free 5-Min SEO Audit',
-        'Book a free Technical & Local SEO audit with Waqas Mehmood. Get an exact 90-day Page 1 roadmap for Pakistan, Dubai & global markets. Fast WhatsApp response.',
+        'Contact Waqas Mehmood — Free 5-Min SEO & Google Maps Audit',
+        'Book a free Technical & Local SEO audit with Waqas Mehmood. Direct WhatsApp (+92 303 3111126) & email (contact@waqasmehmood.com) response in under 2 hours.',
         '/contact'
       );
     } else if (cleanPath === '/privacy' || cleanPath === '/privacy-policy') {

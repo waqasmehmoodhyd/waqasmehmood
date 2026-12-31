@@ -13,7 +13,7 @@ export const CITIES_DATA = {
     heroBadge: 'SEO Expert in Hyderabad • Google Business Profile & Local SEO',
     headline: 'Top-Rated SEO Expert in Hyderabad & Local Growth Partner',
     metaTitle: 'SEO Expert in Hyderabad — Google Maps 3-Pack & Local SEO | Waqas Mehmood',
-    metaDesc: 'Rank #1 in Hyderabad with Waqas Mehmood. Proven Local SEO & Google Maps 3-Pack services across Latifabad, Qasimabad & Saddar. Book your free 5-min SEO audit today!',
+    metaDesc: '5.0★ Rated SEO Expert in Hyderabad. Rank #1 in Google Maps 3-Pack & Search across Latifabad, Qasimabad & Saddar. Book your free 5-min SEO audit today!',
     intro: "Looking for a results-driven SEO Expert in Hyderabad to capture high-intent local customer calls? Waqas Mehmood delivers full-scale Local SEO management for clinics, showrooms, professional firms, and stores throughout Latifabad, Qasimabad, Autobhan Road, and Saddar. From Google Business Profile optimization to hyper-local citations, we ensure your business ranks prominently whenever local customers search for your services.",
     stats: { clientsServed: '25+', avgRankingBoost: '340%', mapTop3Rate: '94%' },
     services: [

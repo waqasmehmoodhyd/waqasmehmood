@@ -667,8 +667,8 @@ const homeHtml = `
 
 writeRouteFile('/', generatePageHtml({
   path: '/',
-  title: 'Waqas Mehmood — Best SEO Expert in Pakistan & Growth Engineer',
-  description: 'Hire Waqas Mehmood, a top SEO expert in Pakistan & Growth Engineer. Proven SEO services, Local SEO Google Maps 3-Pack, technical audits & high-ROAS Google Ads.',
+  title: 'Waqas Mehmood — Best SEO Expert in Pakistan & Local SEO Specialist',
+  description: 'Hire Waqas Mehmood — Top SEO Expert in Pakistan & Hyderabad. Proven Google Maps 3-Pack, Technical SEO audits, AI Search (GEO) & 35 free SEO tools. Get a free audit!',
   contentHtml: homeHtml
 }));
 generatedRoutes.push('/');
@@ -903,8 +903,8 @@ const aboutHtml = `
 
 writeRouteFile('/about', generatePageHtml({
   path: '/about',
-  title: 'About Waqas Mehmood | Best SEO Expert & Specialist',
-  description: 'Learn about Waqas Mehmood, senior SEO specialist & engineer delivering full-funnel SEO services, technical audits, and organic revenue scaling. Work with us!',
+  title: 'About Waqas Mehmood — Senior SEO Expert & Growth Engineer',
+  description: 'Meet Waqas Mehmood, Senior SEO Expert in Pakistan. See verified GSC growth case studies, 35 free SEO & AI tools, and how we rank businesses on Page 1.',
   contentHtml: aboutHtml
 }));
 generatedRoutes.push('/about');
@@ -1034,8 +1034,8 @@ const contactHtml = `
 
 writeRouteFile('/contact', generatePageHtml({
   path: '/contact',
-  title: 'Contact Waqas Mehmood | Hire Best SEO Expert (2026)',
-  description: 'Get in touch with Waqas Mehmood for custom SEO audits, expert SEO services, and high-ROAS digital campaigns. Request a free consultation & quote today!',
+  title: 'Contact Waqas Mehmood — Free 5-Min SEO & Google Maps Audit',
+  description: 'Book a free Technical & Local SEO audit with Waqas Mehmood. Direct WhatsApp (+92 303 3111126) & email (contact@waqasmehmood.com) response in under 2 hours.',
   schemaJson: {
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "ProfessionalService"],
@@ -2307,6 +2307,41 @@ writeRouteFile('/404', generatePageHtml({
 generatedRoutes.push('/404');
 
 console.log(`\nSuccessfully pre-rendered ${generatedRoutes.length} static HTML routes with full SEO!`);
+
+// =========================================================================
+// AUTO-GENERATE CLEAN CANONICAL SITEMAP.XML (EXCLUDING REDIRECTS & 404)
+// =========================================================================
+const SITEMAP_EXCLUDED_ROUTES = new Set([
+  '/404',
+  '/seo-expert-in-hyderabad',
+  '/seo-services-hyderabad'
+]);
+const canonicalSitemapRoutes = [...new Set(generatedRoutes)].filter(
+  (r) => !SITEMAP_EXCLUDED_ROUTES.has(r)
+);
+const todayIso = new Date().toISOString().split('T')[0];
+
+function getSitemapMeta(route) {
+  if (route === '/') return { changefreq: 'weekly', priority: '1.0' };
+  if (route === '/services' || route.endsWith('-services') || route === '/google-ads-management' || route === '/seo-services-dubai' || route.startsWith('/locations/')) {
+    return { changefreq: 'weekly', priority: '0.9' };
+  }
+  if (route === '/blog' || route === '/all-tools' || route === '/about' || route === '/contact' || route === '/detailed-seo-ai' || route.endsWith('-seo') || route === '/ai-tools') {
+    return { changefreq: 'weekly', priority: '0.8' };
+  }
+  if (route === '/privacy') return { changefreq: 'monthly', priority: '0.5' };
+  return { changefreq: 'monthly', priority: '0.7' };
+}
+
+const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${canonicalSitemapRoutes.map((route) => {
+  const { changefreq, priority } = getSitemapMeta(route);
+  const loc = route === '/' ? 'https://waqasmehmood.com/' : `https://waqasmehmood.com${route}`;
+  return `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${todayIso}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n  </url>`;
+}).join('\n')}\n</urlset>\n`;
+
+fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), sitemapXml, 'utf8');
+fs.writeFileSync(path.join(ROOT_DIR, 'frontend/public/sitemap.xml'), sitemapXml, 'utf8');
+console.log(`Generated clean canonical sitemap.xml with ${canonicalSitemapRoutes.length} URLs!`);
 
 // =========================================================================
 // COPY PRE-RENDERED FILES & ASSETS TO ROOT DIRECTORY (FOR APACHE SERVING)
